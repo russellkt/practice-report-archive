@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T09:29:21+00:00",
+  "generated_at": "2026-11-29T02:40:09+00:00",
   "week": null,
   "week_of": "2026-11-25",
   "snapshots_used": [
@@ -8,7 +8,8 @@
     "practice-2026-11-27-0348.json",
     "practice-2026-11-27-1010.json",
     "practice-2026-11-28-0333.json",
-    "practice-2026-11-28-0929.json"
+    "practice-2026-11-28-0929.json",
+    "practice-2026-11-29-0240.json"
   ],
   "snapshots_excluded_other_weeks": [
     {
@@ -664,12 +665,20 @@
       "stamped": "Saturday",
       "filed_for": "Friday",
       "why": "captured before 15:00 UTC, so it carries the previous day's column"
+    },
+    {
+      "file": "practice-2026-11-29-0240.json",
+      "captured_at": "2026-11-29T02:40:09+00:00",
+      "stamped": "Sunday",
+      "filed_for": "Saturday",
+      "why": "captured before 15:00 UTC, so it carries the previous day's column"
     }
   ],
   "days_captured": [
     "Wednesday",
     "Thursday",
-    "Friday"
+    "Friday",
+    "Saturday"
   ],
   "days_missing": [],
   "clubs_by_day": {
@@ -768,16 +777,54 @@
       "TB",
       "TEN",
       "WAS"
+    ],
+    "Saturday": [
+      "CAR",
+      "CLE",
+      "NYG",
+      "NYJ",
+      "TB"
     ]
   },
-  "clubs_not_filing_optional_day": {},
+  "clubs_not_filing_optional_day": {
+    "Saturday": [
+      "ARI",
+      "ATL",
+      "BAL",
+      "BUF",
+      "CHI",
+      "CIN",
+      "DAL",
+      "DEN",
+      "DET",
+      "GB",
+      "HOU",
+      "IND",
+      "JAX",
+      "KC",
+      "LAC",
+      "LAR",
+      "LV",
+      "MIA",
+      "MIN",
+      "NE",
+      "NO",
+      "PHI",
+      "PIT",
+      "SEA",
+      "SF",
+      "TEN",
+      "WAS"
+    ]
+  },
   "day_captured_at": {
     "Wednesday": "2026-11-26T10:04:01+00:00",
     "Thursday": "2026-11-27T10:10:09+00:00",
-    "Friday": "2026-11-28T09:29:20+00:00"
+    "Friday": "2026-11-28T09:29:20+00:00",
+    "Saturday": "2026-11-29T02:40:09+00:00"
   },
   "caveat": "Participation only. FULL means the club filed Full Participation -- not that no snap limit exists. A day never captured cannot be recovered from any source. Built from the practice week beginning 2026-11-25; 87 capture(s) from other weeks were excluded rather than read into these columns, so a day listed in days_missing is missing THIS week and is not filled from the week before.",
-  "players": 352,
+  "players": 353,
   "progression": [
     {
       "player": "A.J. Brown",
@@ -792,7 +839,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": "Hamstring",
@@ -812,7 +860,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": null,
@@ -832,7 +881,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": null,
@@ -852,7 +902,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": null,
@@ -867,12 +918,13 @@
       "practice_wed": "DNP",
       "practice_thu": "DNP",
       "practice_fri": "LIMITED",
-      "practice_sat": null,
+      "practice_sat": "LIMITED",
       "trend": "IMPROVING",
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": null,
@@ -892,7 +944,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": "Ankle",
@@ -912,7 +965,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": "Concussion",
@@ -932,7 +986,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": null,
@@ -952,7 +1007,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": "Ankle",
@@ -972,7 +1028,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": "Ankle",
@@ -992,7 +1049,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": "Hamstring",
@@ -1012,7 +1070,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": null,
@@ -1032,7 +1091,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": "Ankle",
@@ -1052,7 +1112,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": "Thumb",
@@ -1072,7 +1133,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": "Knee",
@@ -1092,7 +1154,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": null,
@@ -1107,16 +1170,17 @@
       "practice_wed": "DNP",
       "practice_thu": "DNP",
       "practice_fri": "LIMITED",
-      "practice_sat": null,
+      "practice_sat": "LIMITED",
       "trend": "IMPROVING",
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
-      "injury": null,
-      "game_status": null,
+      "injury": "Neck",
+      "game_status": "Questionable",
       "full_participation_final": false
     },
     {
@@ -1132,7 +1196,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": null,
@@ -1147,16 +1212,17 @@
       "practice_wed": null,
       "practice_thu": "DNP",
       "practice_fri": "DNP",
-      "practice_sat": null,
+      "practice_sat": "DNP",
       "trend": "DNP_ALL_WEEK",
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
-      "injury": null,
-      "game_status": null,
+      "injury": "Ankle",
+      "game_status": "Out",
       "full_participation_final": false
     },
     {
@@ -1172,7 +1238,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": "Oblique",
@@ -1187,12 +1254,13 @@
       "practice_wed": "LIMITED",
       "practice_thu": "LIMITED",
       "practice_fri": "FULL",
-      "practice_sat": null,
+      "practice_sat": "FULL",
       "trend": "ARRIVING",
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": null,
@@ -1212,7 +1280,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": "Knee",
@@ -1232,7 +1301,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": "Knee",
@@ -1247,12 +1317,13 @@
       "practice_wed": "DNP",
       "practice_thu": "LIMITED",
       "practice_fri": "LIMITED",
-      "practice_sat": null,
+      "practice_sat": "LIMITED",
       "trend": "IMPROVING",
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": "Knee",
@@ -1272,7 +1343,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": null,
@@ -1292,7 +1364,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": null,
@@ -1312,7 +1385,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": "Forearm",
@@ -1327,12 +1401,13 @@
       "practice_wed": null,
       "practice_thu": "FULL",
       "practice_fri": "FULL",
-      "practice_sat": null,
+      "practice_sat": "FULL",
       "trend": "FULL_ALL_WEEK",
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": null,
@@ -1352,7 +1427,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": null,
@@ -1372,7 +1448,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": "Calf",
@@ -1392,7 +1469,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": null,
@@ -1407,16 +1485,17 @@
       "practice_wed": null,
       "practice_thu": "DNP",
       "practice_fri": "DNP",
-      "practice_sat": null,
+      "practice_sat": "DNP",
       "trend": "DNP_ALL_WEEK",
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
-      "injury": null,
-      "game_status": null,
+      "injury": "Hamstring, Back",
+      "game_status": "Out",
       "full_participation_final": false
     },
     {
@@ -1432,7 +1511,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": null,
@@ -1452,7 +1532,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": "Ankle, Foot",
@@ -1472,7 +1553,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": "Hamstring",
@@ -1492,7 +1574,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": null,
@@ -1507,12 +1590,13 @@
       "practice_wed": "LIMITED",
       "practice_thu": "FULL",
       "practice_fri": "FULL",
-      "practice_sat": null,
+      "practice_sat": "FULL",
       "trend": "ARRIVING",
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": null,
@@ -1532,7 +1616,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": "Thigh",
@@ -1547,16 +1632,17 @@
       "practice_wed": null,
       "practice_thu": "DNP",
       "practice_fri": "DNP",
-      "practice_sat": null,
+      "practice_sat": "DNP",
       "trend": "DNP_ALL_WEEK",
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
-      "injury": null,
-      "game_status": null,
+      "injury": "Foot",
+      "game_status": "Out",
       "full_participation_final": false
     },
     {
@@ -1572,7 +1658,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": "Groin",
@@ -1592,7 +1679,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": null,
@@ -1612,7 +1700,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": null,
@@ -1632,7 +1721,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": "Hamstring",
@@ -1652,7 +1742,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": "Finger, Foot",
@@ -1672,7 +1763,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": null,
@@ -1692,7 +1784,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": "Ankle",
@@ -1712,7 +1805,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": "Ankle",
@@ -1732,7 +1826,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": null,
@@ -1747,12 +1842,13 @@
       "practice_wed": null,
       "practice_thu": "FULL",
       "practice_fri": "FULL",
-      "practice_sat": null,
+      "practice_sat": "FULL",
       "trend": "FULL_ALL_WEEK",
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": null,
@@ -1772,7 +1868,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": null,
@@ -1792,7 +1889,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": null,
@@ -1807,12 +1905,13 @@
       "practice_wed": null,
       "practice_thu": "FULL",
       "practice_fri": "FULL",
-      "practice_sat": null,
+      "practice_sat": "FULL",
       "trend": "FULL_ALL_WEEK",
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": null,
@@ -1832,7 +1931,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": null,
@@ -1852,7 +1952,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": "Foot",
@@ -1872,7 +1973,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": "Groin",
@@ -1892,7 +1994,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": null,
@@ -1912,7 +2015,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": null,
@@ -1932,7 +2036,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": "Knee",
@@ -1952,7 +2057,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": null,
@@ -1972,7 +2078,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": "Back",
@@ -1992,7 +2099,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": null,
@@ -2012,7 +2120,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": null,
@@ -2032,7 +2141,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": null,
@@ -2052,7 +2162,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": "Knee",
@@ -2072,7 +2183,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": null,
@@ -2092,7 +2204,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": null,
@@ -2112,7 +2225,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": "Knee",
@@ -2132,7 +2246,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": "Groin",
@@ -2152,7 +2267,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": "Shoulder",
@@ -2172,7 +2288,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": null,
@@ -2187,16 +2304,17 @@
       "practice_wed": null,
       "practice_thu": "FULL",
       "practice_fri": "FULL",
-      "practice_sat": null,
+      "practice_sat": "FULL",
       "trend": "FULL_ALL_WEEK",
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
-      "injury": null,
-      "game_status": null,
+      "injury": "Finger",
+      "game_status": "Questionable",
       "full_participation_final": true
     },
     {
@@ -2212,7 +2330,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": "Hamstring",
@@ -2232,7 +2351,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": null,
@@ -2252,7 +2372,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": "Calf",
@@ -2272,7 +2393,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": null,
@@ -2292,7 +2414,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": null,
@@ -2312,7 +2435,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": "Heel",
@@ -2332,7 +2456,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": null,
@@ -2352,7 +2477,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": "Hamstring",
@@ -2372,7 +2498,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": null,
@@ -2392,7 +2519,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": null,
@@ -2412,7 +2540,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": "Neck",
@@ -2432,7 +2561,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": "Elbow",
@@ -2452,7 +2582,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": null,
@@ -2472,7 +2603,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": "Back",
@@ -2492,7 +2624,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": "Knee",
@@ -2512,7 +2645,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": null,
@@ -2532,7 +2666,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": null,
@@ -2552,7 +2687,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": "Thumb, Ankle",
@@ -2572,7 +2708,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": "Knee, Knee",
@@ -2592,7 +2729,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": null,
@@ -2612,7 +2750,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": "Knee",
@@ -2632,7 +2771,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": null,
@@ -2652,7 +2792,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": "Knee",
@@ -2672,7 +2813,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": "Hamstring",
@@ -2692,7 +2834,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": null,
@@ -2712,7 +2855,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": null,
@@ -2732,7 +2876,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": null,
@@ -2747,12 +2892,13 @@
       "practice_wed": null,
       "practice_thu": "FULL",
       "practice_fri": "FULL",
-      "practice_sat": null,
+      "practice_sat": "FULL",
       "trend": "FULL_ALL_WEEK",
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": null,
@@ -2772,7 +2918,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": "Knee, Hamstring",
@@ -2787,12 +2934,13 @@
       "practice_wed": null,
       "practice_thu": "LIMITED",
       "practice_fri": "LIMITED",
-      "practice_sat": null,
+      "practice_sat": "LIMITED",
       "trend": "LIMITED_STEADY",
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": null,
@@ -2812,7 +2960,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": null,
@@ -2832,7 +2981,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": null,
@@ -2852,7 +3002,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": "Shoulder",
@@ -2867,16 +3018,17 @@
       "practice_wed": "FULL",
       "practice_thu": "FULL",
       "practice_fri": "FULL",
-      "practice_sat": null,
+      "practice_sat": "FULL",
       "trend": "FULL_ALL_WEEK",
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": "Abdomen",
-      "game_status": "Questionable",
+      "game_status": "Out",
       "full_participation_final": true
     },
     {
@@ -2892,7 +3044,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": null,
@@ -2912,7 +3065,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": "Foot",
@@ -2932,7 +3086,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": null,
@@ -2952,7 +3107,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": null,
@@ -2972,7 +3128,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": null,
@@ -2992,7 +3149,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": null,
@@ -3012,7 +3170,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": null,
@@ -3032,7 +3191,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": null,
@@ -3052,7 +3212,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": null,
@@ -3067,12 +3228,13 @@
       "practice_wed": "DNP",
       "practice_thu": "DNP",
       "practice_fri": "DNP",
-      "practice_sat": null,
+      "practice_sat": "DNP",
       "trend": "DNP_ALL_WEEK",
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": "Quadricep",
@@ -3092,7 +3254,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": null,
@@ -3107,12 +3270,13 @@
       "practice_wed": "DNP",
       "practice_thu": "DNP",
       "practice_fri": "DNP",
-      "practice_sat": null,
+      "practice_sat": "DNP",
       "trend": "DNP_ALL_WEEK",
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": "Hamstring",
@@ -3132,7 +3296,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": null,
@@ -3152,7 +3317,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": "Hip",
@@ -3172,7 +3338,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": null,
@@ -3192,7 +3359,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": null,
@@ -3212,7 +3380,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": null,
@@ -3232,7 +3401,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": "Calf",
@@ -3252,7 +3422,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": "Fibula",
@@ -3272,7 +3443,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": "Neck",
@@ -3292,7 +3464,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": null,
@@ -3307,12 +3480,13 @@
       "practice_wed": "LIMITED",
       "practice_thu": "LIMITED",
       "practice_fri": "FULL",
-      "practice_sat": null,
+      "practice_sat": "FULL",
       "trend": "ARRIVING",
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": null,
@@ -3332,7 +3506,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": null,
@@ -3347,17 +3522,39 @@
       "practice_wed": "LIMITED",
       "practice_thu": "LIMITED",
       "practice_fri": "FULL",
-      "practice_sat": null,
+      "practice_sat": "FULL",
       "trend": "ARRIVING",
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": null,
       "game_status": null,
       "full_participation_final": true
+    },
+    {
+      "player": "Elijah Campbell",
+      "player_slug": "elijah-campbell",
+      "team": "NYG",
+      "position": "S",
+      "practice_wed": null,
+      "practice_thu": null,
+      "practice_fri": null,
+      "practice_sat": null,
+      "trend": "NO_DATA",
+      "days_captured": [
+        "Wednesday",
+        "Thursday",
+        "Friday",
+        "Saturday"
+      ],
+      "days_missing": [],
+      "injury": "Hamstring",
+      "game_status": "Out",
+      "full_participation_final": false
     },
     {
       "player": "Elijah Hicks",
@@ -3372,7 +3569,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": "Concussion",
@@ -3387,17 +3585,18 @@
       "practice_wed": null,
       "practice_thu": "LIMITED",
       "practice_fri": "LIMITED",
-      "practice_sat": null,
-      "trend": "LIMITED_STEADY",
+      "practice_sat": "FULL",
+      "trend": "ARRIVING",
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
-      "injury": null,
-      "game_status": null,
-      "full_participation_final": false
+      "injury": "Concussion",
+      "game_status": "Questionable",
+      "full_participation_final": true
     },
     {
       "player": "Ennis Rakestraw Jr.",
@@ -3412,7 +3611,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": "Shoulder",
@@ -3432,7 +3632,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": null,
@@ -3452,7 +3653,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": null,
@@ -3467,17 +3669,18 @@
       "practice_wed": null,
       "practice_thu": "LIMITED",
       "practice_fri": "LIMITED",
-      "practice_sat": null,
-      "trend": "LIMITED_STEADY",
+      "practice_sat": "FULL",
+      "trend": "ARRIVING",
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
-      "injury": null,
-      "game_status": null,
-      "full_participation_final": false
+      "injury": "Wrist",
+      "game_status": "Questionable",
+      "full_participation_final": true
     },
     {
       "player": "Fernando Carmona",
@@ -3492,7 +3695,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": "Ankle",
@@ -3512,7 +3716,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": "Knee",
@@ -3532,7 +3737,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": null,
@@ -3552,7 +3758,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": null,
@@ -3567,12 +3774,13 @@
       "practice_wed": "LIMITED",
       "practice_thu": "FULL",
       "practice_fri": "FULL",
-      "practice_sat": null,
+      "practice_sat": "FULL",
       "trend": "ARRIVING",
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": null,
@@ -3587,12 +3795,13 @@
       "practice_wed": "DNP",
       "practice_thu": "LIMITED",
       "practice_fri": "LIMITED",
-      "practice_sat": null,
+      "practice_sat": "LIMITED",
       "trend": "IMPROVING",
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": "Ankle",
@@ -3612,7 +3821,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": "Thigh",
@@ -3632,7 +3842,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": null,
@@ -3652,7 +3863,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": "Ankle",
@@ -3672,7 +3884,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": null,
@@ -3687,12 +3900,13 @@
       "practice_wed": "LIMITED",
       "practice_thu": "LIMITED",
       "practice_fri": "FULL",
-      "practice_sat": null,
+      "practice_sat": "FULL",
       "trend": "ARRIVING",
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": null,
@@ -3712,7 +3926,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": null,
@@ -3727,12 +3942,13 @@
       "practice_wed": "DNP",
       "practice_thu": "DNP",
       "practice_fri": "LIMITED",
-      "practice_sat": null,
+      "practice_sat": "LIMITED",
       "trend": "IMPROVING",
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": null,
@@ -3752,7 +3968,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": "Thigh",
@@ -3767,12 +3984,13 @@
       "practice_wed": "LIMITED",
       "practice_thu": "FULL",
       "practice_fri": "FULL",
-      "practice_sat": null,
+      "practice_sat": "FULL",
       "trend": "ARRIVING",
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": null,
@@ -3792,7 +4010,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": null,
@@ -3812,7 +4031,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": "Elbow",
@@ -3832,7 +4052,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": null,
@@ -3852,7 +4073,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": null,
@@ -3867,17 +4089,18 @@
       "practice_wed": null,
       "practice_thu": "DNP",
       "practice_fri": "DNP",
-      "practice_sat": null,
-      "trend": "DNP_ALL_WEEK",
+      "practice_sat": "FULL",
+      "trend": "ARRIVING",
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": null,
       "game_status": null,
-      "full_participation_final": false
+      "full_participation_final": true
     },
     {
       "player": "Jackson Powers-Johnson",
@@ -3892,7 +4115,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": "Achilles",
@@ -3912,7 +4136,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": null,
@@ -3932,7 +4157,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": "Abdomen, Groin",
@@ -3947,12 +4173,13 @@
       "practice_wed": null,
       "practice_thu": "LIMITED",
       "practice_fri": "FULL",
-      "practice_sat": null,
+      "practice_sat": "FULL",
       "trend": "ARRIVING",
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": null,
@@ -3972,7 +4199,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": null,
@@ -3987,12 +4215,13 @@
       "practice_wed": null,
       "practice_thu": "LIMITED",
       "practice_fri": "LIMITED",
-      "practice_sat": null,
+      "practice_sat": "LIMITED",
       "trend": "LIMITED_STEADY",
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": null,
@@ -4012,7 +4241,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": "Hamstring",
@@ -4032,7 +4262,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": null,
@@ -4052,7 +4283,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": "Knee, Ankle",
@@ -4072,7 +4304,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": null,
@@ -4092,7 +4325,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": null,
@@ -4112,7 +4346,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": null,
@@ -4132,7 +4367,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": null,
@@ -4152,7 +4388,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": "Hamstring",
@@ -4167,16 +4404,17 @@
       "practice_wed": null,
       "practice_thu": "FULL",
       "practice_fri": "LIMITED",
-      "practice_sat": null,
+      "practice_sat": "LIMITED",
       "trend": "DECLINING",
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
-      "injury": null,
-      "game_status": null,
+      "injury": "Knee, Calf",
+      "game_status": "Questionable",
       "full_participation_final": false
     },
     {
@@ -4192,7 +4430,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": null,
@@ -4212,7 +4451,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": null,
@@ -4232,7 +4472,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": "Hamstring",
@@ -4252,7 +4493,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": "Knee",
@@ -4272,7 +4514,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": null,
@@ -4292,7 +4535,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": "Quadricep",
@@ -4312,7 +4556,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": "Toe",
@@ -4332,7 +4577,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": null,
@@ -4352,7 +4598,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": null,
@@ -4372,7 +4619,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": null,
@@ -4392,7 +4640,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": null,
@@ -4412,7 +4661,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": null,
@@ -4432,7 +4682,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": "Knee",
@@ -4452,7 +4703,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": "Ankle",
@@ -4472,7 +4724,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": "Calf",
@@ -4487,12 +4740,13 @@
       "practice_wed": "FULL",
       "practice_thu": "FULL",
       "practice_fri": "FULL",
-      "practice_sat": null,
+      "practice_sat": "FULL",
       "trend": "FULL_ALL_WEEK",
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": null,
@@ -4512,7 +4766,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": null,
@@ -4532,7 +4787,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": null,
@@ -4552,7 +4808,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": null,
@@ -4572,7 +4829,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": null,
@@ -4592,7 +4850,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": null,
@@ -4612,7 +4871,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": "Ankle",
@@ -4632,7 +4892,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": null,
@@ -4652,7 +4913,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": null,
@@ -4672,7 +4934,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": null,
@@ -4692,7 +4955,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": "Ankle",
@@ -4712,7 +4976,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": "Ankle",
@@ -4727,16 +4992,17 @@
       "practice_wed": null,
       "practice_thu": "FULL",
       "practice_fri": "FULL",
-      "practice_sat": null,
+      "practice_sat": "FULL",
       "trend": "FULL_ALL_WEEK",
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
-      "injury": null,
-      "game_status": null,
+      "injury": "Groin",
+      "game_status": "Questionable",
       "full_participation_final": true
     },
     {
@@ -4752,7 +5018,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": "Thumb",
@@ -4772,7 +5039,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": "Groin",
@@ -4787,12 +5055,13 @@
       "practice_wed": "LIMITED",
       "practice_thu": "LIMITED",
       "practice_fri": "FULL",
-      "practice_sat": null,
+      "practice_sat": "FULL",
       "trend": "ARRIVING",
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": null,
@@ -4807,16 +5076,17 @@
       "practice_wed": null,
       "practice_thu": "FULL",
       "practice_fri": "FULL",
-      "practice_sat": null,
+      "practice_sat": "FULL",
       "trend": "FULL_ALL_WEEK",
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
-      "injury": null,
-      "game_status": null,
+      "injury": "Knee",
+      "game_status": "Out",
       "full_participation_final": true
     },
     {
@@ -4832,7 +5102,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": "Finger",
@@ -4852,7 +5123,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": null,
@@ -4867,12 +5139,13 @@
       "practice_wed": null,
       "practice_thu": "LIMITED",
       "practice_fri": "FULL",
-      "practice_sat": null,
+      "practice_sat": "FULL",
       "trend": "ARRIVING",
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": null,
@@ -4892,7 +5165,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": "Neck, Shoulder",
@@ -4912,7 +5186,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": null,
@@ -4932,7 +5207,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": "Concussion",
@@ -4952,7 +5228,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": "Hamstring, Wrist",
@@ -4972,7 +5249,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": null,
@@ -4992,7 +5270,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": null,
@@ -5012,7 +5291,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": "Groin",
@@ -5032,7 +5312,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": "Hip",
@@ -5052,7 +5333,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": "Knee",
@@ -5072,7 +5354,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": null,
@@ -5092,7 +5375,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": null,
@@ -5112,7 +5396,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": null,
@@ -5132,7 +5417,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": "Calf",
@@ -5152,7 +5438,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": "Groin",
@@ -5172,7 +5459,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": null,
@@ -5192,7 +5480,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": "Triceps",
@@ -5212,7 +5501,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": "Neck, Shoulder",
@@ -5232,7 +5522,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": null,
@@ -5252,7 +5543,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": null,
@@ -5272,7 +5564,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": null,
@@ -5292,7 +5585,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": null,
@@ -5312,7 +5606,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": null,
@@ -5332,7 +5627,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": "Shoulder",
@@ -5352,7 +5648,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": null,
@@ -5372,7 +5669,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": null,
@@ -5392,7 +5690,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": null,
@@ -5412,7 +5711,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": null,
@@ -5432,7 +5732,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": null,
@@ -5452,7 +5753,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": null,
@@ -5472,7 +5774,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": null,
@@ -5492,7 +5795,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": null,
@@ -5512,7 +5816,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": null,
@@ -5532,7 +5837,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": "Back",
@@ -5552,7 +5858,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": null,
@@ -5572,7 +5879,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": "Knee",
@@ -5592,7 +5900,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": null,
@@ -5612,7 +5921,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": null,
@@ -5632,7 +5942,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": null,
@@ -5652,7 +5963,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": "Achilles",
@@ -5672,7 +5984,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": null,
@@ -5687,12 +6000,13 @@
       "practice_wed": null,
       "practice_thu": "DNP",
       "practice_fri": "LIMITED",
-      "practice_sat": null,
+      "practice_sat": "LIMITED",
       "trend": "IMPROVING",
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": null,
@@ -5712,7 +6026,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": null,
@@ -5732,7 +6047,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": null,
@@ -5752,7 +6068,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": null,
@@ -5772,7 +6089,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": null,
@@ -5792,7 +6110,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": null,
@@ -5812,7 +6131,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": null,
@@ -5832,7 +6152,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": "Hamstring",
@@ -5852,7 +6173,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": "Calf",
@@ -5872,7 +6194,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": "Rib",
@@ -5892,7 +6215,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": "Ankle",
@@ -5912,7 +6236,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": "Hand",
@@ -5927,12 +6252,13 @@
       "practice_wed": "DNP",
       "practice_thu": "DNP",
       "practice_fri": "DNP",
-      "practice_sat": null,
+      "practice_sat": "DNP",
       "trend": "DNP_ALL_WEEK",
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": "Ankle, Groin",
@@ -5952,7 +6278,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": "Knee",
@@ -5972,7 +6299,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": null,
@@ -5992,7 +6320,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": "Concussion",
@@ -6012,7 +6341,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": "Shoulder",
@@ -6032,7 +6362,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": null,
@@ -6052,7 +6383,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": "Stinger",
@@ -6067,16 +6399,17 @@
       "practice_wed": null,
       "practice_thu": "DNP",
       "practice_fri": "DNP",
-      "practice_sat": null,
+      "practice_sat": "DNP",
       "trend": "DNP_ALL_WEEK",
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
-      "injury": null,
-      "game_status": null,
+      "injury": "Ankle",
+      "game_status": "Out",
       "full_participation_final": false
     },
     {
@@ -6092,7 +6425,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": null,
@@ -6112,7 +6446,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": "Back",
@@ -6132,7 +6467,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": null,
@@ -6152,7 +6488,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": null,
@@ -6172,7 +6509,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": "Neck",
@@ -6192,7 +6530,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": null,
@@ -6212,7 +6551,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": null,
@@ -6232,7 +6572,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": "Knee",
@@ -6247,12 +6588,13 @@
       "practice_wed": "LIMITED",
       "practice_thu": "LIMITED",
       "practice_fri": "FULL",
-      "practice_sat": null,
+      "practice_sat": "FULL",
       "trend": "ARRIVING",
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": null,
@@ -6272,7 +6614,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": null,
@@ -6292,7 +6635,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": null,
@@ -6307,16 +6651,17 @@
       "practice_wed": "LIMITED",
       "practice_thu": "LIMITED",
       "practice_fri": "LIMITED",
-      "practice_sat": null,
+      "practice_sat": "LIMITED",
       "trend": "LIMITED_STEADY",
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
-      "injury": "Hip",
-      "game_status": "Questionable",
+      "injury": null,
+      "game_status": null,
       "full_participation_final": false
     },
     {
@@ -6332,7 +6677,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": null,
@@ -6352,7 +6698,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": null,
@@ -6372,7 +6719,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": null,
@@ -6392,7 +6740,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": "Knee",
@@ -6412,7 +6761,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": "Knee",
@@ -6432,7 +6782,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": null,
@@ -6452,7 +6803,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": null,
@@ -6472,7 +6824,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": "Shoulder",
@@ -6492,7 +6845,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": "Hamstring",
@@ -6507,12 +6861,13 @@
       "practice_wed": "FULL",
       "practice_thu": "FULL",
       "practice_fri": "FULL",
-      "practice_sat": null,
+      "practice_sat": "FULL",
       "trend": "FULL_ALL_WEEK",
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": null,
@@ -6532,7 +6887,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": null,
@@ -6552,7 +6908,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": "Ankle",
@@ -6572,7 +6929,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": "Hamstring",
@@ -6592,7 +6950,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": null,
@@ -6612,7 +6971,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": null,
@@ -6632,7 +6992,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": null,
@@ -6652,7 +7013,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": null,
@@ -6672,7 +7034,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": "Ankle",
@@ -6692,7 +7055,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": "Hamstring",
@@ -6707,12 +7071,13 @@
       "practice_wed": "DNP",
       "practice_thu": "DNP",
       "practice_fri": "DNP",
-      "practice_sat": null,
+      "practice_sat": "DNP",
       "trend": "DNP_ALL_WEEK",
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": "Illness",
@@ -6732,7 +7097,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": null,
@@ -6747,16 +7113,17 @@
       "practice_wed": null,
       "practice_thu": null,
       "practice_fri": "LIMITED",
-      "practice_sat": null,
-      "trend": "LIMITED_SINGLE",
+      "practice_sat": "DNP",
+      "trend": "DECLINING",
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
-      "injury": null,
-      "game_status": null,
+      "injury": "Back, Back",
+      "game_status": "Questionable",
       "full_participation_final": false
     },
     {
@@ -6772,7 +7139,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": "Knee, Foot",
@@ -6792,7 +7160,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": "Knee",
@@ -6812,7 +7181,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": "Ankle",
@@ -6832,7 +7202,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": null,
@@ -6852,7 +7223,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": null,
@@ -6872,7 +7244,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": null,
@@ -6892,7 +7265,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": null,
@@ -6912,7 +7286,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": "Hamstring",
@@ -6927,12 +7302,13 @@
       "practice_wed": "FULL",
       "practice_thu": "FULL",
       "practice_fri": "FULL",
-      "practice_sat": null,
+      "practice_sat": "FULL",
       "trend": "FULL_ALL_WEEK",
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": "Knee",
@@ -6952,7 +7328,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": "Shoulder",
@@ -6972,7 +7349,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": null,
@@ -6992,7 +7370,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": "Knee",
@@ -7012,7 +7391,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": null,
@@ -7032,7 +7412,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": "Ankle",
@@ -7052,7 +7433,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": "Quadricep",
@@ -7072,7 +7454,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": null,
@@ -7092,7 +7475,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": "Hamstring",
@@ -7112,7 +7496,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": "Ankle, Hamstring",
@@ -7132,7 +7517,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": "Knee",
@@ -7147,12 +7533,13 @@
       "practice_wed": null,
       "practice_thu": "DNP",
       "practice_fri": "LIMITED",
-      "practice_sat": null,
+      "practice_sat": "LIMITED",
       "trend": "IMPROVING",
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": null,
@@ -7167,17 +7554,18 @@
       "practice_wed": null,
       "practice_thu": null,
       "practice_fri": "DNP",
-      "practice_sat": null,
-      "trend": "DNP_SINGLE",
+      "practice_sat": "FULL",
+      "trend": "ARRIVING",
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": null,
       "game_status": null,
-      "full_participation_final": false
+      "full_participation_final": true
     },
     {
       "player": "Theo Benedet",
@@ -7192,7 +7580,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": null,
@@ -7207,17 +7596,18 @@
       "practice_wed": null,
       "practice_thu": "LIMITED",
       "practice_fri": "LIMITED",
-      "practice_sat": null,
-      "trend": "LIMITED_STEADY",
+      "practice_sat": "FULL",
+      "trend": "ARRIVING",
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
-      "injury": null,
-      "game_status": null,
-      "full_participation_final": false
+      "injury": "Calf",
+      "game_status": "Questionable",
+      "full_participation_final": true
     },
     {
       "player": "Tim Keenan III",
@@ -7232,7 +7622,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": "Knee",
@@ -7247,12 +7638,13 @@
       "practice_wed": null,
       "practice_thu": "LIMITED",
       "practice_fri": "LIMITED",
-      "practice_sat": null,
+      "practice_sat": "LIMITED",
       "trend": "LIMITED_STEADY",
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": null,
@@ -7272,7 +7664,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": "Stinger",
@@ -7292,7 +7685,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": null,
@@ -7312,7 +7706,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": null,
@@ -7332,7 +7727,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": "Shoulder",
@@ -7352,7 +7748,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": null,
@@ -7372,7 +7769,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": null,
@@ -7392,7 +7790,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": null,
@@ -7412,7 +7811,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": null,
@@ -7432,7 +7832,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": null,
@@ -7452,7 +7853,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": null,
@@ -7472,7 +7874,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": "Ankle",
@@ -7492,7 +7895,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": null,
@@ -7512,7 +7916,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": "Thumb",
@@ -7532,7 +7937,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": "Ankle",
@@ -7552,7 +7958,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": null,
@@ -7572,7 +7979,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": "Groin",
@@ -7592,7 +8000,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": null,
@@ -7612,7 +8021,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": "Shoulder, Neck",
@@ -7632,7 +8042,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": null,
@@ -7652,7 +8063,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": "Concussion",
@@ -7672,7 +8084,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": "Hamstring",
@@ -7692,7 +8105,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": null,
@@ -7712,7 +8126,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": null,
@@ -7732,7 +8147,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": null,
@@ -7752,7 +8168,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": "Hamstring",
@@ -7772,7 +8189,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": "Knee",
@@ -7792,7 +8210,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": "Shin",
@@ -7812,7 +8231,8 @@
       "days_captured": [
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [],
       "injury": null,
