@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T02:40:09+00:00",
+  "generated_at": "2026-11-29T09:29:40+00:00",
   "week": null,
   "week_of": "2026-11-25",
   "snapshots_used": [
@@ -9,7 +9,8 @@
     "practice-2026-11-27-1010.json",
     "practice-2026-11-28-0333.json",
     "practice-2026-11-28-0929.json",
-    "practice-2026-11-29-0240.json"
+    "practice-2026-11-29-0240.json",
+    "practice-2026-11-29-0929.json"
   ],
   "snapshots_excluded_other_weeks": [
     {
@@ -672,6 +673,13 @@
       "stamped": "Sunday",
       "filed_for": "Saturday",
       "why": "captured before 15:00 UTC, so it carries the previous day's column"
+    },
+    {
+      "file": "practice-2026-11-29-0929.json",
+      "captured_at": "2026-11-29T09:29:40+00:00",
+      "stamped": "Sunday",
+      "filed_for": "Saturday",
+      "why": "captured before 15:00 UTC, so it carries the previous day's column"
     }
   ],
   "days_captured": [
@@ -781,6 +789,7 @@
     "Saturday": [
       "CAR",
       "CLE",
+      "IND",
       "NYG",
       "NYJ",
       "TB"
@@ -799,7 +808,6 @@
       "DET",
       "GB",
       "HOU",
-      "IND",
       "JAX",
       "KC",
       "LAC",
@@ -821,7 +829,7 @@
     "Wednesday": "2026-11-26T10:04:01+00:00",
     "Thursday": "2026-11-27T10:10:09+00:00",
     "Friday": "2026-11-28T09:29:20+00:00",
-    "Saturday": "2026-11-29T02:40:09+00:00"
+    "Saturday": "2026-11-29T09:29:40+00:00"
   },
   "caveat": "Participation only. FULL means the club filed Full Participation -- not that no snap limit exists. A day never captured cannot be recovered from any source. Built from the practice week beginning 2026-11-25; 87 capture(s) from other weeks were excluded rather than read into these columns, so a day listed in days_missing is missing THIS week and is not filled from the week before.",
   "players": 353,
@@ -1128,7 +1136,7 @@
       "practice_wed": "DNP",
       "practice_thu": "FULL",
       "practice_fri": "DNP",
-      "practice_sat": null,
+      "practice_sat": "DNP",
       "trend": "MIXED",
       "days_captured": [
         "Wednesday",
@@ -1506,7 +1514,7 @@
       "practice_wed": "FULL",
       "practice_thu": "FULL",
       "practice_fri": "FULL",
-      "practice_sat": null,
+      "practice_sat": "FULL",
       "trend": "FULL_ALL_WEEK",
       "days_captured": [
         "Wednesday",
@@ -1968,7 +1976,7 @@
       "practice_wed": "FULL",
       "practice_thu": "FULL",
       "practice_fri": "FULL",
-      "practice_sat": null,
+      "practice_sat": "FULL",
       "trend": "FULL_ALL_WEEK",
       "days_captured": [
         "Wednesday",
@@ -1977,8 +1985,8 @@
         "Saturday"
       ],
       "days_missing": [],
-      "injury": "Groin",
-      "game_status": "Questionable",
+      "injury": null,
+      "game_status": null,
       "full_participation_final": true
     },
     {
@@ -2157,7 +2165,7 @@
       "practice_wed": "DNP",
       "practice_thu": "DNP",
       "practice_fri": "DNP",
-      "practice_sat": null,
+      "practice_sat": "DNP",
       "trend": "DNP_ALL_WEEK",
       "days_captured": [
         "Wednesday",
@@ -3186,7 +3194,7 @@
       "practice_wed": "DNP",
       "practice_thu": "FULL",
       "practice_fri": "FULL",
-      "practice_sat": null,
+      "practice_sat": "FULL",
       "trend": "ARRIVING",
       "days_captured": [
         "Wednesday",
@@ -3753,7 +3761,7 @@
       "practice_wed": null,
       "practice_thu": "DNP",
       "practice_fri": "FULL",
-      "practice_sat": null,
+      "practice_sat": "FULL",
       "trend": "ARRIVING",
       "days_captured": [
         "Wednesday",
@@ -4488,7 +4496,7 @@
       "practice_wed": "DNP",
       "practice_thu": "DNP",
       "practice_fri": "DNP",
-      "practice_sat": null,
+      "practice_sat": "DNP",
       "trend": "DNP_ALL_WEEK",
       "days_captured": [
         "Wednesday",
@@ -4719,7 +4727,7 @@
       "practice_wed": "DNP",
       "practice_thu": "DNP",
       "practice_fri": "DNP",
-      "practice_sat": null,
+      "practice_sat": "DNP",
       "trend": "DNP_ALL_WEEK",
       "days_captured": [
         "Wednesday",
@@ -7008,7 +7016,7 @@
       "practice_wed": "FULL",
       "practice_thu": "FULL",
       "practice_fri": "FULL",
-      "practice_sat": null,
+      "practice_sat": "FULL",
       "trend": "FULL_ALL_WEEK",
       "days_captured": [
         "Wednesday",
@@ -7050,7 +7058,7 @@
       "practice_wed": "DNP",
       "practice_thu": "DNP",
       "practice_fri": "DNP",
-      "practice_sat": null,
+      "practice_sat": "DNP",
       "trend": "DNP_ALL_WEEK",
       "days_captured": [
         "Wednesday",
@@ -8079,7 +8087,7 @@
       "practice_wed": "DNP",
       "practice_thu": "DNP",
       "practice_fri": "DNP",
-      "practice_sat": null,
+      "practice_sat": "DNP",
       "trend": "DNP_ALL_WEEK",
       "days_captured": [
         "Wednesday",
