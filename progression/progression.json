@@ -1,9 +1,10 @@
 {
-  "generated_at": "2026-12-03T21:12:16+00:00",
+  "generated_at": "2026-12-04T02:34:07+00:00",
   "week": null,
   "week_of": "2026-12-02",
   "snapshots_used": [
-    "practice-2026-12-03-2112.json"
+    "practice-2026-12-03-2112.json",
+    "practice-2026-12-04-0234.json"
   ],
   "snapshots_excluded_other_weeks": [
     {
@@ -673,7 +674,15 @@
     }
   ],
   "snapshots_ignored_as_stale": [],
-  "snapshots_reattributed": [],
+  "snapshots_reattributed": [
+    {
+      "file": "practice-2026-12-04-0234.json",
+      "captured_at": "2026-12-04T02:34:07+00:00",
+      "stamped": "Friday",
+      "filed_for": "Thursday",
+      "why": "captured before 15:00 UTC, so it carries the previous day's column"
+    }
+  ],
   "days_captured": [
     "Thursday"
   ],
@@ -690,6 +699,7 @@
       "CHI",
       "CIN",
       "CLE",
+      "DAL",
       "DEN",
       "DET",
       "GB",
@@ -713,10 +723,10 @@
   },
   "clubs_not_filing_optional_day": {},
   "day_captured_at": {
-    "Thursday": "2026-12-03T21:12:15+00:00"
+    "Thursday": "2026-12-04T02:34:07+00:00"
   },
   "caveat": "Participation only. FULL means the club filed Full Participation -- not that no snap limit exists. A day never captured cannot be recovered from any source. Built from the practice week beginning 2026-12-02; 95 capture(s) from other weeks were excluded rather than read into these columns, so a day listed in days_missing is missing THIS week and is not filled from the week before.",
-  "players": 284,
+  "players": 319,
   "progression": [
     {
       "player": "Aaron Brewer",
@@ -766,10 +776,10 @@
       "team": "LAC",
       "position": "DE",
       "practice_wed": null,
-      "practice_thu": "DNP",
+      "practice_thu": "LIMITED",
       "practice_fri": null,
       "practice_sat": null,
-      "trend": "DNP_SINGLE",
+      "trend": "LIMITED_SINGLE",
       "days_captured": [
         "Thursday"
       ],
@@ -850,10 +860,10 @@
       "team": "TEN",
       "position": "CB",
       "practice_wed": null,
-      "practice_thu": "LIMITED",
+      "practice_thu": "FULL",
       "practice_fri": null,
       "practice_sat": null,
-      "trend": "LIMITED_SINGLE",
+      "trend": "FULL_SINGLE",
       "days_captured": [
         "Thursday"
       ],
@@ -863,7 +873,7 @@
       ],
       "injury": null,
       "game_status": null,
-      "full_participation_final": false
+      "full_participation_final": true
     },
     {
       "player": "Amik Robertson",
@@ -892,10 +902,10 @@
       "team": "WAS",
       "position": "T",
       "practice_wed": null,
-      "practice_thu": "DNP",
+      "practice_thu": "FULL",
       "practice_fri": null,
       "practice_sat": null,
-      "trend": "DNP_SINGLE",
+      "trend": "FULL_SINGLE",
       "days_captured": [
         "Thursday"
       ],
@@ -905,7 +915,7 @@
       ],
       "injury": null,
       "game_status": null,
-      "full_participation_final": false
+      "full_participation_final": true
     },
     {
       "player": "Andru Phillips",
@@ -913,10 +923,10 @@
       "team": "NYG",
       "position": "CB",
       "practice_wed": null,
-      "practice_thu": "LIMITED",
+      "practice_thu": "FULL",
       "practice_fri": null,
       "practice_sat": null,
-      "trend": "LIMITED_SINGLE",
+      "trend": "FULL_SINGLE",
       "days_captured": [
         "Thursday"
       ],
@@ -926,7 +936,7 @@
       ],
       "injury": null,
       "game_status": null,
-      "full_participation_final": false
+      "full_participation_final": true
     },
     {
       "player": "Antoine Winfield Jr.",
@@ -1039,10 +1049,10 @@
       "team": "WAS",
       "position": "RB",
       "practice_wed": null,
-      "practice_thu": "LIMITED",
+      "practice_thu": "DNP",
       "practice_fri": null,
       "practice_sat": null,
-      "trend": "LIMITED_SINGLE",
+      "trend": "DNP_SINGLE",
       "days_captured": [
         "Thursday"
       ],
@@ -1165,10 +1175,10 @@
       "team": "ATL",
       "position": "RB",
       "practice_wed": null,
-      "practice_thu": "LIMITED",
+      "practice_thu": "FULL",
       "practice_fri": null,
       "practice_sat": null,
-      "trend": "LIMITED_SINGLE",
+      "trend": "FULL_SINGLE",
       "days_captured": [
         "Thursday"
       ],
@@ -1178,7 +1188,7 @@
       ],
       "injury": null,
       "game_status": null,
-      "full_participation_final": false
+      "full_participation_final": true
     },
     {
       "player": "Billy Bowman Jr.",
@@ -1249,10 +1259,10 @@
       "team": "CAR",
       "position": "LB",
       "practice_wed": null,
-      "practice_thu": "FULL",
+      "practice_thu": "LIMITED",
       "practice_fri": null,
       "practice_sat": null,
-      "trend": "FULL_SINGLE",
+      "trend": "LIMITED_SINGLE",
       "days_captured": [
         "Thursday"
       ],
@@ -1262,7 +1272,7 @@
       ],
       "injury": null,
       "game_status": null,
-      "full_participation_final": true
+      "full_participation_final": false
     },
     {
       "player": "Bradley Pinion",
@@ -1501,10 +1511,10 @@
       "team": "ARI",
       "position": "S",
       "practice_wed": null,
-      "practice_thu": "DNP",
+      "practice_thu": "FULL",
       "practice_fri": null,
       "practice_sat": null,
-      "trend": "DNP_SINGLE",
+      "trend": "FULL_SINGLE",
       "days_captured": [
         "Thursday"
       ],
@@ -1514,7 +1524,7 @@
       ],
       "injury": null,
       "game_status": null,
-      "full_participation_final": false
+      "full_participation_final": true
     },
     {
       "player": "C.J. Stroud",
@@ -1648,10 +1658,10 @@
       "team": "TB",
       "position": "DT",
       "practice_wed": null,
-      "practice_thu": "LIMITED",
+      "practice_thu": "FULL",
       "practice_fri": null,
       "practice_sat": null,
-      "trend": "LIMITED_SINGLE",
+      "trend": "FULL_SINGLE",
       "days_captured": [
         "Thursday"
       ],
@@ -1661,7 +1671,7 @@
       ],
       "injury": null,
       "game_status": null,
-      "full_participation_final": false
+      "full_participation_final": true
     },
     {
       "player": "Cam Skattebo",
@@ -1685,15 +1695,36 @@
       "full_participation_final": false
     },
     {
+      "player": "Cameron Thomas",
+      "player_slug": "cameron-thomas",
+      "team": "ATL",
+      "position": "DE",
+      "practice_wed": null,
+      "practice_thu": "LIMITED",
+      "practice_fri": null,
+      "practice_sat": null,
+      "trend": "LIMITED_SINGLE",
+      "days_captured": [
+        "Thursday"
+      ],
+      "days_missing": [
+        "Wednesday",
+        "Friday"
+      ],
+      "injury": null,
+      "game_status": null,
+      "full_participation_final": false
+    },
+    {
       "player": "Carlton Davis III",
       "player_slug": "carlton-davis",
       "team": "NE",
       "position": "CB",
       "practice_wed": null,
-      "practice_thu": "DNP",
+      "practice_thu": "LIMITED",
       "practice_fri": null,
       "practice_sat": null,
-      "trend": "DNP_SINGLE",
+      "trend": "LIMITED_SINGLE",
       "days_captured": [
         "Thursday"
       ],
@@ -2026,10 +2057,10 @@
       "team": "CAR",
       "position": "RB",
       "practice_wed": null,
-      "practice_thu": "DNP",
+      "practice_thu": "FULL",
       "practice_fri": null,
       "practice_sat": null,
-      "trend": "DNP_SINGLE",
+      "trend": "FULL_SINGLE",
       "days_captured": [
         "Thursday"
       ],
@@ -2039,7 +2070,7 @@
       ],
       "injury": null,
       "game_status": null,
-      "full_participation_final": false
+      "full_participation_final": true
     },
     {
       "player": "Chuck Clark",
@@ -2194,10 +2225,10 @@
       "team": "DEN",
       "position": "WR",
       "practice_wed": null,
-      "practice_thu": "LIMITED",
+      "practice_thu": "FULL",
       "practice_fri": null,
       "practice_sat": null,
-      "trend": "LIMITED_SINGLE",
+      "trend": "FULL_SINGLE",
       "days_captured": [
         "Thursday"
       ],
@@ -2207,13 +2238,34 @@
       ],
       "injury": null,
       "game_status": null,
-      "full_participation_final": false
+      "full_participation_final": true
     },
     {
       "player": "DJ Reader",
       "player_slug": "d-j-reader",
       "team": "NYG",
       "position": "DT",
+      "practice_wed": null,
+      "practice_thu": "FULL",
+      "practice_fri": null,
+      "practice_sat": null,
+      "trend": "FULL_SINGLE",
+      "days_captured": [
+        "Thursday"
+      ],
+      "days_missing": [
+        "Wednesday",
+        "Friday"
+      ],
+      "injury": null,
+      "game_status": null,
+      "full_participation_final": true
+    },
+    {
+      "player": "DJ Wonnum",
+      "player_slug": "d-j-wonnum",
+      "team": "DET",
+      "position": "DE",
       "practice_wed": null,
       "practice_thu": "LIMITED",
       "practice_fri": null,
@@ -2231,10 +2283,10 @@
       "full_participation_final": false
     },
     {
-      "player": "DJ Wonnum",
-      "player_slug": "d-j-wonnum",
-      "team": "DET",
-      "position": "DE",
+      "player": "DK Metcalf",
+      "player_slug": "d-k-metcalf",
+      "team": "PIT",
+      "position": "WR",
       "practice_wed": null,
       "practice_thu": "LIMITED",
       "practice_fri": null,
@@ -2425,10 +2477,31 @@
       "team": "PIT",
       "position": "TE",
       "practice_wed": null,
-      "practice_thu": "DNP",
+      "practice_thu": "FULL",
       "practice_fri": null,
       "practice_sat": null,
-      "trend": "DNP_SINGLE",
+      "trend": "FULL_SINGLE",
+      "days_captured": [
+        "Thursday"
+      ],
+      "days_missing": [
+        "Wednesday",
+        "Friday"
+      ],
+      "injury": null,
+      "game_status": null,
+      "full_participation_final": true
+    },
+    {
+      "player": "Darnell Wright",
+      "player_slug": "darnell-wright",
+      "team": "CHI",
+      "position": "T",
+      "practice_wed": null,
+      "practice_thu": "LIMITED",
+      "practice_fri": null,
+      "practice_sat": null,
+      "trend": "LIMITED_SINGLE",
       "days_captured": [
         "Thursday"
       ],
@@ -2446,10 +2519,10 @@
       "team": "CAR",
       "position": "TE",
       "practice_wed": null,
-      "practice_thu": "DNP",
+      "practice_thu": "LIMITED",
       "practice_fri": null,
       "practice_sat": null,
-      "trend": "DNP_SINGLE",
+      "trend": "LIMITED_SINGLE",
       "days_captured": [
         "Thursday"
       ],
@@ -2509,10 +2582,10 @@
       "team": "LAC",
       "position": "TE",
       "practice_wed": null,
-      "practice_thu": "DNP",
+      "practice_thu": "LIMITED",
       "practice_fri": null,
       "practice_sat": null,
-      "trend": "DNP_SINGLE",
+      "trend": "LIMITED_SINGLE",
       "days_captured": [
         "Thursday"
       ],
@@ -2593,10 +2666,10 @@
       "team": "PHI",
       "position": "WR",
       "practice_wed": null,
-      "practice_thu": "DNP",
+      "practice_thu": "LIMITED",
       "practice_fri": null,
       "practice_sat": null,
-      "trend": "DNP_SINGLE",
+      "trend": "LIMITED_SINGLE",
       "days_captured": [
         "Thursday"
       ],
@@ -2635,10 +2708,10 @@
       "team": "JAX",
       "position": "LB",
       "practice_wed": null,
-      "practice_thu": "LIMITED",
+      "practice_thu": "FULL",
       "practice_fri": null,
       "practice_sat": null,
-      "trend": "LIMITED_SINGLE",
+      "trend": "FULL_SINGLE",
       "days_captured": [
         "Thursday"
       ],
@@ -2648,7 +2721,7 @@
       ],
       "injury": null,
       "game_status": null,
-      "full_participation_final": false
+      "full_participation_final": true
     },
     {
       "player": "Denzel Boston",
@@ -2754,6 +2827,27 @@
       "injury": null,
       "game_status": null,
       "full_participation_final": false
+    },
+    {
+      "player": "Devin Moore",
+      "player_slug": "devin-moore-2",
+      "team": "DAL",
+      "position": "CB",
+      "practice_wed": null,
+      "practice_thu": "FULL",
+      "practice_fri": null,
+      "practice_sat": null,
+      "trend": "FULL_SINGLE",
+      "days_captured": [
+        "Thursday"
+      ],
+      "days_missing": [
+        "Wednesday",
+        "Friday"
+      ],
+      "injury": null,
+      "game_status": null,
+      "full_participation_final": true
     },
     {
       "player": "Divine Deablo",
@@ -2908,10 +3002,10 @@
       "team": "HOU",
       "position": "G",
       "practice_wed": null,
-      "practice_thu": "LIMITED",
+      "practice_thu": "FULL",
       "practice_fri": null,
       "practice_sat": null,
-      "trend": "LIMITED_SINGLE",
+      "trend": "FULL_SINGLE",
       "days_captured": [
         "Thursday"
       ],
@@ -2921,7 +3015,7 @@
       ],
       "injury": null,
       "game_status": null,
-      "full_participation_final": false
+      "full_participation_final": true
     },
     {
       "player": "Eku Leota",
@@ -3160,10 +3254,10 @@
       "team": "CLE",
       "position": "S",
       "practice_wed": null,
-      "practice_thu": "LIMITED",
+      "practice_thu": "FULL",
       "practice_fri": null,
       "practice_sat": null,
-      "trend": "LIMITED_SINGLE",
+      "trend": "FULL_SINGLE",
       "days_captured": [
         "Thursday"
       ],
@@ -3173,7 +3267,7 @@
       ],
       "injury": null,
       "game_status": null,
-      "full_participation_final": false
+      "full_participation_final": true
     },
     {
       "player": "Greg Dulcich",
@@ -3202,10 +3296,10 @@
       "team": "CLE",
       "position": "TE",
       "practice_wed": null,
-      "practice_thu": "DNP",
+      "practice_thu": "LIMITED",
       "practice_fri": null,
       "practice_sat": null,
-      "trend": "DNP_SINGLE",
+      "trend": "LIMITED_SINGLE",
       "days_captured": [
         "Thursday"
       ],
@@ -3223,10 +3317,10 @@
       "team": "ARI",
       "position": "WR",
       "practice_wed": null,
-      "practice_thu": "LIMITED",
+      "practice_thu": "FULL",
       "practice_fri": null,
       "practice_sat": null,
-      "trend": "LIMITED_SINGLE",
+      "trend": "FULL_SINGLE",
       "days_captured": [
         "Thursday"
       ],
@@ -3236,7 +3330,7 @@
       ],
       "injury": null,
       "game_status": null,
-      "full_participation_final": false
+      "full_participation_final": true
     },
     {
       "player": "Hayden Large",
@@ -3265,10 +3359,10 @@
       "team": "ARI",
       "position": "C",
       "practice_wed": null,
-      "practice_thu": "DNP",
+      "practice_thu": "FULL",
       "practice_fri": null,
       "practice_sat": null,
-      "trend": "DNP_SINGLE",
+      "trend": "FULL_SINGLE",
       "days_captured": [
         "Thursday"
       ],
@@ -3278,7 +3372,7 @@
       ],
       "injury": null,
       "game_status": null,
-      "full_participation_final": false
+      "full_participation_final": true
     },
     {
       "player": "Isaac Seumalo",
@@ -3286,10 +3380,10 @@
       "team": "ARI",
       "position": "G",
       "practice_wed": null,
-      "practice_thu": "DNP",
+      "practice_thu": "FULL",
       "practice_fri": null,
       "practice_sat": null,
-      "trend": "DNP_SINGLE",
+      "trend": "FULL_SINGLE",
       "days_captured": [
         "Thursday"
       ],
@@ -3299,7 +3393,7 @@
       ],
       "injury": null,
       "game_status": null,
-      "full_participation_final": false
+      "full_participation_final": true
     },
     {
       "player": "Isaiah Rodgers",
@@ -3433,6 +3527,48 @@
       "team": "CAR",
       "position": "LB",
       "practice_wed": null,
+      "practice_thu": "LIMITED",
+      "practice_fri": null,
+      "practice_sat": null,
+      "trend": "LIMITED_SINGLE",
+      "days_captured": [
+        "Thursday"
+      ],
+      "days_missing": [
+        "Wednesday",
+        "Friday"
+      ],
+      "injury": null,
+      "game_status": null,
+      "full_participation_final": false
+    },
+    {
+      "player": "Jahan Dotson",
+      "player_slug": "jahan-dotson",
+      "team": "ATL",
+      "position": "WR",
+      "practice_wed": null,
+      "practice_thu": "DNP",
+      "practice_fri": null,
+      "practice_sat": null,
+      "trend": "DNP_SINGLE",
+      "days_captured": [
+        "Thursday"
+      ],
+      "days_missing": [
+        "Wednesday",
+        "Friday"
+      ],
+      "injury": null,
+      "game_status": null,
+      "full_participation_final": false
+    },
+    {
+      "player": "Jaishawn Barham",
+      "player_slug": "jaishawn-barham",
+      "team": "DAL",
+      "position": "LB",
+      "practice_wed": null,
       "practice_thu": "FULL",
       "practice_fri": null,
       "practice_sat": null,
@@ -3449,10 +3585,10 @@
       "full_participation_final": true
     },
     {
-      "player": "Jahan Dotson",
-      "player_slug": "jahan-dotson",
-      "team": "ATL",
-      "position": "WR",
+      "player": "Jake Ferguson",
+      "player_slug": "jake-ferguson",
+      "team": "DAL",
+      "position": "TE",
       "practice_wed": null,
       "practice_thu": "DNP",
       "practice_fri": null,
@@ -3559,10 +3695,10 @@
       "team": "PIT",
       "position": "CB",
       "practice_wed": null,
-      "practice_thu": "DNP",
+      "practice_thu": "FULL",
       "practice_fri": null,
       "practice_sat": null,
-      "trend": "DNP_SINGLE",
+      "trend": "FULL_SINGLE",
       "days_captured": [
         "Thursday"
       ],
@@ -3572,7 +3708,7 @@
       ],
       "injury": null,
       "game_status": null,
-      "full_participation_final": false
+      "full_participation_final": true
     },
     {
       "player": "Jalen Redmond",
@@ -3580,10 +3716,10 @@
       "team": "MIN",
       "position": "DT",
       "practice_wed": null,
-      "practice_thu": "LIMITED",
+      "practice_thu": "FULL",
       "practice_fri": null,
       "practice_sat": null,
-      "trend": "LIMITED_SINGLE",
+      "trend": "FULL_SINGLE",
       "days_captured": [
         "Thursday"
       ],
@@ -3593,7 +3729,7 @@
       ],
       "injury": null,
       "game_status": null,
-      "full_participation_final": false
+      "full_participation_final": true
     },
     {
       "player": "Jalen Royals",
@@ -3659,6 +3795,48 @@
       "full_participation_final": false
     },
     {
+      "player": "James Cook",
+      "player_slug": "james-cook",
+      "team": "BUF",
+      "position": "RB",
+      "practice_wed": null,
+      "practice_thu": "DNP",
+      "practice_fri": null,
+      "practice_sat": null,
+      "trend": "DNP_SINGLE",
+      "days_captured": [
+        "Thursday"
+      ],
+      "days_missing": [
+        "Wednesday",
+        "Friday"
+      ],
+      "injury": null,
+      "game_status": null,
+      "full_participation_final": false
+    },
+    {
+      "player": "James Pearce Jr.",
+      "player_slug": "james-pearce-jr",
+      "team": "ATL",
+      "position": "DE",
+      "practice_wed": null,
+      "practice_thu": "LIMITED",
+      "practice_fri": null,
+      "practice_sat": null,
+      "trend": "LIMITED_SINGLE",
+      "days_captured": [
+        "Thursday"
+      ],
+      "days_missing": [
+        "Wednesday",
+        "Friday"
+      ],
+      "injury": null,
+      "game_status": null,
+      "full_participation_final": false
+    },
+    {
       "player": "Jared Wayne",
       "player_slug": "jared-wayne",
       "team": "MIA",
@@ -3668,6 +3846,27 @@
       "practice_fri": null,
       "practice_sat": null,
       "trend": "DNP_SINGLE",
+      "days_captured": [
+        "Thursday"
+      ],
+      "days_missing": [
+        "Wednesday",
+        "Friday"
+      ],
+      "injury": null,
+      "game_status": null,
+      "full_participation_final": false
+    },
+    {
+      "player": "Jared Wilson",
+      "player_slug": "jared-wilson",
+      "team": "NE",
+      "position": "C",
+      "practice_wed": null,
+      "practice_thu": "LIMITED",
+      "practice_fri": null,
+      "practice_sat": null,
+      "trend": "LIMITED_SINGLE",
       "days_captured": [
         "Thursday"
       ],
@@ -3722,6 +3921,48 @@
       "full_participation_final": false
     },
     {
+      "player": "Javon Bullard",
+      "player_slug": "javon-bullard",
+      "team": "GB",
+      "position": "S",
+      "practice_wed": null,
+      "practice_thu": "DNP",
+      "practice_fri": null,
+      "practice_sat": null,
+      "trend": "DNP_SINGLE",
+      "days_captured": [
+        "Thursday"
+      ],
+      "days_missing": [
+        "Wednesday",
+        "Friday"
+      ],
+      "injury": null,
+      "game_status": null,
+      "full_participation_final": false
+    },
+    {
+      "player": "Jawaan Taylor",
+      "player_slug": "jawaan-taylor",
+      "team": "ATL",
+      "position": "T",
+      "practice_wed": null,
+      "practice_thu": "DNP",
+      "practice_fri": null,
+      "practice_sat": null,
+      "trend": "DNP_SINGLE",
+      "days_captured": [
+        "Thursday"
+      ],
+      "days_missing": [
+        "Wednesday",
+        "Friday"
+      ],
+      "injury": null,
+      "game_status": null,
+      "full_participation_final": false
+    },
+    {
       "player": "Jayden Daniels",
       "player_slug": "jayden-daniels",
       "team": "WAS",
@@ -3762,6 +4003,27 @@
       "injury": null,
       "game_status": null,
       "full_participation_final": true
+    },
+    {
+      "player": "Jaylen Warren",
+      "player_slug": "jaylen-warren",
+      "team": "PIT",
+      "position": "RB",
+      "practice_wed": null,
+      "practice_thu": "DNP",
+      "practice_fri": null,
+      "practice_sat": null,
+      "trend": "DNP_SINGLE",
+      "days_captured": [
+        "Thursday"
+      ],
+      "days_missing": [
+        "Wednesday",
+        "Friday"
+      ],
+      "injury": null,
+      "game_status": null,
+      "full_participation_final": false
     },
     {
       "player": "Jaylin Simpson",
@@ -3806,6 +4068,27 @@
       "full_participation_final": false
     },
     {
+      "player": "Jeremiyah Love",
+      "player_slug": "jeremiyah-love",
+      "team": "ARI",
+      "position": "RB",
+      "practice_wed": null,
+      "practice_thu": "LIMITED",
+      "practice_fri": null,
+      "practice_sat": null,
+      "trend": "LIMITED_SINGLE",
+      "days_captured": [
+        "Thursday"
+      ],
+      "days_missing": [
+        "Wednesday",
+        "Friday"
+      ],
+      "injury": null,
+      "game_status": null,
+      "full_participation_final": false
+    },
+    {
       "player": "Jerry Jeudy",
       "player_slug": "jerry-jeudy",
       "team": "CLE",
@@ -3832,10 +4115,10 @@
       "team": "NYG",
       "position": "S",
       "practice_wed": null,
-      "practice_thu": "LIMITED",
+      "practice_thu": "FULL",
       "practice_fri": null,
       "practice_sat": null,
-      "trend": "LIMITED_SINGLE",
+      "trend": "FULL_SINGLE",
       "days_captured": [
         "Thursday"
       ],
@@ -3845,7 +4128,7 @@
       ],
       "injury": null,
       "game_status": null,
-      "full_participation_final": false
+      "full_participation_final": true
     },
     {
       "player": "Ji'Ayir Brown",
@@ -3874,10 +4157,10 @@
       "team": "CIN",
       "position": "QB",
       "practice_wed": null,
-      "practice_thu": "LIMITED",
+      "practice_thu": "FULL",
       "practice_fri": null,
       "practice_sat": null,
-      "trend": "LIMITED_SINGLE",
+      "trend": "FULL_SINGLE",
       "days_captured": [
         "Thursday"
       ],
@@ -3887,7 +4170,7 @@
       ],
       "injury": null,
       "game_status": null,
-      "full_participation_final": false
+      "full_participation_final": true
     },
     {
       "player": "John Bates",
@@ -3916,10 +4199,10 @@
       "team": "TEN",
       "position": "DE",
       "practice_wed": null,
-      "practice_thu": "DNP",
+      "practice_thu": "LIMITED",
       "practice_fri": null,
       "practice_sat": null,
-      "trend": "DNP_SINGLE",
+      "trend": "LIMITED_SINGLE",
       "days_captured": [
         "Thursday"
       ],
@@ -4037,6 +4320,27 @@
       "full_participation_final": false
     },
     {
+      "player": "Jonathan Mingo",
+      "player_slug": "jonathan-mingo",
+      "team": "DAL",
+      "position": "WR",
+      "practice_wed": null,
+      "practice_thu": "DNP",
+      "practice_fri": null,
+      "practice_sat": null,
+      "trend": "DNP_SINGLE",
+      "days_captured": [
+        "Thursday"
+      ],
+      "days_missing": [
+        "Wednesday",
+        "Friday"
+      ],
+      "injury": null,
+      "game_status": null,
+      "full_participation_final": false
+    },
+    {
       "player": "Jonathon Brooks",
       "player_slug": "jonathon-brooks",
       "team": "CAR",
@@ -4056,6 +4360,27 @@
       "injury": null,
       "game_status": null,
       "full_participation_final": true
+    },
+    {
+      "player": "Jonnu Smith",
+      "player_slug": "jonnu-smith",
+      "team": "GB",
+      "position": "TE",
+      "practice_wed": null,
+      "practice_thu": "LIMITED",
+      "practice_fri": null,
+      "practice_sat": null,
+      "trend": "LIMITED_SINGLE",
+      "days_captured": [
+        "Thursday"
+      ],
+      "days_missing": [
+        "Wednesday",
+        "Friday"
+      ],
+      "injury": null,
+      "game_status": null,
+      "full_participation_final": false
     },
     {
       "player": "Jordan Addison",
@@ -4119,6 +4444,27 @@
       "injury": null,
       "game_status": null,
       "full_participation_final": true
+    },
+    {
+      "player": "Jordan Stout",
+      "player_slug": "jordan-stout",
+      "team": "NYG",
+      "position": "P",
+      "practice_wed": null,
+      "practice_thu": "DNP",
+      "practice_fri": null,
+      "practice_sat": null,
+      "trend": "DNP_SINGLE",
+      "days_captured": [
+        "Thursday"
+      ],
+      "days_missing": [
+        "Wednesday",
+        "Friday"
+      ],
+      "injury": null,
+      "game_status": null,
+      "full_participation_final": false
     },
     {
       "player": "Jordan Watkins",
@@ -4189,10 +4535,10 @@
       "team": "ARI",
       "position": "LB",
       "practice_wed": null,
-      "practice_thu": "DNP",
+      "practice_thu": "FULL",
       "practice_fri": null,
       "practice_sat": null,
-      "trend": "DNP_SINGLE",
+      "trend": "FULL_SINGLE",
       "days_captured": [
         "Thursday"
       ],
@@ -4202,7 +4548,7 @@
       ],
       "injury": null,
       "game_status": null,
-      "full_participation_final": false
+      "full_participation_final": true
     },
     {
       "player": "Joshua Ezeudu",
@@ -4273,10 +4619,10 @@
       "team": "LAC",
       "position": "QB",
       "practice_wed": null,
-      "practice_thu": "LIMITED",
+      "practice_thu": "FULL",
       "practice_fri": null,
       "practice_sat": null,
-      "trend": "LIMITED_SINGLE",
+      "trend": "FULL_SINGLE",
       "days_captured": [
         "Thursday"
       ],
@@ -4286,7 +4632,7 @@
       ],
       "injury": null,
       "game_status": null,
-      "full_participation_final": false
+      "full_participation_final": true
     },
     {
       "player": "Justin Jefferson",
@@ -4340,6 +4686,27 @@
       "practice_fri": null,
       "practice_sat": null,
       "trend": "LIMITED_SINGLE",
+      "days_captured": [
+        "Thursday"
+      ],
+      "days_missing": [
+        "Wednesday",
+        "Friday"
+      ],
+      "injury": null,
+      "game_status": null,
+      "full_participation_final": false
+    },
+    {
+      "player": "KaVontae Turpin",
+      "player_slug": "kavontae-turpin",
+      "team": "DAL",
+      "position": "WR",
+      "practice_wed": null,
+      "practice_thu": "DNP",
+      "practice_fri": null,
+      "practice_sat": null,
+      "trend": "DNP_SINGLE",
       "days_captured": [
         "Thursday"
       ],
@@ -4441,10 +4808,10 @@
       "team": "LAC",
       "position": "RB",
       "practice_wed": null,
-      "practice_thu": "DNP",
+      "practice_thu": "LIMITED",
       "practice_fri": null,
       "practice_sat": null,
-      "trend": "DNP_SINGLE",
+      "trend": "LIMITED_SINGLE",
       "days_captured": [
         "Thursday"
       ],
@@ -4466,6 +4833,48 @@
       "practice_fri": null,
       "practice_sat": null,
       "trend": "DNP_SINGLE",
+      "days_captured": [
+        "Thursday"
+      ],
+      "days_missing": [
+        "Wednesday",
+        "Friday"
+      ],
+      "injury": null,
+      "game_status": null,
+      "full_participation_final": false
+    },
+    {
+      "player": "Keisean Nixon",
+      "player_slug": "keisean-nixon",
+      "team": "GB",
+      "position": "CB",
+      "practice_wed": null,
+      "practice_thu": "LIMITED",
+      "practice_fri": null,
+      "practice_sat": null,
+      "trend": "LIMITED_SINGLE",
+      "days_captured": [
+        "Thursday"
+      ],
+      "days_missing": [
+        "Wednesday",
+        "Friday"
+      ],
+      "injury": null,
+      "game_status": null,
+      "full_participation_final": false
+    },
+    {
+      "player": "Kendal Daniels",
+      "player_slug": "kendal-daniels",
+      "team": "ATL",
+      "position": "LB",
+      "practice_wed": null,
+      "practice_thu": "LIMITED",
+      "practice_fri": null,
+      "practice_sat": null,
+      "trend": "LIMITED_SINGLE",
       "days_captured": [
         "Thursday"
       ],
@@ -4525,10 +4934,10 @@
       "team": "GB",
       "position": "G",
       "practice_wed": null,
-      "practice_thu": "DNP",
+      "practice_thu": "LIMITED",
       "practice_fri": null,
       "practice_sat": null,
-      "trend": "DNP_SINGLE",
+      "trend": "LIMITED_SINGLE",
       "days_captured": [
         "Thursday"
       ],
@@ -4546,10 +4955,10 @@
       "team": "HOU",
       "position": "G",
       "practice_wed": null,
-      "practice_thu": "LIMITED",
+      "practice_thu": "FULL",
       "practice_fri": null,
       "practice_sat": null,
-      "trend": "LIMITED_SINGLE",
+      "trend": "FULL_SINGLE",
       "days_captured": [
         "Thursday"
       ],
@@ -4559,7 +4968,7 @@
       ],
       "injury": null,
       "game_status": null,
-      "full_participation_final": false
+      "full_participation_final": true
     },
     {
       "player": "Khalil Mack",
@@ -4567,10 +4976,10 @@
       "team": "LAC",
       "position": "DE",
       "practice_wed": null,
-      "practice_thu": "DNP",
+      "practice_thu": "FULL",
       "practice_fri": null,
       "practice_sat": null,
-      "trend": "DNP_SINGLE",
+      "trend": "FULL_SINGLE",
       "days_captured": [
         "Thursday"
       ],
@@ -4580,7 +4989,7 @@
       ],
       "injury": null,
       "game_status": null,
-      "full_participation_final": false
+      "full_participation_final": true
     },
     {
       "player": "Khyiris Tonga",
@@ -4630,10 +5039,10 @@
       "team": "NYG",
       "position": "CB",
       "practice_wed": null,
-      "practice_thu": "LIMITED",
+      "practice_thu": "FULL",
       "practice_fri": null,
       "practice_sat": null,
-      "trend": "LIMITED_SINGLE",
+      "trend": "FULL_SINGLE",
       "days_captured": [
         "Thursday"
       ],
@@ -4643,7 +5052,7 @@
       ],
       "injury": null,
       "game_status": null,
-      "full_participation_final": false
+      "full_participation_final": true
     },
     {
       "player": "Kyle Van Noy",
@@ -4672,10 +5081,10 @@
       "team": "CHI",
       "position": "CB",
       "practice_wed": null,
-      "practice_thu": "DNP",
+      "practice_thu": "LIMITED",
       "practice_fri": null,
       "practice_sat": null,
-      "trend": "DNP_SINGLE",
+      "trend": "LIMITED_SINGLE",
       "days_captured": [
         "Thursday"
       ],
@@ -4692,6 +5101,27 @@
       "player_slug": "kyren-williams",
       "team": "LAR",
       "position": "RB",
+      "practice_wed": null,
+      "practice_thu": "LIMITED",
+      "practice_fri": null,
+      "practice_sat": null,
+      "trend": "LIMITED_SINGLE",
+      "days_captured": [
+        "Thursday"
+      ],
+      "days_missing": [
+        "Wednesday",
+        "Friday"
+      ],
+      "injury": null,
+      "game_status": null,
+      "full_participation_final": false
+    },
+    {
+      "player": "LT Overton",
+      "player_slug": "lt-overton",
+      "team": "DAL",
+      "position": "DT",
       "practice_wed": null,
       "practice_thu": "LIMITED",
       "practice_fri": null,
@@ -4735,10 +5165,10 @@
       "team": "WAS",
       "position": "C",
       "practice_wed": null,
-      "practice_thu": "DNP",
+      "practice_thu": "LIMITED",
       "practice_fri": null,
       "practice_sat": null,
-      "trend": "DNP_SINGLE",
+      "trend": "LIMITED_SINGLE",
       "days_captured": [
         "Thursday"
       ],
@@ -4756,10 +5186,10 @@
       "team": "GB",
       "position": "LB",
       "practice_wed": null,
-      "practice_thu": "LIMITED",
+      "practice_thu": "DNP",
       "practice_fri": null,
       "practice_sat": null,
-      "trend": "LIMITED_SINGLE",
+      "trend": "DNP_SINGLE",
       "days_captured": [
         "Thursday"
       ],
@@ -4856,6 +5286,27 @@
       "full_participation_final": false
     },
     {
+      "player": "Malachi Lawrence",
+      "player_slug": "malachi-lawrence",
+      "team": "DAL",
+      "position": "LB",
+      "practice_wed": null,
+      "practice_thu": "LIMITED",
+      "practice_fri": null,
+      "practice_sat": null,
+      "trend": "LIMITED_SINGLE",
+      "days_captured": [
+        "Thursday"
+      ],
+      "days_missing": [
+        "Wednesday",
+        "Friday"
+      ],
+      "injury": null,
+      "game_status": null,
+      "full_participation_final": false
+    },
+    {
       "player": "Malcolm Rodriguez",
       "player_slug": "malcolm-rodriguez",
       "team": "DET",
@@ -4940,15 +5391,36 @@
       "full_participation_final": false
     },
     {
+      "player": "Martin Emerson",
+      "player_slug": "martin-emerson",
+      "team": "NO",
+      "position": "CB",
+      "practice_wed": null,
+      "practice_thu": "DNP",
+      "practice_fri": null,
+      "practice_sat": null,
+      "trend": "DNP_SINGLE",
+      "days_captured": [
+        "Thursday"
+      ],
+      "days_missing": [
+        "Wednesday",
+        "Friday"
+      ],
+      "injury": null,
+      "game_status": null,
+      "full_participation_final": false
+    },
+    {
       "player": "Marvin Harrison Jr.",
       "player_slug": "marvin-harrison-jr",
       "team": "HOU",
       "position": "WR",
       "practice_wed": null,
-      "practice_thu": "LIMITED",
+      "practice_thu": "DNP",
       "practice_fri": null,
       "practice_sat": null,
-      "trend": "LIMITED_SINGLE",
+      "trend": "DNP_SINGLE",
       "days_captured": [
         "Thursday"
       ],
@@ -4966,10 +5438,10 @@
       "team": "CLE",
       "position": "DT",
       "practice_wed": null,
-      "practice_thu": "DNP",
+      "practice_thu": "LIMITED",
       "practice_fri": null,
       "practice_sat": null,
-      "trend": "DNP_SINGLE",
+      "trend": "LIMITED_SINGLE",
       "days_captured": [
         "Thursday"
       ],
@@ -5045,6 +5517,27 @@
       "full_participation_final": true
     },
     {
+      "player": "Max Melton",
+      "player_slug": "max-melton",
+      "team": "ARI",
+      "position": "CB",
+      "practice_wed": null,
+      "practice_thu": "LIMITED",
+      "practice_fri": null,
+      "practice_sat": null,
+      "trend": "LIMITED_SINGLE",
+      "days_captured": [
+        "Thursday"
+      ],
+      "days_missing": [
+        "Wednesday",
+        "Friday"
+      ],
+      "injury": null,
+      "game_status": null,
+      "full_participation_final": false
+    },
+    {
       "player": "Micah Parsons",
       "player_slug": "micah-parsons",
       "team": "GB",
@@ -5070,6 +5563,27 @@
       "player_slug": "michael-carter-ii",
       "team": "PHI",
       "position": "CB",
+      "practice_wed": null,
+      "practice_thu": "FULL",
+      "practice_fri": null,
+      "practice_sat": null,
+      "trend": "FULL_SINGLE",
+      "days_captured": [
+        "Thursday"
+      ],
+      "days_missing": [
+        "Wednesday",
+        "Friday"
+      ],
+      "injury": null,
+      "game_status": null,
+      "full_participation_final": true
+    },
+    {
+      "player": "Michael Pittman",
+      "player_slug": "michael-pittman-2",
+      "team": "PIT",
+      "position": "WR",
       "practice_wed": null,
       "practice_thu": "LIMITED",
       "practice_fri": null,
@@ -5171,6 +5685,27 @@
       "full_participation_final": false
     },
     {
+      "player": "Moro Ojomo",
+      "player_slug": "moro-ojomo",
+      "team": "PHI",
+      "position": "DT",
+      "practice_wed": null,
+      "practice_thu": "FULL",
+      "practice_fri": null,
+      "practice_sat": null,
+      "trend": "FULL_SINGLE",
+      "days_captured": [
+        "Thursday"
+      ],
+      "days_missing": [
+        "Wednesday",
+        "Friday"
+      ],
+      "injury": null,
+      "game_status": null,
+      "full_participation_final": true
+    },
+    {
       "player": "Myles Garrett",
       "player_slug": "myles-garrett",
       "team": "LAR",
@@ -5197,10 +5732,10 @@
       "team": "MIN",
       "position": "WR",
       "practice_wed": null,
-      "practice_thu": "LIMITED",
+      "practice_thu": "DNP",
       "practice_fri": null,
       "practice_sat": null,
-      "trend": "LIMITED_SINGLE",
+      "trend": "DNP_SINGLE",
       "days_captured": [
         "Thursday"
       ],
@@ -5344,10 +5879,10 @@
       "team": "WAS",
       "position": "LB",
       "practice_wed": null,
-      "practice_thu": "DNP",
+      "practice_thu": "FULL",
       "practice_fri": null,
       "practice_sat": null,
-      "trend": "DNP_SINGLE",
+      "trend": "FULL_SINGLE",
       "days_captured": [
         "Thursday"
       ],
@@ -5357,7 +5892,7 @@
       ],
       "injury": null,
       "game_status": null,
-      "full_participation_final": false
+      "full_participation_final": true
     },
     {
       "player": "Ollie Gordon II",
@@ -5365,10 +5900,10 @@
       "team": "MIA",
       "position": "RB",
       "practice_wed": null,
-      "practice_thu": "LIMITED",
+      "practice_thu": "FULL",
       "practice_fri": null,
       "practice_sat": null,
-      "trend": "LIMITED_SINGLE",
+      "trend": "FULL_SINGLE",
       "days_captured": [
         "Thursday"
       ],
@@ -5378,7 +5913,7 @@
       ],
       "injury": null,
       "game_status": null,
-      "full_participation_final": false
+      "full_participation_final": true
     },
     {
       "player": "Omarr Norman-Lott",
@@ -5402,10 +5937,52 @@
       "full_participation_final": false
     },
     {
+      "player": "P.J. Locke",
+      "player_slug": "p-j-locke",
+      "team": "DAL",
+      "position": "S",
+      "practice_wed": null,
+      "practice_thu": "FULL",
+      "practice_fri": null,
+      "practice_sat": null,
+      "trend": "FULL_SINGLE",
+      "days_captured": [
+        "Thursday"
+      ],
+      "days_missing": [
+        "Wednesday",
+        "Friday"
+      ],
+      "injury": null,
+      "game_status": null,
+      "full_participation_final": true
+    },
+    {
       "player": "Parker Washington",
       "player_slug": "parker-washington",
       "team": "JAX",
       "position": "WR",
+      "practice_wed": null,
+      "practice_thu": "DNP",
+      "practice_fri": null,
+      "practice_sat": null,
+      "trend": "DNP_SINGLE",
+      "days_captured": [
+        "Thursday"
+      ],
+      "days_missing": [
+        "Wednesday",
+        "Friday"
+      ],
+      "injury": null,
+      "game_status": null,
+      "full_participation_final": false
+    },
+    {
+      "player": "Pat Freiermuth",
+      "player_slug": "pat-freiermuth",
+      "team": "PIT",
+      "position": "TE",
       "practice_wed": null,
       "practice_thu": "DNP",
       "practice_fri": null,
@@ -5428,10 +6005,10 @@
       "team": "CAR",
       "position": "LB",
       "practice_wed": null,
-      "practice_thu": "DNP",
+      "practice_thu": "FULL",
       "practice_fri": null,
       "practice_sat": null,
-      "trend": "DNP_SINGLE",
+      "trend": "FULL_SINGLE",
       "days_captured": [
         "Thursday"
       ],
@@ -5441,7 +6018,7 @@
       ],
       "injury": null,
       "game_status": null,
-      "full_participation_final": false
+      "full_participation_final": true
     },
     {
       "player": "Patrick Mahomes",
@@ -5533,10 +6110,31 @@
       "team": "NO",
       "position": "CB",
       "practice_wed": null,
-      "practice_thu": "DNP",
+      "practice_thu": "LIMITED",
       "practice_fri": null,
       "practice_sat": null,
-      "trend": "DNP_SINGLE",
+      "trend": "LIMITED_SINGLE",
+      "days_captured": [
+        "Thursday"
+      ],
+      "days_missing": [
+        "Wednesday",
+        "Friday"
+      ],
+      "injury": null,
+      "game_status": null,
+      "full_participation_final": false
+    },
+    {
+      "player": "Quinnen Williams",
+      "player_slug": "quinnen-williams",
+      "team": "DAL",
+      "position": "DT",
+      "practice_wed": null,
+      "practice_thu": "LIMITED",
+      "practice_fri": null,
+      "practice_sat": null,
+      "trend": "LIMITED_SINGLE",
       "days_captured": [
         "Thursday"
       ],
@@ -5610,6 +6208,27 @@
       "injury": null,
       "game_status": null,
       "full_participation_final": true
+    },
+    {
+      "player": "Rasheed Walker",
+      "player_slug": "rasheed-walker",
+      "team": "CAR",
+      "position": "T",
+      "practice_wed": null,
+      "practice_thu": "LIMITED",
+      "practice_fri": null,
+      "practice_sat": null,
+      "trend": "LIMITED_SINGLE",
+      "days_captured": [
+        "Thursday"
+      ],
+      "days_missing": [
+        "Wednesday",
+        "Friday"
+      ],
+      "injury": null,
+      "game_status": null,
+      "full_participation_final": false
     },
     {
       "player": "Reggie Gilliam",
@@ -5701,10 +6320,10 @@
       "team": "WAS",
       "position": "G",
       "practice_wed": null,
-      "practice_thu": "DNP",
+      "practice_thu": "FULL",
       "practice_fri": null,
       "practice_sat": null,
-      "trend": "DNP_SINGLE",
+      "trend": "FULL_SINGLE",
       "days_captured": [
         "Thursday"
       ],
@@ -5714,7 +6333,7 @@
       ],
       "injury": null,
       "game_status": null,
-      "full_participation_final": false
+      "full_participation_final": true
     },
     {
       "player": "Saquon Barkley",
@@ -5764,10 +6383,10 @@
       "team": "TB",
       "position": "LB",
       "practice_wed": null,
-      "practice_thu": "LIMITED",
+      "practice_thu": "FULL",
       "practice_fri": null,
       "practice_sat": null,
-      "trend": "LIMITED_SINGLE",
+      "trend": "FULL_SINGLE",
       "days_captured": [
         "Thursday"
       ],
@@ -5777,7 +6396,7 @@
       ],
       "injury": null,
       "game_status": null,
-      "full_participation_final": false
+      "full_participation_final": true
     },
     {
       "player": "Siran Neal",
@@ -5885,6 +6504,48 @@
       "full_participation_final": false
     },
     {
+      "player": "T.J. Watt",
+      "player_slug": "t-j-watt",
+      "team": "PIT",
+      "position": "LB",
+      "practice_wed": null,
+      "practice_thu": "DNP",
+      "practice_fri": null,
+      "practice_sat": null,
+      "trend": "DNP_SINGLE",
+      "days_captured": [
+        "Thursday"
+      ],
+      "days_missing": [
+        "Wednesday",
+        "Friday"
+      ],
+      "injury": null,
+      "game_status": null,
+      "full_participation_final": false
+    },
+    {
+      "player": "TJ Bass",
+      "player_slug": "tj-bass",
+      "team": "DAL",
+      "position": "G",
+      "practice_wed": null,
+      "practice_thu": "DNP",
+      "practice_fri": null,
+      "practice_sat": null,
+      "trend": "DNP_SINGLE",
+      "days_captured": [
+        "Thursday"
+      ],
+      "days_missing": [
+        "Wednesday",
+        "Friday"
+      ],
+      "injury": null,
+      "game_status": null,
+      "full_participation_final": false
+    },
+    {
       "player": "Taliese Fuaga",
       "player_slug": "taliese-fuaga",
       "team": "NO",
@@ -5953,10 +6614,10 @@
       "team": "LAC",
       "position": "CB",
       "practice_wed": null,
-      "practice_thu": "DNP",
+      "practice_thu": "LIMITED",
       "practice_fri": null,
       "practice_sat": null,
-      "trend": "DNP_SINGLE",
+      "trend": "LIMITED_SINGLE",
       "days_captured": [
         "Thursday"
       ],
@@ -5974,10 +6635,10 @@
       "team": "DET",
       "position": "G",
       "practice_wed": null,
-      "practice_thu": "DNP",
+      "practice_thu": "LIMITED",
       "practice_fri": null,
       "practice_sat": null,
-      "trend": "DNP_SINGLE",
+      "trend": "LIMITED_SINGLE",
       "days_captured": [
         "Thursday"
       ],
@@ -6037,10 +6698,10 @@
       "team": "CIN",
       "position": "WR",
       "practice_wed": null,
-      "practice_thu": "DNP",
+      "practice_thu": "LIMITED",
       "practice_fri": null,
       "practice_sat": null,
-      "trend": "DNP_SINGLE",
+      "trend": "LIMITED_SINGLE",
       "days_captured": [
         "Thursday"
       ],
@@ -6058,10 +6719,10 @@
       "team": "TEN",
       "position": "S",
       "practice_wed": null,
-      "practice_thu": "DNP",
+      "practice_thu": "LIMITED",
       "practice_fri": null,
       "practice_sat": null,
-      "trend": "DNP_SINGLE",
+      "trend": "LIMITED_SINGLE",
       "days_captured": [
         "Thursday"
       ],
@@ -6074,9 +6735,9 @@
       "full_participation_final": false
     },
     {
-      "player": "Tommy Tremble",
-      "player_slug": "tommy-tremble",
-      "team": "CAR",
+      "player": "Theo Johnson",
+      "player_slug": "theo-johnson",
+      "team": "NYG",
       "position": "TE",
       "practice_wed": null,
       "practice_thu": "FULL",
@@ -6095,6 +6756,48 @@
       "full_participation_final": true
     },
     {
+      "player": "Tommy Tremble",
+      "player_slug": "tommy-tremble",
+      "team": "CAR",
+      "position": "TE",
+      "practice_wed": null,
+      "practice_thu": "LIMITED",
+      "practice_fri": null,
+      "practice_sat": null,
+      "trend": "LIMITED_SINGLE",
+      "days_captured": [
+        "Thursday"
+      ],
+      "days_missing": [
+        "Wednesday",
+        "Friday"
+      ],
+      "injury": null,
+      "game_status": null,
+      "full_participation_final": false
+    },
+    {
+      "player": "Tony Pollard",
+      "player_slug": "tony-pollard",
+      "team": "TEN",
+      "position": "RB",
+      "practice_wed": null,
+      "practice_thu": "DNP",
+      "practice_fri": null,
+      "practice_sat": null,
+      "trend": "DNP_SINGLE",
+      "days_captured": [
+        "Thursday"
+      ],
+      "days_missing": [
+        "Wednesday",
+        "Friday"
+      ],
+      "injury": null,
+      "game_status": null,
+      "full_participation_final": false
+    },
+    {
       "player": "Travis Burke",
       "player_slug": "travis-burke",
       "team": "LAC",
@@ -6104,6 +6807,27 @@
       "practice_fri": null,
       "practice_sat": null,
       "trend": "LIMITED_SINGLE",
+      "days_captured": [
+        "Thursday"
+      ],
+      "days_missing": [
+        "Wednesday",
+        "Friday"
+      ],
+      "injury": null,
+      "game_status": null,
+      "full_participation_final": false
+    },
+    {
+      "player": "Travis Etienne",
+      "player_slug": "travis-etienne",
+      "team": "NO",
+      "position": "RB",
+      "practice_wed": null,
+      "practice_thu": "DNP",
+      "practice_fri": null,
+      "practice_sat": null,
+      "trend": "DNP_SINGLE",
       "days_captured": [
         "Thursday"
       ],
@@ -6226,10 +6950,10 @@
       "team": "LAC",
       "position": "DE",
       "practice_wed": null,
-      "practice_thu": "LIMITED",
+      "practice_thu": "FULL",
       "practice_fri": null,
       "practice_sat": null,
-      "trend": "LIMITED_SINGLE",
+      "trend": "FULL_SINGLE",
       "days_captured": [
         "Thursday"
       ],
@@ -6239,7 +6963,7 @@
       ],
       "injury": null,
       "game_status": null,
-      "full_participation_final": false
+      "full_participation_final": true
     },
     {
       "player": "Tykee Smith",
@@ -6261,6 +6985,27 @@
       "injury": null,
       "game_status": null,
       "full_participation_final": true
+    },
+    {
+      "player": "Tyler Booker",
+      "player_slug": "tyler-booker",
+      "team": "DAL",
+      "position": "G",
+      "practice_wed": null,
+      "practice_thu": "LIMITED",
+      "practice_fri": null,
+      "practice_sat": null,
+      "trend": "LIMITED_SINGLE",
+      "days_captured": [
+        "Thursday"
+      ],
+      "days_missing": [
+        "Wednesday",
+        "Friday"
+      ],
+      "injury": null,
+      "game_status": null,
+      "full_participation_final": false
     },
     {
       "player": "Tyler Davis",
@@ -6394,10 +7139,10 @@
       "team": "HOU",
       "position": "LB",
       "practice_wed": null,
-      "practice_thu": "DNP",
+      "practice_thu": "LIMITED",
       "practice_fri": null,
       "practice_sat": null,
-      "trend": "DNP_SINGLE",
+      "trend": "LIMITED_SINGLE",
       "days_captured": [
         "Thursday"
       ],
@@ -6436,10 +7181,10 @@
       "team": "HOU",
       "position": "DE",
       "practice_wed": null,
-      "practice_thu": "LIMITED",
+      "practice_thu": "FULL",
       "practice_fri": null,
       "practice_sat": null,
-      "trend": "LIMITED_SINGLE",
+      "trend": "FULL_SINGLE",
       "days_captured": [
         "Thursday"
       ],
@@ -6449,7 +7194,7 @@
       ],
       "injury": null,
       "game_status": null,
-      "full_participation_final": false
+      "full_participation_final": true
     },
     {
       "player": "Will Campbell",
@@ -6457,10 +7202,10 @@
       "team": "NE",
       "position": "T",
       "practice_wed": null,
-      "practice_thu": "DNP",
+      "practice_thu": "LIMITED",
       "practice_fri": null,
       "practice_sat": null,
-      "trend": "DNP_SINGLE",
+      "trend": "LIMITED_SINGLE",
       "days_captured": [
         "Thursday"
       ],
@@ -6562,10 +7307,10 @@
       "team": "ATL",
       "position": "DE",
       "practice_wed": null,
-      "practice_thu": "DNP",
+      "practice_thu": "FULL",
       "practice_fri": null,
       "practice_sat": null,
-      "trend": "DNP_SINGLE",
+      "trend": "FULL_SINGLE",
       "days_captured": [
         "Thursday"
       ],
@@ -6575,34 +7320,13 @@
       ],
       "injury": null,
       "game_status": null,
-      "full_participation_final": false
+      "full_participation_final": true
     },
     {
       "player": "Zach Allen",
       "player_slug": "zach-allen",
       "team": "DEN",
       "position": "DE",
-      "practice_wed": null,
-      "practice_thu": "LIMITED",
-      "practice_fri": null,
-      "practice_sat": null,
-      "trend": "LIMITED_SINGLE",
-      "days_captured": [
-        "Thursday"
-      ],
-      "days_missing": [
-        "Wednesday",
-        "Friday"
-      ],
-      "injury": null,
-      "game_status": null,
-      "full_participation_final": false
-    },
-    {
-      "player": "Zachariah Branch",
-      "player_slug": "zachariah-branch",
-      "team": "ATL",
-      "position": "WR",
       "practice_wed": null,
       "practice_thu": "FULL",
       "practice_fri": null,
@@ -6618,6 +7342,27 @@
       "injury": null,
       "game_status": null,
       "full_participation_final": true
+    },
+    {
+      "player": "Zachariah Branch",
+      "player_slug": "zachariah-branch",
+      "team": "ATL",
+      "position": "WR",
+      "practice_wed": null,
+      "practice_thu": "LIMITED",
+      "practice_fri": null,
+      "practice_sat": null,
+      "trend": "LIMITED_SINGLE",
+      "days_captured": [
+        "Thursday"
+      ],
+      "days_missing": [
+        "Wednesday",
+        "Friday"
+      ],
+      "injury": null,
+      "game_status": null,
+      "full_participation_final": false
     },
     {
       "player": "Zaire Franklin",

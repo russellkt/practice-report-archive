@@ -1,30 +1,30 @@
 player,team,position,practice_wed,practice_thu,practice_fri,practice_sat,trend,injury,game_status,full_participation_final
 Aaron Brewer,MIA,C,,LIMITED,,,LIMITED_SINGLE,,,False
 Abdul Carter,NYG,LB,,DNP,,,DNP_SINGLE,,,False
-Akheem Mesidor,LAC,DE,,DNP,,,DNP_SINGLE,,,False
+Akheem Mesidor,LAC,DE,,LIMITED,,,LIMITED_SINGLE,,,False
 Ale Kaho,WAS,LB,,DNP,,,DNP_SINGLE,,,False
 Alex Highsmith,PIT,LB,,FULL,,,FULL_SINGLE,,,True
 Alijah Vera-Tucker,NE,G,,LIMITED,,,LIMITED_SINGLE,,,False
-Alontae Taylor,TEN,CB,,LIMITED,,,LIMITED_SINGLE,,,False
+Alontae Taylor,TEN,CB,,FULL,,,FULL_SINGLE,,,True
 Amik Robertson,WAS,CB,,DNP,,,DNP_SINGLE,,,False
-Andrew Wylie,WAS,T,,DNP,,,DNP_SINGLE,,,False
-Andru Phillips,NYG,CB,,LIMITED,,,LIMITED_SINGLE,,,False
+Andrew Wylie,WAS,T,,FULL,,,FULL_SINGLE,,,True
+Andru Phillips,NYG,CB,,FULL,,,FULL_SINGLE,,,True
 Antoine Winfield Jr.,TB,S,,DNP,,,DNP_SINGLE,,,False
 Antonio Williams,WAS,WR,,DNP,,,DNP_SINGLE,,,False
 Arnold Ebiketie,PHI,LB,,LIMITED,,,LIMITED_SINGLE,,,False
 Asim Richards,NO,T,,LIMITED,,,LIMITED_SINGLE,,,False
 Austin Barber,CLE,G,,LIMITED,,,LIMITED_SINGLE,,,False
-Austin Ekeler,WAS,RB,,LIMITED,,,LIMITED_SINGLE,,,False
+Austin Ekeler,WAS,RB,,DNP,,,DNP_SINGLE,,,False
 Austin Jackson,MIA,T,,DNP,,,DNP_SINGLE,,,False
 B.J. Hill,CIN,DT,,LIMITED,,,LIMITED_SINGLE,,,False
 Bam Knight,ARI,RB,,DNP,,,DNP_SINGLE,,,False
 Ben Mann,NYG,LS,,FULL,,,FULL_SINGLE,,,True
 Bhayshul Tuten,JAX,RB,,DNP,,,DNP_SINGLE,,,False
-Bijan Robinson,ATL,RB,,LIMITED,,,LIMITED_SINGLE,,,False
+Bijan Robinson,ATL,RB,,FULL,,,FULL_SINGLE,,,True
 Billy Bowman Jr.,ATL,CB,,DNP,,,DNP_SINGLE,,,False
 Blake Cashman,MIN,LB,,DNP,,,DNP_SINGLE,,,False
 Blake Fisher,HOU,T,,FULL,,,FULL_SINGLE,,,True
-Bobby Okereke,CAR,LB,,FULL,,,FULL_SINGLE,,,True
+Bobby Okereke,CAR,LB,,LIMITED,,,LIMITED_SINGLE,,,False
 Bradley Pinion,MIA,P,,DNP,,,DNP_SINGLE,,,False
 Brandin Echols,PIT,CB,,DNP,,,DNP_SINGLE,,,False
 Brenen Thompson,LAC,WR,,LIMITED,,,LIMITED_SINGLE,,,False
@@ -36,16 +36,17 @@ Britain Covey,PHI,WR,,FULL,,,FULL_SINGLE,,,True
 Brock Purdy,SF,QB,,LIMITED,,,LIMITED_SINGLE,,,False
 Bryce Young,CAR,QB,,FULL,,,FULL_SINGLE,,,True
 Bud Dupree,LAC,DE,,DNP,,,DNP_SINGLE,,,False
-Budda Baker,ARI,S,,DNP,,,DNP_SINGLE,,,False
+Budda Baker,ARI,S,,FULL,,,FULL_SINGLE,,,True
 C.J. Stroud,HOU,QB,,FULL,,,FULL_SINGLE,,,True
 C.J. West,SF,DT,,LIMITED,,,LIMITED_SINGLE,,,False
 Cade Otton,TB,TE,,FULL,,,FULL_SINGLE,,,True
 Caleb Lohner,DEN,TE,,FULL,,,FULL_SINGLE,,,True
 Caleb Ransaw,JAX,S,,LIMITED,,,LIMITED_SINGLE,,,False
 Caleb Williams,CHI,QB,,FULL,,,FULL_SINGLE,,,True
-Calijah Kancey,TB,DT,,LIMITED,,,LIMITED_SINGLE,,,False
+Calijah Kancey,TB,DT,,FULL,,,FULL_SINGLE,,,True
 Cam Skattebo,NYG,RB,,DNP,,,DNP_SINGLE,,,False
-Carlton Davis III,NE,CB,,DNP,,,DNP_SINGLE,,,False
+Cameron Thomas,ATL,DE,,LIMITED,,,LIMITED_SINGLE,,,False
+Carlton Davis III,NE,CB,,LIMITED,,,LIMITED_SINGLE,,,False
 Carnell Tate,TEN,WR,,LIMITED,,,LIMITED_SINGLE,,,False
 Carson Beck,ARI,QB,,DNP,,,DNP_SINGLE,,,False
 Chandler Zavala,TEN,G,,DNP,,,DNP_SINGLE,,,False
@@ -61,7 +62,7 @@ Christian Elliss,NE,LB,,DNP,,,DNP_SINGLE,,,False
 Christian McCaffrey,SF,RB,,DNP,,,DNP_SINGLE,,,False
 Christian Rozeboom,TB,LB,,FULL,,,FULL_SINGLE,,,True
 Christian Watson,GB,WR,,LIMITED,,,LIMITED_SINGLE,,,False
-Chuba Hubbard,CAR,RB,,DNP,,,DNP_SINGLE,,,False
+Chuba Hubbard,CAR,RB,,FULL,,,FULL_SINGLE,,,True
 Chuck Clark,DET,S,,FULL,,,FULL_SINGLE,,,True
 Cody Simon,ARI,LB,,DNP,,,DNP_SINGLE,,,False
 Colby Parkinson,LAR,TE,,FULL,,,FULL_SINGLE,,,True
@@ -69,9 +70,10 @@ Coleman Shelton,LAR,C,,DNP,,,DNP_SINGLE,Hamstring,Out,False
 Colston Loveland,CHI,TE,,DNP,,,DNP_SINGLE,,,False
 Cooper DeJean,PHI,CB,,LIMITED,,,LIMITED_SINGLE,,,False
 Cordale Flott,TEN,CB,,FULL,,,FULL_SINGLE,,,True
-Courtland Sutton,DEN,WR,,LIMITED,,,LIMITED_SINGLE,,,False
-DJ Reader,NYG,DT,,LIMITED,,,LIMITED_SINGLE,,,False
+Courtland Sutton,DEN,WR,,FULL,,,FULL_SINGLE,,,True
+DJ Reader,NYG,DT,,FULL,,,FULL_SINGLE,,,True
 DJ Wonnum,DET,DE,,LIMITED,,,LIMITED_SINGLE,,,False
+DK Metcalf,PIT,WR,,LIMITED,,,LIMITED_SINGLE,,,False
 Daiyan Henley,LAC,LB,,DNP,,,DNP_SINGLE,,,False
 Dallas Goedert,PHI,TE,,DNP,,,DNP_SINGLE,,,False
 Dalton Kincaid,BUF,TE,,FULL,,,FULL_SINGLE,,,True
@@ -80,22 +82,24 @@ Dalvin Tomlinson,LAC,DT,,LIMITED,,,LIMITED_SINGLE,,,False
 Dan Moore Jr.,TEN,T,,DNP,,,DNP_SINGLE,,,False
 Danielle Hunter,HOU,DE,,DNP,,,DNP_SINGLE,,,False
 Dante Trader Jr.,MIA,S,,LIMITED,,,LIMITED_SINGLE,,,False
-Darnell Washington,PIT,TE,,DNP,,,DNP_SINGLE,,,False
-Darren Waller,CAR,TE,,DNP,,,DNP_SINGLE,,,False
+Darnell Washington,PIT,TE,,FULL,,,FULL_SINGLE,,,True
+Darnell Wright,CHI,T,,LIMITED,,,LIMITED_SINGLE,,,False
+Darren Waller,CAR,TE,,LIMITED,,,LIMITED_SINGLE,,,False
 David Edwards,NO,G,,LIMITED,,,LIMITED_SINGLE,,,False
 David Montgomery,HOU,RB,,LIMITED,,,LIMITED_SINGLE,,,False
-David Njoku,LAC,TE,,DNP,,,DNP_SINGLE,,,False
+David Njoku,LAC,TE,,LIMITED,,,LIMITED_SINGLE,,,False
 DeForest Buckner,SF,DT,,DNP,,,DNP_SINGLE,,,False
 DeMarcco Hellams,ATL,S,,LIMITED,,,LIMITED_SINGLE,,,False
 DeShon Elliott,PIT,S,,DNP,,,DNP_SINGLE,,,False
-DeVonta Smith,PHI,WR,,DNP,,,DNP_SINGLE,,,False
+DeVonta Smith,PHI,WR,,LIMITED,,,LIMITED_SINGLE,,,False
 Deebo Samuel Sr.,SF,WR,,DNP,,,DNP_SINGLE,,,False
-Dennis Gardeck,JAX,LB,,LIMITED,,,LIMITED_SINGLE,,,False
+Dennis Gardeck,JAX,LB,,FULL,,,FULL_SINGLE,,,True
 Denzel Boston,CLE,WR,,DNP,,,DNP_SINGLE,,,False
 Deonte Banks,NYG,CB,,LIMITED,,,LIMITED_SINGLE,,,False
 Derek Barnett,CLE,DE,,DNP,,,DNP_SINGLE,,,False
 Derius Davis,LAC,WR,,DNP,,,DNP_SINGLE,,,False
 Derrick Moore,DET,DE,,DNP,,,DNP_SINGLE,,,False
+Devin Moore,DAL,CB,,FULL,,,FULL_SINGLE,,,True
 Divine Deablo,ATL,LB,,LIMITED,,,LIMITED_SINGLE,,,False
 Dominic Zvada,NYG,K,,FULL,,,FULL_SINGLE,,,True
 Dominick Puni,SF,G,,DNP,,,DNP_SINGLE,,,False
@@ -103,7 +107,7 @@ Drake Maye,NE,QB,,DNP,,,DNP_SINGLE,,,False
 Dre Greenlaw,SF,LB,,LIMITED,,,LIMITED_SINGLE,,,False
 Drew Kendall,PHI,C,,LIMITED,,,LIMITED_SINGLE,,,False
 Dyami Brown,WAS,WR,,FULL,,,FULL_SINGLE,,,True
-Ed Ingram,HOU,G,,LIMITED,,,LIMITED_SINGLE,,,False
+Ed Ingram,HOU,G,,FULL,,,FULL_SINGLE,,,True
 Eku Leota,ARI,LB,,DNP,,,DNP_SINGLE,,,False
 Elgton Jenkins,CLE,C,,LIMITED,,,LIMITED_SINGLE,,,False
 Elijah Campbell,NYG,S,,LIMITED,,,LIMITED_SINGLE,,,False
@@ -115,171 +119,202 @@ Francis Mauigoa,NYG,T,,LIMITED,,,LIMITED_SINGLE,,,False
 Gabe Hall,PHI,DT,,FULL,,,FULL_SINGLE,,,True
 Garrett Bradbury,CHI,C,,FULL,,,FULL_SINGLE,,,True
 Gennings Dunker,PIT,G,,FULL,,,FULL_SINGLE,,,True
-Grant Delpit,CLE,S,,LIMITED,,,LIMITED_SINGLE,,,False
+Grant Delpit,CLE,S,,FULL,,,FULL_SINGLE,,,True
 Greg Dulcich,MIA,TE,,LIMITED,,,LIMITED_SINGLE,,,False
-Harold Fannin Jr.,CLE,TE,,DNP,,,DNP_SINGLE,,,False
-Harrison Wallace III,ARI,WR,,LIMITED,,,LIMITED_SINGLE,,,False
+Harold Fannin Jr.,CLE,TE,,LIMITED,,,LIMITED_SINGLE,,,False
+Harrison Wallace III,ARI,WR,,FULL,,,FULL_SINGLE,,,True
 Hayden Large,CHI,TE,,FULL,,,FULL_SINGLE,,,True
-Hjalte Froholdt,ARI,C,,DNP,,,DNP_SINGLE,,,False
-Isaac Seumalo,ARI,G,,DNP,,,DNP_SINGLE,,,False
+Hjalte Froholdt,ARI,C,,FULL,,,FULL_SINGLE,,,True
+Isaac Seumalo,ARI,G,,FULL,,,FULL_SINGLE,,,True
 Isaiah Rodgers,MIN,CB,,DNP,,,DNP_SINGLE,,,False
 Isiah Pacheco,DET,RB,,FULL,,,FULL_SINGLE,,,True
 Jack Sawyer,PIT,LB,,DNP,,,DNP_SINGLE,,,False
 Jackson Slater,TEN,G,,LIMITED,,,LIMITED_SINGLE,,,False
 Jacob Hummel,HOU,LB,,DNP,,,DNP_SINGLE,,,False
 Jacob Rodriguez,MIA,LB,,LIMITED,,,LIMITED_SINGLE,,,False
-Jaelan Phillips,CAR,LB,,FULL,,,FULL_SINGLE,,,True
+Jaelan Phillips,CAR,LB,,LIMITED,,,LIMITED_SINGLE,,,False
 Jahan Dotson,ATL,WR,,DNP,,,DNP_SINGLE,,,False
+Jaishawn Barham,DAL,LB,,FULL,,,FULL_SINGLE,,,True
+Jake Ferguson,DAL,TE,,DNP,,,DNP_SINGLE,,,False
 Jake Hansen,HOU,LB,,DNP,,,DNP_SINGLE,,,False
 Jakobi Meyers,JAX,WR,,LIMITED,,,LIMITED_SINGLE,,,False
 Jalen Davis,CIN,CB,,FULL,,,FULL_SINGLE,,,True
 Jalen McMillan,TB,WR,,FULL,,,FULL_SINGLE,,,True
-Jalen Ramsey,PIT,CB,,DNP,,,DNP_SINGLE,,,False
-Jalen Redmond,MIN,DT,,LIMITED,,,LIMITED_SINGLE,,,False
+Jalen Ramsey,PIT,CB,,FULL,,,FULL_SINGLE,,,True
+Jalen Redmond,MIN,DT,,FULL,,,FULL_SINGLE,,,True
 Jalen Royals,KC,WR,,DNP,,,DNP_SINGLE,Ankle,Out,False
 Jalyx Hunt,PHI,LB,,FULL,,,FULL_SINGLE,,,True
 Jameis Winston,NYG,QB,,LIMITED,,,LIMITED_SINGLE,,,False
+James Cook,BUF,RB,,DNP,,,DNP_SINGLE,,,False
+James Pearce Jr.,ATL,DE,,LIMITED,,,LIMITED_SINGLE,,,False
 Jared Wayne,MIA,WR,,DNP,,,DNP_SINGLE,,,False
+Jared Wilson,NE,C,,LIMITED,,,LIMITED_SINGLE,,,False
 Jarrian Jones,JAX,CB,,DNP,,,DNP_SINGLE,,,False
 Jason Marshall Jr.,MIA,CB,,LIMITED,,,LIMITED_SINGLE,,,False
+Javon Bullard,GB,S,,DNP,,,DNP_SINGLE,,,False
+Jawaan Taylor,ATL,T,,DNP,,,DNP_SINGLE,,,False
 Jayden Daniels,WAS,QB,,FULL,,,FULL_SINGLE,,,True
 Jaylen McCollough,LAR,S,,FULL,,,FULL_SINGLE,,,True
+Jaylen Warren,PIT,RB,,DNP,,,DNP_SINGLE,,,False
 Jaylin Simpson,MIA,CB,,LIMITED,,,LIMITED_SINGLE,,,False
 Jaylon Moore,KC,T,,LIMITED,,,LIMITED_SINGLE,Ankle,Out,False
+Jeremiyah Love,ARI,RB,,LIMITED,,,LIMITED_SINGLE,,,False
 Jerry Jeudy,CLE,WR,,LIMITED,,,LIMITED_SINGLE,,,False
-Jevon Holland,NYG,S,,LIMITED,,,LIMITED_SINGLE,,,False
+Jevon Holland,NYG,S,,FULL,,,FULL_SINGLE,,,True
 Ji'Ayir Brown,SF,S,,DNP,,,DNP_SINGLE,,,False
-Joe Burrow,CIN,QB,,LIMITED,,,LIMITED_SINGLE,,,False
+Joe Burrow,CIN,QB,,FULL,,,FULL_SINGLE,,,True
 John Bates,WAS,TE,,FULL,,,FULL_SINGLE,,,True
-John Franklin-Myers,TEN,DE,,DNP,,,DNP_SINGLE,,,False
+John Franklin-Myers,TEN,DE,,LIMITED,,,LIMITED_SINGLE,,,False
 Jon Gaines II,ARI,G,,LIMITED,,,LIMITED_SINGLE,,,False
 Jonathan Allen,CIN,DT,,DNP,,,DNP_SINGLE,,,False
 Jonathan Ford,GB,DT,,LIMITED,,,LIMITED_SINGLE,,,False
 Jonathan Greenard,PHI,LB,,FULL,,,FULL_SINGLE,,,True
 Jonathan Jones,PHI,CB,,DNP,,,DNP_SINGLE,,,False
+Jonathan Mingo,DAL,WR,,DNP,,,DNP_SINGLE,,,False
 Jonathon Brooks,CAR,RB,,FULL,,,FULL_SINGLE,,,True
+Jonnu Smith,GB,TE,,LIMITED,,,LIMITED_SINGLE,,,False
 Jordan Addison,MIN,WR,,LIMITED,,,LIMITED_SINGLE,,,False
 Jordan Jackson,DEN,DE,,FULL,,,FULL_SINGLE,,,True
 Jordan Magee,WAS,LB,,FULL,,,FULL_SINGLE,,,True
+Jordan Stout,NYG,P,,DNP,,,DNP_SINGLE,,,False
 Jordan Watkins,SF,WR,,LIMITED,,,LIMITED_SINGLE,,,False
 Josh Hayes,TB,CB,,FULL,,,FULL_SINGLE,,,True
 Josh Jacobs,GB,RB,,LIMITED,,,LIMITED_SINGLE,,,False
-Josh Sweat,ARI,LB,,DNP,,,DNP_SINGLE,,,False
+Josh Sweat,ARI,LB,,FULL,,,FULL_SINGLE,,,True
 Joshua Ezeudu,KC,G,,LIMITED,,,LIMITED_SINGLE,Foot,Questionable,False
 Josiah Trotter,TB,LB,,FULL,,,FULL_SINGLE,,,True
 Julius Brents,MIA,CB,,LIMITED,,,LIMITED_SINGLE,,,False
-Justin Herbert,LAC,QB,,LIMITED,,,LIMITED_SINGLE,,,False
+Justin Herbert,LAC,QB,,FULL,,,FULL_SINGLE,,,True
 Justin Jefferson,MIN,WR,,LIMITED,,,LIMITED_SINGLE,,,False
 Juwan Johnson,NO,TE,,LIMITED,,,LIMITED_SINGLE,,,False
 KC Concepcion,CLE,WR,,LIMITED,,,LIMITED_SINGLE,,,False
+KaVontae Turpin,DAL,WR,,DNP,,,DNP_SINGLE,,,False
 Kaevon Merriweather,JAX,S,,LIMITED,,,LIMITED_SINGLE,,,False
 Kam Curl,LAR,S,,FULL,,,FULL_SINGLE,,,True
 Kamari Lassiter,HOU,CB,,FULL,,,FULL_SINGLE,,,True
 Kayshon Boutte,HOU,WR,,DNP,,,DNP_SINGLE,,,False
-Keaton Mitchell,LAC,RB,,DNP,,,DNP_SINGLE,,,False
+Keaton Mitchell,LAC,RB,,LIMITED,,,LIMITED_SINGLE,,,False
 Keenan Allen,SF,WR,,DNP,,,DNP_SINGLE,,,False
+Keisean Nixon,GB,CB,,LIMITED,,,LIMITED_SINGLE,,,False
+Kendal Daniels,ATL,LB,,LIMITED,,,LIMITED_SINGLE,,,False
 Kenneth Walker III,KC,RB,,FULL,,,FULL_SINGLE,,,True
 Kevin Knowles,TB,CB,,FULL,,,FULL_SINGLE,,,True
-Kevin Zeitler,GB,G,,DNP,,,DNP_SINGLE,,,False
-Keylan Rutledge,HOU,G,,LIMITED,,,LIMITED_SINGLE,,,False
-Khalil Mack,LAC,DE,,DNP,,,DNP_SINGLE,,,False
+Kevin Zeitler,GB,G,,LIMITED,,,LIMITED_SINGLE,,,False
+Keylan Rutledge,HOU,G,,FULL,,,FULL_SINGLE,,,True
+Khalil Mack,LAC,DE,,FULL,,,FULL_SINGLE,,,True
 Khyiris Tonga,KC,DT,,FULL,,,FULL_SINGLE,,,True
 Kimani Vidal,LAC,RB,,DNP,,,DNP_SINGLE,,,False
-Korie Black,NYG,CB,,LIMITED,,,LIMITED_SINGLE,,,False
+Korie Black,NYG,CB,,FULL,,,FULL_SINGLE,,,True
 Kyle Van Noy,MIN,LB,,LIMITED,,,LIMITED_SINGLE,,,False
-Kyler Gordon,CHI,CB,,DNP,,,DNP_SINGLE,,,False
+Kyler Gordon,CHI,CB,,LIMITED,,,LIMITED_SINGLE,,,False
 Kyren Williams,LAR,RB,,LIMITED,,,LIMITED_SINGLE,,,False
+LT Overton,DAL,DT,,LIMITED,,,LIMITED_SINGLE,,,False
 Logan Taylor,LAC,G,,DNP,,,DNP_SINGLE,,,False
-Lucas Patrick,WAS,C,,DNP,,,DNP_SINGLE,,,False
-Lukas Van Ness,GB,LB,,LIMITED,,,LIMITED_SINGLE,,,False
+Lucas Patrick,WAS,C,,LIMITED,,,LIMITED_SINGLE,,,False
+Lukas Van Ness,GB,LB,,DNP,,,DNP_SINGLE,,,False
 Luke McCaffrey,WAS,WR,,DNP,,,DNP_SINGLE,,,False
 Mac Jones,SF,QB,,LIMITED,,,LIMITED_SINGLE,,,False
 Mack Hollins,NE,WR,,LIMITED,,,LIMITED_SINGLE,,,False
 Malachi Corley,CLE,WR,,DNP,,,DNP_SINGLE,,,False
+Malachi Lawrence,DAL,LB,,LIMITED,,,LIMITED_SINGLE,,,False
 Malcolm Rodriguez,DET,LB,,DNP,,,DNP_SINGLE,,,False
 Malik Nabers,NYG,WR,,DNP,,,DNP_SINGLE,,,False
 Marcus Epps,PHI,S,,DNP,,,DNP_SINGLE,,,False
 Markel Bell,PHI,T,,DNP,,,DNP_SINGLE,,,False
-Marvin Harrison Jr.,HOU,WR,,LIMITED,,,LIMITED_SINGLE,,,False
-Mason Graham,CLE,DT,,DNP,,,DNP_SINGLE,,,False
+Martin Emerson,NO,CB,,DNP,,,DNP_SINGLE,,,False
+Marvin Harrison Jr.,HOU,WR,,DNP,,,DNP_SINGLE,,,False
+Mason Graham,CLE,DT,,LIMITED,,,LIMITED_SINGLE,,,False
 Matthew Bergeron,ATL,G,,LIMITED,,,LIMITED_SINGLE,,,False
 Matthew Golden,GB,WR,,LIMITED,,,LIMITED_SINGLE,,,False
 Matthew Stafford,LAR,QB,,FULL,,,FULL_SINGLE,,,True
+Max Melton,ARI,CB,,LIMITED,,,LIMITED_SINGLE,,,False
 Micah Parsons,GB,LB,,LIMITED,,,LIMITED_SINGLE,,,False
-Michael Carter II,PHI,CB,,LIMITED,,,LIMITED_SINGLE,,,False
+Michael Carter II,PHI,CB,,FULL,,,FULL_SINGLE,,,True
+Michael Pittman,PIT,WR,,LIMITED,,,LIMITED_SINGLE,,,False
 Mike Evans,SF,WR,,DNP,,,DNP_SINGLE,,,False
 Mitchell Evans,CAR,TE,,FULL,,,FULL_SINGLE,,,True
 Monroe Freeling,CAR,T,,DNP,,,DNP_SINGLE,,,False
 Morgan Moses,NE,T,,LIMITED,,,LIMITED_SINGLE,,,False
+Moro Ojomo,PHI,DT,,FULL,,,FULL_SINGLE,,,True
 Myles Garrett,LAR,LB,,LIMITED,,,LIMITED_SINGLE,,,False
-Myles Price,MIN,WR,,LIMITED,,,LIMITED_SINGLE,,,False
+Myles Price,MIN,WR,,DNP,,,DNP_SINGLE,,,False
 Nate Adkins,DEN,TE,,FULL,,,FULL_SINGLE,,,True
 Nick Bolton,KC,LB,,FULL,,,FULL_SINGLE,,,True
 Nikko Remigio,HOU,WR,,DNP,,,DNP_SINGLE,,,False
 Noah Fant,NO,TE,,LIMITED,,,LIMITED_SINGLE,,,False
 Noah Gray,KC,TE,,FULL,,,FULL_SINGLE,,,True
 O'Cyrus Torrence,BUF,G,,FULL,,,FULL_SINGLE,,,True
-Odafe Oweh,WAS,LB,,DNP,,,DNP_SINGLE,,,False
-Ollie Gordon II,MIA,RB,,LIMITED,,,LIMITED_SINGLE,,,False
+Odafe Oweh,WAS,LB,,FULL,,,FULL_SINGLE,,,True
+Ollie Gordon II,MIA,RB,,FULL,,,FULL_SINGLE,,,True
 Omarr Norman-Lott,KC,DT,,DNP,,,DNP_SINGLE,"Not injury related - personal matter, Knee",Out,False
+P.J. Locke,DAL,S,,FULL,,,FULL_SINGLE,,,True
 Parker Washington,JAX,WR,,DNP,,,DNP_SINGLE,,,False
-Patrick Jones II,CAR,LB,,DNP,,,DNP_SINGLE,,,False
+Pat Freiermuth,PIT,TE,,DNP,,,DNP_SINGLE,,,False
+Patrick Jones II,CAR,LB,,FULL,,,FULL_SINGLE,,,True
 Patrick Mahomes,KC,QB,,FULL,,,FULL_SINGLE,,,True
 Patrick Mekari,JAX,G,,FULL,,,FULL_SINGLE,,,True
 Peter Woods,KC,DT,,LIMITED,,,LIMITED_SINGLE,"Neck, Ankle",Questionable,False
 Quan Martin,WAS,S,,FULL,,,FULL_SINGLE,,,True
-Quincy Riley,NO,CB,,DNP,,,DNP_SINGLE,,,False
+Quincy Riley,NO,CB,,LIMITED,,,LIMITED_SINGLE,,,False
+Quinnen Williams,DAL,DT,,LIMITED,,,LIMITED_SINGLE,,,False
 Quintin Morris,JAX,TE,,LIMITED,,,LIMITED_SINGLE,,,False
 RJ Harvey,DEN,RB,,FULL,,,FULL_SINGLE,,,True
 Rashee Rice,KC,WR,,FULL,,,FULL_SINGLE,,,True
+Rasheed Walker,CAR,T,,LIMITED,,,LIMITED_SINGLE,,,False
 Reggie Gilliam,NE,FB,,LIMITED,,,LIMITED_SINGLE,,,False
 Renardo Green,SF,CB,,LIMITED,,,LIMITED_SINGLE,,,False
 Romeo Doubs,NE,WR,,LIMITED,,,LIMITED_SINGLE,,,False
 Roschon Johnson,CHI,RB,,FULL,,,FULL_SINGLE,,,True
-Sam Cosmi,WAS,G,,DNP,,,DNP_SINGLE,,,False
+Sam Cosmi,WAS,G,,FULL,,,FULL_SINGLE,,,True
 Saquon Barkley,PHI,RB,,LIMITED,,,LIMITED_SINGLE,,,False
 Shelby Harris,NYG,DT,,FULL,,,FULL_SINGLE,,,True
-SirVocea Dennis,TB,LB,,LIMITED,,,LIMITED_SINGLE,,,False
+SirVocea Dennis,TB,LB,,FULL,,,FULL_SINGLE,,,True
 Siran Neal,SF,S,,DNP,,,DNP_SINGLE,,,False
 Smael Mondon Jr.,PHI,LB,,LIMITED,,,LIMITED_SINGLE,,,False
 Stefon Diggs,WAS,WR,,DNP,,,DNP_SINGLE,,,False
 Steve Avila,LAR,G,,FULL,,,FULL_SINGLE,,,True
 T.J. Sanders,BUF,DE,,LIMITED,,,LIMITED_SINGLE,,,False
+T.J. Watt,PIT,LB,,DNP,,,DNP_SINGLE,,,False
+TJ Bass,DAL,G,,DNP,,,DNP_SINGLE,,,False
 Taliese Fuaga,NO,T,,LIMITED,,,LIMITED_SINGLE,,,False
 Tank Bigsby,PHI,RB,,LIMITED,,,LIMITED_SINGLE,,,False
 Tanner McKee,PHI,QB,,FULL,,,FULL_SINGLE,,,True
-Tarheeb Still,LAC,CB,,DNP,,,DNP_SINGLE,,,False
-Tate Ratledge,DET,G,,DNP,,,DNP_SINGLE,,,False
+Tarheeb Still,LAC,CB,,LIMITED,,,LIMITED_SINGLE,,,False
+Tate Ratledge,DET,G,,LIMITED,,,LIMITED_SINGLE,,,False
 Tavierre Thomas,NYG,S,,DNP,,,DNP_SINGLE,,,False
 Taylor Rapp,DEN,S,,FULL,,,FULL_SINGLE,,,True
-Tee Higgins,CIN,WR,,DNP,,,DNP_SINGLE,,,False
-Terrell Burgess,TEN,S,,DNP,,,DNP_SINGLE,,,False
-Tommy Tremble,CAR,TE,,FULL,,,FULL_SINGLE,,,True
+Tee Higgins,CIN,WR,,LIMITED,,,LIMITED_SINGLE,,,False
+Terrell Burgess,TEN,S,,LIMITED,,,LIMITED_SINGLE,,,False
+Theo Johnson,NYG,TE,,FULL,,,FULL_SINGLE,,,True
+Tommy Tremble,CAR,TE,,LIMITED,,,LIMITED_SINGLE,,,False
+Tony Pollard,TEN,RB,,DNP,,,DNP_SINGLE,,,False
 Travis Burke,LAC,T,,LIMITED,,,LIMITED_SINGLE,,,False
+Travis Etienne,NO,RB,,DNP,,,DNP_SINGLE,,,False
 Travis Kelce,KC,TE,,FULL,,,FULL_SINGLE,,,True
 Tre Harris,LAC,WR,,LIMITED,,,LIMITED_SINGLE,,,False
 Trent Williams,SF,T,,DNP,,,DNP_SINGLE,,,False
 Trey Smith,KC,G,,DNP,,,DNP_SINGLE,Ankle,Out,False
 Treylon Burks,WAS,WR,,LIMITED,,,LIMITED_SINGLE,,,False
-Tuli Tuipulotu,LAC,DE,,LIMITED,,,LIMITED_SINGLE,,,False
+Tuli Tuipulotu,LAC,DE,,FULL,,,FULL_SINGLE,,,True
 Tykee Smith,TB,S,,FULL,,,FULL_SINGLE,,,True
+Tyler Booker,DAL,G,,LIMITED,,,LIMITED_SINGLE,,,False
 Tyler Davis,LAR,DT,,FULL,,,FULL_SINGLE,,,True
 Tyler Higbee,LAR,TE,,FULL,,,FULL_SINGLE,,,True
 Tyler Shough,NO,QB,,DNP,,,DNP_SINGLE,,,False
 Tyrone Tracy Jr.,NYG,RB,,LIMITED,,,LIMITED_SINGLE,,,False
 Tytus Howard,CLE,T,,LIMITED,,,LIMITED_SINGLE,,,False
 Upton Stout,SF,CB,,LIMITED,,,LIMITED_SINGLE,,,False
-Wade Woodaz,HOU,LB,,DNP,,,DNP_SINGLE,,,False
+Wade Woodaz,HOU,LB,,LIMITED,,,LIMITED_SINGLE,,,False
 Walker Little,JAX,T,,DNP,,,DNP_SINGLE,,,False
-Will Anderson Jr.,HOU,DE,,LIMITED,,,LIMITED_SINGLE,,,False
-Will Campbell,NE,T,,DNP,,,DNP_SINGLE,,,False
+Will Anderson Jr.,HOU,DE,,FULL,,,FULL_SINGLE,,,True
+Will Campbell,NE,T,,LIMITED,,,LIMITED_SINGLE,,,False
 Will Shipley,PHI,RB,,LIMITED,,,LIMITED_SINGLE,,,False
 Willie Gay Jr.,MIA,LB,,LIMITED,,,LIMITED_SINGLE,,,False
 Wyatt Milum,JAX,G,,DNP,,,DNP_SINGLE,,,False
 Xavier Gipson,NYG,WR,,FULL,,,FULL_SINGLE,,,True
-Za'Darius Smith,ATL,DE,,DNP,,,DNP_SINGLE,,,False
-Zach Allen,DEN,DE,,LIMITED,,,LIMITED_SINGLE,,,False
-Zachariah Branch,ATL,WR,,FULL,,,FULL_SINGLE,,,True
+Za'Darius Smith,ATL,DE,,FULL,,,FULL_SINGLE,,,True
+Zach Allen,DEN,DE,,FULL,,,FULL_SINGLE,,,True
+Zachariah Branch,ATL,WR,,LIMITED,,,LIMITED_SINGLE,,,False
 Zaire Franklin,GB,LB,,LIMITED,,,LIMITED_SINGLE,,,False
 Zaven Collins,ARI,LB,,DNP,,,DNP_SINGLE,,,False
 Zayne Anderson,MIA,S,,LIMITED,,,LIMITED_SINGLE,,,False
