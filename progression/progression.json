@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T09:50:33+00:00",
+  "generated_at": "2026-12-06T02:47:30+00:00",
   "week": null,
   "week_of": "2026-12-02",
   "snapshots_used": [
@@ -7,7 +7,8 @@
     "practice-2026-12-04-0234.json",
     "practice-2026-12-04-1049.json",
     "practice-2026-12-05-0308.json",
-    "practice-2026-12-05-0950.json"
+    "practice-2026-12-05-0950.json",
+    "practice-2026-12-06-0247.json"
   ],
   "snapshots_excluded_other_weeks": [
     {
@@ -705,11 +706,19 @@
       "stamped": "Saturday",
       "filed_for": "Friday",
       "why": "captured before 15:00 UTC, so it carries the previous day's column"
+    },
+    {
+      "file": "practice-2026-12-06-0247.json",
+      "captured_at": "2026-12-06T02:47:30+00:00",
+      "stamped": "Sunday",
+      "filed_for": "Saturday",
+      "why": "captured before 15:00 UTC, so it carries the previous day's column"
     }
   ],
   "days_captured": [
     "Thursday",
-    "Friday"
+    "Friday",
+    "Saturday"
   ],
   "days_missing": [
     "Wednesday"
@@ -773,12 +782,46 @@
       "TB",
       "TEN",
       "WAS"
+    ],
+    "Saturday": [
+      "CIN",
+      "CLE",
+      "DAL",
+      "DET",
+      "PIT",
+      "SEA"
     ]
   },
-  "clubs_not_filing_optional_day": {},
+  "clubs_not_filing_optional_day": {
+    "Saturday": [
+      "ARI",
+      "ATL",
+      "BUF",
+      "CAR",
+      "CHI",
+      "DEN",
+      "GB",
+      "HOU",
+      "JAX",
+      "KC",
+      "LAC",
+      "LAR",
+      "MIA",
+      "MIN",
+      "NE",
+      "NO",
+      "NYG",
+      "PHI",
+      "SF",
+      "TB",
+      "TEN",
+      "WAS"
+    ]
+  },
   "day_captured_at": {
     "Thursday": "2026-12-04T10:49:15+00:00",
-    "Friday": "2026-12-05T09:50:32+00:00"
+    "Friday": "2026-12-05T09:50:32+00:00",
+    "Saturday": "2026-12-06T02:47:30+00:00"
   },
   "caveat": "Participation only. FULL means the club filed Full Participation -- not that no snap limit exists. A day never captured cannot be recovered from any source. Built from the practice week beginning 2026-12-02; 95 capture(s) from other weeks were excluded rather than read into these columns, so a day listed in days_missing is missing THIS week and is not filled from the week before.",
   "players": 348,
@@ -795,7 +838,8 @@
       "trend": "LIMITED_STEADY",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -816,7 +860,8 @@
       "trend": "DNP_ALL_WEEK",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -833,17 +878,18 @@
       "practice_wed": null,
       "practice_thu": null,
       "practice_fri": "DNP",
-      "practice_sat": null,
-      "trend": "DNP_SINGLE",
+      "practice_sat": "DNP",
+      "trend": "DNP_ALL_WEEK",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
       ],
-      "injury": null,
-      "game_status": null,
+      "injury": "Ankle",
+      "game_status": "Out",
       "full_participation_final": false
     },
     {
@@ -858,7 +904,8 @@
       "trend": "ARRIVING",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -879,7 +926,8 @@
       "trend": "DNP_ALL_WEEK",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -896,11 +944,12 @@
       "practice_wed": null,
       "practice_thu": "FULL",
       "practice_fri": "FULL",
-      "practice_sat": null,
+      "practice_sat": "FULL",
       "trend": "FULL_ALL_WEEK",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -921,7 +970,8 @@
       "trend": "LIMITED_STEADY",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -942,7 +992,8 @@
       "trend": "FULL_ALL_WEEK",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -963,7 +1014,8 @@
       "trend": "DNP_ALL_WEEK",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -984,7 +1036,8 @@
       "trend": "FULL_ALL_WEEK",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -1005,7 +1058,8 @@
       "trend": "FULL_ALL_WEEK",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -1022,17 +1076,18 @@
       "practice_wed": null,
       "practice_thu": null,
       "practice_fri": "DNP",
-      "practice_sat": null,
-      "trend": "DNP_SINGLE",
+      "practice_sat": "DNP",
+      "trend": "DNP_ALL_WEEK",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
       ],
-      "injury": null,
-      "game_status": null,
+      "injury": "Knee",
+      "game_status": "Out",
       "full_participation_final": false
     },
     {
@@ -1047,7 +1102,8 @@
       "trend": "DNP_ALL_WEEK",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -1068,7 +1124,8 @@
       "trend": "DNP_ALL_WEEK",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -1089,7 +1146,8 @@
       "trend": "ARRIVING",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -1110,7 +1168,8 @@
       "trend": "ARRIVING",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -1127,11 +1186,12 @@
       "practice_wed": null,
       "practice_thu": "LIMITED",
       "practice_fri": "FULL",
-      "practice_sat": null,
+      "practice_sat": "FULL",
       "trend": "ARRIVING",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -1152,7 +1212,8 @@
       "trend": "ARRIVING",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -1173,7 +1234,8 @@
       "trend": "DNP_ALL_WEEK",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -1190,11 +1252,12 @@
       "practice_wed": null,
       "practice_thu": "LIMITED",
       "practice_fri": "DNP",
-      "practice_sat": null,
+      "practice_sat": "DNP",
       "trend": "DECLINING",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -1215,7 +1278,8 @@
       "trend": "DNP_ALL_WEEK",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -1236,7 +1300,8 @@
       "trend": "FULL_ALL_WEEK",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -1257,7 +1322,8 @@
       "trend": "DNP_ALL_WEEK",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -1278,7 +1344,8 @@
       "trend": "FULL_ALL_WEEK",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -1299,7 +1366,8 @@
       "trend": "DNP_ALL_WEEK",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -1320,7 +1388,8 @@
       "trend": "DNP_ALL_WEEK",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -1341,7 +1410,8 @@
       "trend": "FULL_ALL_WEEK",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -1362,7 +1432,8 @@
       "trend": "ARRIVING",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -1383,7 +1454,8 @@
       "trend": "LIMITED_SINGLE",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -1404,7 +1476,8 @@
       "trend": "DNP_ALL_WEEK",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -1421,11 +1494,12 @@
       "practice_wed": null,
       "practice_thu": "DNP",
       "practice_fri": "DNP",
-      "practice_sat": null,
+      "practice_sat": "DNP",
       "trend": "DNP_ALL_WEEK",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -1446,7 +1520,8 @@
       "trend": "LIMITED_STEADY",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -1467,7 +1542,8 @@
       "trend": "DNP_ALL_WEEK",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -1488,7 +1564,8 @@
       "trend": "ARRIVING",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -1505,11 +1582,12 @@
       "practice_wed": null,
       "practice_thu": "LIMITED",
       "practice_fri": "LIMITED",
-      "practice_sat": null,
+      "practice_sat": "LIMITED",
       "trend": "LIMITED_STEADY",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -1530,7 +1608,8 @@
       "trend": "LIMITED_STEADY",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -1551,7 +1630,8 @@
       "trend": "FULL_ALL_WEEK",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -1572,7 +1652,8 @@
       "trend": "ARRIVING",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -1593,7 +1674,8 @@
       "trend": "FULL_ALL_WEEK",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -1614,7 +1696,8 @@
       "trend": "IMPROVING",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -1635,7 +1718,8 @@
       "trend": "FULL_ALL_WEEK",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -1656,7 +1740,8 @@
       "trend": "FULL_ALL_WEEK",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -1677,7 +1762,8 @@
       "trend": "ARRIVING",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -1698,7 +1784,8 @@
       "trend": "FULL_ALL_WEEK",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -1719,7 +1806,8 @@
       "trend": "FULL_ALL_WEEK",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -1740,7 +1828,8 @@
       "trend": "LIMITED_STEADY",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -1761,7 +1850,8 @@
       "trend": "FULL_ALL_WEEK",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -1782,7 +1872,8 @@
       "trend": "FULL_ALL_WEEK",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -1803,7 +1894,8 @@
       "trend": "DNP_ALL_WEEK",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -1820,18 +1912,19 @@
       "practice_wed": null,
       "practice_thu": null,
       "practice_fri": "DNP",
-      "practice_sat": null,
-      "trend": "DNP_SINGLE",
+      "practice_sat": "FULL",
+      "trend": "ARRIVING",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
       ],
       "injury": null,
       "game_status": null,
-      "full_participation_final": false
+      "full_participation_final": true
     },
     {
       "player": "Cameron Thomas",
@@ -1845,7 +1938,8 @@
       "trend": "LIMITED_STEADY",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -1866,7 +1960,8 @@
       "trend": "LIMITED_STEADY",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -1887,7 +1982,8 @@
       "trend": "ARRIVING",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -1908,7 +2004,8 @@
       "trend": "IMPROVING",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -1929,7 +2026,8 @@
       "trend": "DNP_ALL_WEEK",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -1950,7 +2048,8 @@
       "trend": "FULL_ALL_WEEK",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -1971,7 +2070,8 @@
       "trend": "LIMITED_SINGLE",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -1992,7 +2092,8 @@
       "trend": "FULL_ALL_WEEK",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -2013,7 +2114,8 @@
       "trend": "DNP_ALL_WEEK",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -2034,7 +2136,8 @@
       "trend": "ARRIVING",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -2055,7 +2158,8 @@
       "trend": "ARRIVING",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -2076,7 +2180,8 @@
       "trend": "DNP_ALL_WEEK",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -2097,7 +2202,8 @@
       "trend": "LIMITED_STEADY",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -2118,7 +2224,8 @@
       "trend": "DECLINING",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -2139,7 +2246,8 @@
       "trend": "IMPROVING",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -2160,7 +2268,8 @@
       "trend": "ARRIVING",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -2181,7 +2290,8 @@
       "trend": "FULL_ALL_WEEK",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -2202,7 +2312,8 @@
       "trend": "LIMITED_STEADY",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -2223,7 +2334,8 @@
       "trend": "FULL_ALL_WEEK",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -2240,11 +2352,12 @@
       "practice_wed": null,
       "practice_thu": "FULL",
       "practice_fri": "FULL",
-      "practice_sat": null,
+      "practice_sat": "FULL",
       "trend": "FULL_ALL_WEEK",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -2265,7 +2378,8 @@
       "trend": "DNP_ALL_WEEK",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -2286,7 +2400,8 @@
       "trend": "FULL_ALL_WEEK",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -2307,7 +2422,8 @@
       "trend": "DNP_ALL_WEEK",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -2328,7 +2444,8 @@
       "trend": "DNP_ALL_WEEK",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -2349,7 +2466,8 @@
       "trend": "ARRIVING",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -2366,11 +2484,12 @@
       "practice_wed": null,
       "practice_thu": null,
       "practice_fri": "DNP",
-      "practice_sat": null,
-      "trend": "DNP_SINGLE",
+      "practice_sat": "LIMITED",
+      "trend": "IMPROVING",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -2391,7 +2510,8 @@
       "trend": "FULL_ALL_WEEK",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -2412,7 +2532,8 @@
       "trend": "FULL_ALL_WEEK",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -2433,7 +2554,8 @@
       "trend": "FULL_ALL_WEEK",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -2450,11 +2572,12 @@
       "practice_wed": null,
       "practice_thu": "LIMITED",
       "practice_fri": "LIMITED",
-      "practice_sat": null,
+      "practice_sat": "LIMITED",
       "trend": "LIMITED_STEADY",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -2471,11 +2594,12 @@
       "practice_wed": null,
       "practice_thu": "LIMITED",
       "practice_fri": "FULL",
-      "practice_sat": null,
+      "practice_sat": "FULL",
       "trend": "ARRIVING",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -2496,7 +2620,8 @@
       "trend": "DNP_ALL_WEEK",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -2517,7 +2642,8 @@
       "trend": "DNP_ALL_WEEK",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -2538,7 +2664,8 @@
       "trend": "FULL_ALL_WEEK",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -2555,11 +2682,12 @@
       "practice_wed": null,
       "practice_thu": "FULL",
       "practice_fri": "FULL",
-      "practice_sat": null,
+      "practice_sat": "FULL",
       "trend": "FULL_ALL_WEEK",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -2580,7 +2708,8 @@
       "trend": "ARRIVING",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -2601,7 +2730,8 @@
       "trend": "DNP_ALL_WEEK",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -2622,7 +2752,8 @@
       "trend": "DNP_ALL_WEEK",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -2643,7 +2774,8 @@
       "trend": "ARRIVING",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -2660,11 +2792,12 @@
       "practice_wed": null,
       "practice_thu": "FULL",
       "practice_fri": "FULL",
-      "practice_sat": null,
+      "practice_sat": "FULL",
       "trend": "FULL_ALL_WEEK",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -2685,7 +2818,8 @@
       "trend": "DECLINING",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -2706,7 +2840,8 @@
       "trend": "LIMITED_STEADY",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -2727,7 +2862,8 @@
       "trend": "ARRIVING",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -2748,7 +2884,8 @@
       "trend": "ARRIVING",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -2769,7 +2906,8 @@
       "trend": "LIMITED_STEADY",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -2790,7 +2928,8 @@
       "trend": "IMPROVING",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -2811,7 +2950,8 @@
       "trend": "LIMITED_STEADY",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -2828,18 +2968,19 @@
       "practice_wed": null,
       "practice_thu": null,
       "practice_fri": "LIMITED",
-      "practice_sat": null,
-      "trend": "LIMITED_SINGLE",
+      "practice_sat": "FULL",
+      "trend": "ARRIVING",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
       ],
       "injury": null,
       "game_status": null,
-      "full_participation_final": false
+      "full_participation_final": true
     },
     {
       "player": "DeShon Elliott",
@@ -2849,11 +2990,12 @@
       "practice_wed": null,
       "practice_thu": "DNP",
       "practice_fri": "DNP",
-      "practice_sat": null,
+      "practice_sat": "DNP",
       "trend": "DNP_ALL_WEEK",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -2874,7 +3016,8 @@
       "trend": "LIMITED_STEADY",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -2895,7 +3038,8 @@
       "trend": "LIMITED_SINGLE",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -2916,7 +3060,8 @@
       "trend": "DNP_ALL_WEEK",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -2933,17 +3078,18 @@
       "practice_wed": null,
       "practice_thu": null,
       "practice_fri": "LIMITED",
-      "practice_sat": null,
-      "trend": "LIMITED_SINGLE",
+      "practice_sat": "LIMITED",
+      "trend": "LIMITED_STEADY",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
       ],
       "injury": "Knee",
-      "game_status": "Questionable",
+      "game_status": "Out",
       "full_participation_final": false
     },
     {
@@ -2958,7 +3104,8 @@
       "trend": "FULL_ALL_WEEK",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -2975,11 +3122,12 @@
       "practice_wed": null,
       "practice_thu": "DNP",
       "practice_fri": "DNP",
-      "practice_sat": null,
+      "practice_sat": "DNP",
       "trend": "DNP_ALL_WEEK",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -3000,7 +3148,8 @@
       "trend": "LIMITED_STEADY",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -3017,11 +3166,12 @@
       "practice_wed": null,
       "practice_thu": "DNP",
       "practice_fri": "DNP",
-      "practice_sat": null,
+      "practice_sat": "DNP",
       "trend": "DNP_ALL_WEEK",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -3038,11 +3188,12 @@
       "practice_wed": null,
       "practice_thu": null,
       "practice_fri": "FULL",
-      "practice_sat": null,
-      "trend": "FULL_SINGLE",
+      "practice_sat": "FULL",
+      "trend": "FULL_ALL_WEEK",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -3063,7 +3214,8 @@
       "trend": "DNP_ALL_WEEK",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -3080,11 +3232,12 @@
       "practice_wed": null,
       "practice_thu": "DNP",
       "practice_fri": "DNP",
-      "practice_sat": null,
+      "practice_sat": "DNP",
       "trend": "DNP_ALL_WEEK",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -3101,11 +3254,12 @@
       "practice_wed": null,
       "practice_thu": "FULL",
       "practice_fri": "FULL",
-      "practice_sat": null,
+      "practice_sat": "FULL",
       "trend": "FULL_ALL_WEEK",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -3122,11 +3276,12 @@
       "practice_wed": null,
       "practice_thu": null,
       "practice_fri": "DNP",
-      "practice_sat": null,
-      "trend": "DNP_SINGLE",
+      "practice_sat": "DNP",
+      "trend": "DNP_ALL_WEEK",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -3147,7 +3302,8 @@
       "trend": "LIMITED_STEADY",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -3168,7 +3324,8 @@
       "trend": "FULL_ALL_WEEK",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -3189,7 +3346,8 @@
       "trend": "DNP_ALL_WEEK",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -3210,7 +3368,8 @@
       "trend": "DNP_ALL_WEEK",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -3227,11 +3386,12 @@
       "practice_wed": null,
       "practice_thu": null,
       "practice_fri": "FULL",
-      "practice_sat": null,
-      "trend": "FULL_SINGLE",
+      "practice_sat": "FULL",
+      "trend": "FULL_ALL_WEEK",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -3252,7 +3412,8 @@
       "trend": "ARRIVING",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -3273,7 +3434,8 @@
       "trend": "ARRIVING",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -3294,7 +3456,8 @@
       "trend": "FULL_ALL_WEEK",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -3315,7 +3478,8 @@
       "trend": "FULL_ALL_WEEK",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -3336,7 +3500,8 @@
       "trend": "DNP_SINGLE",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -3357,7 +3522,8 @@
       "trend": "DNP_ALL_WEEK",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -3374,11 +3540,12 @@
       "practice_wed": null,
       "practice_thu": "LIMITED",
       "practice_fri": "FULL",
-      "practice_sat": null,
+      "practice_sat": "FULL",
       "trend": "ARRIVING",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -3399,7 +3566,8 @@
       "trend": "ARRIVING",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -3420,7 +3588,8 @@
       "trend": "FULL_ALL_WEEK",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -3437,11 +3606,12 @@
       "practice_wed": null,
       "practice_thu": "DNP",
       "practice_fri": "DNP",
-      "practice_sat": null,
+      "practice_sat": "DNP",
       "trend": "DNP_ALL_WEEK",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -3458,18 +3628,19 @@
       "practice_wed": null,
       "practice_thu": null,
       "practice_fri": "LIMITED",
-      "practice_sat": null,
-      "trend": "LIMITED_SINGLE",
+      "practice_sat": "FULL",
+      "trend": "ARRIVING",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
       ],
       "injury": null,
       "game_status": null,
-      "full_participation_final": false
+      "full_participation_final": true
     },
     {
       "player": "Feleipe Franks",
@@ -3483,7 +3654,8 @@
       "trend": "FULL_ALL_WEEK",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -3504,7 +3676,8 @@
       "trend": "FULL_ALL_WEEK",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -3525,7 +3698,8 @@
       "trend": "LIMITED_STEADY",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -3546,7 +3720,8 @@
       "trend": "FULL_ALL_WEEK",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -3567,7 +3742,8 @@
       "trend": "FULL_ALL_WEEK",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -3584,17 +3760,18 @@
       "practice_wed": null,
       "practice_thu": "FULL",
       "practice_fri": "FULL",
-      "practice_sat": null,
+      "practice_sat": "FULL",
       "trend": "FULL_ALL_WEEK",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
       ],
-      "injury": "Knee",
-      "game_status": "Questionable",
+      "injury": null,
+      "game_status": null,
       "full_participation_final": true
     },
     {
@@ -3605,11 +3782,12 @@
       "practice_wed": null,
       "practice_thu": "FULL",
       "practice_fri": "FULL",
-      "practice_sat": null,
+      "practice_sat": "FULL",
       "trend": "FULL_ALL_WEEK",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -3630,7 +3808,8 @@
       "trend": "ARRIVING",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -3651,7 +3830,8 @@
       "trend": "LIMITED_SINGLE",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -3668,17 +3848,18 @@
       "practice_wed": null,
       "practice_thu": "LIMITED",
       "practice_fri": "LIMITED",
-      "practice_sat": null,
+      "practice_sat": "LIMITED",
       "trend": "LIMITED_STEADY",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
       ],
-      "injury": "Concussion",
-      "game_status": "Questionable",
+      "injury": null,
+      "game_status": null,
       "full_participation_final": false
     },
     {
@@ -3693,7 +3874,8 @@
       "trend": "LIMITED_SINGLE",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -3714,7 +3896,8 @@
       "trend": "FULL_ALL_WEEK",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -3735,7 +3918,8 @@
       "trend": "FULL_ALL_WEEK",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -3756,7 +3940,8 @@
       "trend": "FULL_ALL_WEEK",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -3777,7 +3962,8 @@
       "trend": "FULL_ALL_WEEK",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -3798,7 +3984,8 @@
       "trend": "DNP_ALL_WEEK",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -3815,17 +4002,18 @@
       "practice_wed": null,
       "practice_thu": "FULL",
       "practice_fri": "FULL",
-      "practice_sat": null,
+      "practice_sat": "FULL",
       "trend": "FULL_ALL_WEEK",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
       ],
       "injury": "Back",
-      "game_status": "Questionable",
+      "game_status": "Out",
       "full_participation_final": true
     },
     {
@@ -3836,11 +4024,12 @@
       "practice_wed": null,
       "practice_thu": "DNP",
       "practice_fri": "DNP",
-      "practice_sat": null,
+      "practice_sat": "DNP",
       "trend": "DNP_ALL_WEEK",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -3861,7 +4050,8 @@
       "trend": "LIMITED_STEADY",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -3882,7 +4072,8 @@
       "trend": "DNP_ALL_WEEK",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -3903,7 +4094,8 @@
       "trend": "ARRIVING",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -3920,17 +4112,18 @@
       "practice_wed": null,
       "practice_thu": null,
       "practice_fri": "DNP",
-      "practice_sat": null,
-      "trend": "DNP_SINGLE",
+      "practice_sat": "DNP",
+      "trend": "DNP_ALL_WEEK",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
       ],
-      "injury": null,
-      "game_status": null,
+      "injury": "Knee",
+      "game_status": "Out",
       "full_participation_final": false
     },
     {
@@ -3945,7 +4138,8 @@
       "trend": "LIMITED_STEADY",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -3966,7 +4160,8 @@
       "trend": "DNP_ALL_WEEK",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -3983,11 +4178,12 @@
       "practice_wed": null,
       "practice_thu": "FULL",
       "practice_fri": "FULL",
-      "practice_sat": null,
+      "practice_sat": "FULL",
       "trend": "FULL_ALL_WEEK",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -4004,17 +4200,18 @@
       "practice_wed": null,
       "practice_thu": "DNP",
       "practice_fri": "DNP",
-      "practice_sat": null,
+      "practice_sat": "DNP",
       "trend": "DNP_ALL_WEEK",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
       ],
-      "injury": null,
-      "game_status": null,
+      "injury": "Knee, Ankle",
+      "game_status": "Out",
       "full_participation_final": false
     },
     {
@@ -4029,7 +4226,8 @@
       "trend": "DNP_ALL_WEEK",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -4050,7 +4248,8 @@
       "trend": "LIMITED_SINGLE",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -4071,7 +4270,8 @@
       "trend": "ARRIVING",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -4088,11 +4288,12 @@
       "practice_wed": null,
       "practice_thu": "FULL",
       "practice_fri": "FULL",
-      "practice_sat": null,
+      "practice_sat": "FULL",
       "trend": "FULL_ALL_WEEK",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -4113,7 +4314,8 @@
       "trend": "FULL_ALL_WEEK",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -4130,11 +4332,12 @@
       "practice_wed": null,
       "practice_thu": "FULL",
       "practice_fri": "FULL",
-      "practice_sat": null,
+      "practice_sat": "FULL",
       "trend": "FULL_ALL_WEEK",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -4155,7 +4358,8 @@
       "trend": "FULL_ALL_WEEK",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -4176,7 +4380,8 @@
       "trend": "DNP_ALL_WEEK",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -4197,7 +4402,8 @@
       "trend": "FULL_ALL_WEEK",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -4218,7 +4424,8 @@
       "trend": "ARRIVING",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -4239,7 +4446,8 @@
       "trend": "ARRIVING",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -4260,7 +4468,8 @@
       "trend": "ARRIVING",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -4281,7 +4490,8 @@
       "trend": "DNP_ALL_WEEK",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -4302,7 +4512,8 @@
       "trend": "LIMITED_STEADY",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -4319,17 +4530,18 @@
       "practice_wed": null,
       "practice_thu": null,
       "practice_fri": "DNP",
-      "practice_sat": null,
-      "trend": "DNP_SINGLE",
+      "practice_sat": "DNP",
+      "trend": "DNP_ALL_WEEK",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
       ],
-      "injury": null,
-      "game_status": null,
+      "injury": "Toe",
+      "game_status": "Out",
       "full_participation_final": false
     },
     {
@@ -4344,7 +4556,8 @@
       "trend": "DNP_ALL_WEEK",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -4365,7 +4578,8 @@
       "trend": "ARRIVING",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -4386,7 +4600,8 @@
       "trend": "IMPROVING",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -4407,7 +4622,8 @@
       "trend": "ARRIVING",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -4424,11 +4640,12 @@
       "practice_wed": null,
       "practice_thu": null,
       "practice_fri": "FULL",
-      "practice_sat": null,
-      "trend": "FULL_SINGLE",
+      "practice_sat": "FULL",
+      "trend": "FULL_ALL_WEEK",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -4449,7 +4666,8 @@
       "trend": "FULL_ALL_WEEK",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -4470,7 +4688,8 @@
       "trend": "FULL_ALL_WEEK",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -4487,11 +4706,12 @@
       "practice_wed": null,
       "practice_thu": "DNP",
       "practice_fri": "FULL",
-      "practice_sat": null,
+      "practice_sat": "FULL",
       "trend": "ARRIVING",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -4512,7 +4732,8 @@
       "trend": "ARRIVING",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -4533,7 +4754,8 @@
       "trend": "LIMITED_STEADY",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -4554,7 +4776,8 @@
       "trend": "LIMITED_STEADY",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -4571,11 +4794,12 @@
       "practice_wed": null,
       "practice_thu": "LIMITED",
       "practice_fri": "LIMITED",
-      "practice_sat": null,
+      "practice_sat": "LIMITED",
       "trend": "LIMITED_STEADY",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -4596,7 +4820,8 @@
       "trend": "FULL_ALL_WEEK",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -4617,7 +4842,8 @@
       "trend": "ARRIVING",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -4634,11 +4860,12 @@
       "practice_wed": null,
       "practice_thu": "FULL",
       "practice_fri": "LIMITED",
-      "practice_sat": null,
+      "practice_sat": "LIMITED",
       "trend": "DECLINING",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -4659,7 +4886,8 @@
       "trend": "FULL_ALL_WEEK",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -4680,7 +4908,8 @@
       "trend": "LIMITED_STEADY",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -4701,7 +4930,8 @@
       "trend": "LIMITED_STEADY",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -4718,11 +4948,12 @@
       "practice_wed": null,
       "practice_thu": "DNP",
       "practice_fri": "LIMITED",
-      "practice_sat": null,
+      "practice_sat": "LIMITED",
       "trend": "IMPROVING",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -4743,7 +4974,8 @@
       "trend": "LIMITED_STEADY",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -4764,7 +4996,8 @@
       "trend": "DECLINING",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -4785,7 +5018,8 @@
       "trend": "DNP_ALL_WEEK",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -4802,17 +5036,18 @@
       "practice_wed": null,
       "practice_thu": "DNP",
       "practice_fri": "DNP",
-      "practice_sat": null,
+      "practice_sat": "DNP",
       "trend": "DNP_ALL_WEEK",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
       ],
-      "injury": null,
-      "game_status": null,
+      "injury": "Ankle",
+      "game_status": "Out",
       "full_participation_final": false
     },
     {
@@ -4827,7 +5062,8 @@
       "trend": "FULL_ALL_WEEK",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -4848,7 +5084,8 @@
       "trend": "LIMITED_STEADY",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -4869,7 +5106,8 @@
       "trend": "LIMITED_STEADY",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -4890,7 +5128,8 @@
       "trend": "FULL_ALL_WEEK",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -4911,7 +5150,8 @@
       "trend": "FULL_ALL_WEEK",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -4932,7 +5172,8 @@
       "trend": "IMPROVING",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -4953,7 +5194,8 @@
       "trend": "ARRIVING",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -4974,7 +5216,8 @@
       "trend": "FULL_ALL_WEEK",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -4995,7 +5238,8 @@
       "trend": "LIMITED_STEADY",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -5016,7 +5260,8 @@
       "trend": "FULL_ALL_WEEK",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -5037,7 +5282,8 @@
       "trend": "LIMITED_STEADY",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -5058,7 +5304,8 @@
       "trend": "FULL_ALL_WEEK",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -5079,7 +5326,8 @@
       "trend": "LIMITED_STEADY",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -5100,7 +5348,8 @@
       "trend": "FULL_ALL_WEEK",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -5121,7 +5370,8 @@
       "trend": "LIMITED_STEADY",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -5142,7 +5392,8 @@
       "trend": "ARRIVING",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -5159,11 +5410,12 @@
       "practice_wed": null,
       "practice_thu": "LIMITED",
       "practice_fri": "LIMITED",
-      "practice_sat": null,
+      "practice_sat": "LIMITED",
       "trend": "LIMITED_STEADY",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -5180,17 +5432,18 @@
       "practice_wed": null,
       "practice_thu": "DNP",
       "practice_fri": "DNP",
-      "practice_sat": null,
+      "practice_sat": "DNP",
       "trend": "DNP_ALL_WEEK",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
       ],
-      "injury": null,
-      "game_status": null,
+      "injury": "Toe",
+      "game_status": "Out",
       "full_participation_final": false
     },
     {
@@ -5205,7 +5458,8 @@
       "trend": "LIMITED_STEADY",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -5226,7 +5480,8 @@
       "trend": "FULL_ALL_WEEK",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -5247,7 +5502,8 @@
       "trend": "FULL_ALL_WEEK",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -5268,7 +5524,8 @@
       "trend": "DNP_ALL_WEEK",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -5289,7 +5546,8 @@
       "trend": "ARRIVING",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -5310,7 +5568,8 @@
       "trend": "ARRIVING",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -5331,7 +5590,8 @@
       "trend": "LIMITED_STEADY",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -5352,7 +5612,8 @@
       "trend": "ARRIVING",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -5373,7 +5634,8 @@
       "trend": "FULL_ALL_WEEK",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -5394,7 +5656,8 @@
       "trend": "FULL_ALL_WEEK",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -5415,7 +5678,8 @@
       "trend": "LIMITED_STEADY",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -5436,7 +5700,8 @@
       "trend": "FULL_ALL_WEEK",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -5457,7 +5722,8 @@
       "trend": "FULL_ALL_WEEK",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -5478,7 +5744,8 @@
       "trend": "FULL_ALL_WEEK",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -5499,7 +5766,8 @@
       "trend": "DNP_ALL_WEEK",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -5520,7 +5788,8 @@
       "trend": "FULL_ALL_WEEK",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -5541,7 +5810,8 @@
       "trend": "LIMITED_STEADY",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -5562,7 +5832,8 @@
       "trend": "LIMITED_STEADY",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -5583,7 +5854,8 @@
       "trend": "LIMITED_STEADY",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -5600,17 +5872,18 @@
       "practice_wed": null,
       "practice_thu": "LIMITED",
       "practice_fri": "DNP",
-      "practice_sat": null,
+      "practice_sat": "DNP",
       "trend": "DECLINING",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
       ],
-      "injury": null,
-      "game_status": null,
+      "injury": "Shoulder",
+      "game_status": "Out",
       "full_participation_final": false
     },
     {
@@ -5621,18 +5894,19 @@
       "practice_wed": null,
       "practice_thu": null,
       "practice_fri": "LIMITED",
-      "practice_sat": null,
-      "trend": "LIMITED_SINGLE",
+      "practice_sat": "FULL",
+      "trend": "ARRIVING",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
       ],
       "injury": null,
       "game_status": null,
-      "full_participation_final": false
+      "full_participation_final": true
     },
     {
       "player": "Logan Taylor",
@@ -5646,7 +5920,8 @@
       "trend": "DNP_ALL_WEEK",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -5667,7 +5942,8 @@
       "trend": "ARRIVING",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -5688,7 +5964,8 @@
       "trend": "IMPROVING",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -5709,7 +5986,8 @@
       "trend": "DNP_ALL_WEEK",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -5730,7 +6008,8 @@
       "trend": "LIMITED_STEADY",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -5751,7 +6030,8 @@
       "trend": "ARRIVING",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -5768,11 +6048,12 @@
       "practice_wed": null,
       "practice_thu": "DNP",
       "practice_fri": "DNP",
-      "practice_sat": null,
+      "practice_sat": "DNP",
       "trend": "DNP_ALL_WEEK",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -5789,17 +6070,18 @@
       "practice_wed": null,
       "practice_thu": "LIMITED",
       "practice_fri": "FULL",
-      "practice_sat": null,
+      "practice_sat": "FULL",
       "trend": "ARRIVING",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
       ],
-      "injury": null,
-      "game_status": null,
+      "injury": "Ankle",
+      "game_status": "Questionable",
       "full_participation_final": true
     },
     {
@@ -5810,11 +6092,12 @@
       "practice_wed": null,
       "practice_thu": "DNP",
       "practice_fri": "DNP",
-      "practice_sat": null,
+      "practice_sat": "DNP",
       "trend": "DNP_ALL_WEEK",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -5835,7 +6118,8 @@
       "trend": "DNP_ALL_WEEK",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -5856,7 +6140,8 @@
       "trend": "DNP_ALL_WEEK",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -5877,7 +6162,8 @@
       "trend": "ARRIVING",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -5898,7 +6184,8 @@
       "trend": "DNP_ALL_WEEK",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -5919,7 +6206,8 @@
       "trend": "ARRIVING",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -5936,11 +6224,12 @@
       "practice_wed": null,
       "practice_thu": "LIMITED",
       "practice_fri": "FULL",
-      "practice_sat": null,
+      "practice_sat": "FULL",
       "trend": "ARRIVING",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -5961,7 +6250,8 @@
       "trend": "LIMITED_STEADY",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -5982,7 +6272,8 @@
       "trend": "LIMITED_STEADY",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -6003,7 +6294,8 @@
       "trend": "FULL_ALL_WEEK",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -6024,7 +6316,8 @@
       "trend": "LIMITED_STEADY",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -6045,7 +6338,8 @@
       "trend": "LIMITED_STEADY",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -6066,7 +6360,8 @@
       "trend": "FULL_ALL_WEEK",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -6087,7 +6382,8 @@
       "trend": "DNP_SINGLE",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -6104,11 +6400,12 @@
       "practice_wed": null,
       "practice_thu": "LIMITED",
       "practice_fri": "FULL",
-      "practice_sat": null,
+      "practice_sat": "FULL",
       "trend": "ARRIVING",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -6129,7 +6426,8 @@
       "trend": "IMPROVING",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -6150,7 +6448,8 @@
       "trend": "FULL_ALL_WEEK",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -6171,7 +6470,8 @@
       "trend": "IMPROVING",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -6192,7 +6492,8 @@
       "trend": "ARRIVING",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -6213,7 +6514,8 @@
       "trend": "FULL_ALL_WEEK",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -6234,7 +6536,8 @@
       "trend": "LIMITED_STEADY",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -6255,7 +6558,8 @@
       "trend": "IMPROVING",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -6276,7 +6580,8 @@
       "trend": "FULL_ALL_WEEK",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -6297,7 +6602,8 @@
       "trend": "FULL_ALL_WEEK",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -6318,7 +6624,8 @@
       "trend": "DNP_ALL_WEEK",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -6339,7 +6646,8 @@
       "trend": "ARRIVING",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -6360,7 +6668,8 @@
       "trend": "FULL_ALL_WEEK",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -6381,7 +6690,8 @@
       "trend": "FULL_ALL_WEEK",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -6402,7 +6712,8 @@
       "trend": "FULL_ALL_WEEK",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -6423,7 +6734,8 @@
       "trend": "FULL_ALL_WEEK",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -6444,7 +6756,8 @@
       "trend": "DNP_ALL_WEEK",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -6461,11 +6774,12 @@
       "practice_wed": null,
       "practice_thu": "FULL",
       "practice_fri": "FULL",
-      "practice_sat": null,
+      "practice_sat": "FULL",
       "trend": "FULL_ALL_WEEK",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -6486,7 +6800,8 @@
       "trend": "DNP_ALL_WEEK",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -6503,11 +6818,12 @@
       "practice_wed": null,
       "practice_thu": "DNP",
       "practice_fri": "FULL",
-      "practice_sat": null,
+      "practice_sat": "FULL",
       "trend": "ARRIVING",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -6528,7 +6844,8 @@
       "trend": "FULL_ALL_WEEK",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -6549,7 +6866,8 @@
       "trend": "FULL_ALL_WEEK",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -6570,7 +6888,8 @@
       "trend": "FULL_ALL_WEEK",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -6591,7 +6910,8 @@
       "trend": "LIMITED_STEADY",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -6612,7 +6932,8 @@
       "trend": "FULL_ALL_WEEK",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -6629,11 +6950,12 @@
       "practice_wed": null,
       "practice_thu": null,
       "practice_fri": "FULL",
-      "practice_sat": null,
-      "trend": "FULL_SINGLE",
+      "practice_sat": "FULL",
+      "trend": "FULL_ALL_WEEK",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -6654,7 +6976,8 @@
       "trend": "LIMITED_STEADY",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -6671,18 +6994,19 @@
       "practice_wed": null,
       "practice_thu": "LIMITED",
       "practice_fri": "LIMITED",
-      "practice_sat": null,
-      "trend": "LIMITED_STEADY",
+      "practice_sat": "FULL",
+      "trend": "ARRIVING",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
       ],
       "injury": null,
       "game_status": null,
-      "full_participation_final": false
+      "full_participation_final": true
     },
     {
       "player": "Quintin Morris",
@@ -6696,7 +7020,8 @@
       "trend": "LIMITED_STEADY",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -6717,7 +7042,8 @@
       "trend": "FULL_ALL_WEEK",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -6738,7 +7064,8 @@
       "trend": "FULL_ALL_WEEK",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -6759,7 +7086,8 @@
       "trend": "LIMITED_STEADY",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -6780,7 +7108,8 @@
       "trend": "LIMITED_STEADY",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -6801,7 +7130,8 @@
       "trend": "ARRIVING",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -6822,7 +7152,8 @@
       "trend": "ARRIVING",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -6843,7 +7174,8 @@
       "trend": "FULL_ALL_WEEK",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -6860,11 +7192,12 @@
       "practice_wed": null,
       "practice_thu": null,
       "practice_fri": "FULL",
-      "practice_sat": null,
-      "trend": "FULL_SINGLE",
+      "practice_sat": "FULL",
+      "trend": "FULL_ALL_WEEK",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -6885,7 +7218,8 @@
       "trend": "FULL_ALL_WEEK",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -6906,7 +7240,8 @@
       "trend": "ARRIVING",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -6927,7 +7262,8 @@
       "trend": "FULL_ALL_WEEK",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -6948,7 +7284,8 @@
       "trend": "FULL_ALL_WEEK",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -6969,7 +7306,8 @@
       "trend": "IMPROVING",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -6990,7 +7328,8 @@
       "trend": "ARRIVING",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -7011,7 +7350,8 @@
       "trend": "DNP_ALL_WEEK",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -7032,7 +7372,8 @@
       "trend": "FULL_ALL_WEEK",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -7053,7 +7394,8 @@
       "trend": "LIMITED_STEADY",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -7070,11 +7412,12 @@
       "practice_wed": null,
       "practice_thu": "DNP",
       "practice_fri": "FULL",
-      "practice_sat": null,
+      "practice_sat": "FULL",
       "trend": "ARRIVING",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -7091,17 +7434,18 @@
       "practice_wed": null,
       "practice_thu": "DNP",
       "practice_fri": "DNP",
-      "practice_sat": null,
+      "practice_sat": "DNP",
       "trend": "DNP_ALL_WEEK",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
       ],
-      "injury": null,
-      "game_status": null,
+      "injury": "Knee",
+      "game_status": "Out",
       "full_participation_final": false
     },
     {
@@ -7116,7 +7460,8 @@
       "trend": "ARRIVING",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -7137,7 +7482,8 @@
       "trend": "ARRIVING",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -7158,7 +7504,8 @@
       "trend": "LIMITED_SINGLE",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -7179,7 +7526,8 @@
       "trend": "FULL_ALL_WEEK",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -7200,7 +7548,8 @@
       "trend": "LIMITED_STEADY",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -7217,11 +7566,12 @@
       "practice_wed": null,
       "practice_thu": "LIMITED",
       "practice_fri": "LIMITED",
-      "practice_sat": null,
+      "practice_sat": "LIMITED",
       "trend": "LIMITED_STEADY",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -7242,7 +7592,8 @@
       "trend": "DNP_ALL_WEEK",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -7263,7 +7614,8 @@
       "trend": "FULL_ALL_WEEK",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -7280,11 +7632,12 @@
       "practice_wed": null,
       "practice_thu": "LIMITED",
       "practice_fri": "FULL",
-      "practice_sat": null,
+      "practice_sat": "FULL",
       "trend": "ARRIVING",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -7305,7 +7658,8 @@
       "trend": "DNP_SINGLE",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -7326,7 +7680,8 @@
       "trend": "LIMITED_STEADY",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -7347,7 +7702,8 @@
       "trend": "FULL_ALL_WEEK",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -7368,7 +7724,8 @@
       "trend": "LIMITED_STEADY",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -7389,7 +7746,8 @@
       "trend": "ARRIVING",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -7410,7 +7768,8 @@
       "trend": "DECLINING",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -7431,7 +7790,8 @@
       "trend": "ARRIVING",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -7452,7 +7812,8 @@
       "trend": "FULL_ALL_WEEK",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -7473,7 +7834,8 @@
       "trend": "LIMITED_STEADY",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -7494,7 +7856,8 @@
       "trend": "ARRIVING",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -7515,7 +7878,8 @@
       "trend": "DNP_ALL_WEEK",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -7536,7 +7900,8 @@
       "trend": "ARRIVING",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -7557,7 +7922,8 @@
       "trend": "FULL_ALL_WEEK",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -7574,11 +7940,12 @@
       "practice_wed": null,
       "practice_thu": null,
       "practice_fri": "FULL",
-      "practice_sat": null,
-      "trend": "FULL_SINGLE",
+      "practice_sat": "FULL",
+      "trend": "FULL_ALL_WEEK",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -7599,7 +7966,8 @@
       "trend": "FULL_ALL_WEEK",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -7616,17 +7984,18 @@
       "practice_wed": null,
       "practice_thu": "LIMITED",
       "practice_fri": "LIMITED",
-      "practice_sat": null,
+      "practice_sat": "LIMITED",
       "trend": "LIMITED_STEADY",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
       ],
-      "injury": null,
-      "game_status": null,
+      "injury": "Ankle",
+      "game_status": "Questionable",
       "full_participation_final": false
     },
     {
@@ -7641,7 +8010,8 @@
       "trend": "FULL_ALL_WEEK",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -7662,7 +8032,8 @@
       "trend": "FULL_ALL_WEEK",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -7683,7 +8054,8 @@
       "trend": "DNP_ALL_WEEK",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -7704,7 +8076,8 @@
       "trend": "LIMITED_STEADY",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -7721,11 +8094,12 @@
       "practice_wed": null,
       "practice_thu": "LIMITED",
       "practice_fri": "FULL",
-      "practice_sat": null,
+      "practice_sat": "FULL",
       "trend": "ARRIVING",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -7742,18 +8116,19 @@
       "practice_wed": null,
       "practice_thu": null,
       "practice_fri": "LIMITED",
-      "practice_sat": null,
-      "trend": "LIMITED_SINGLE",
+      "practice_sat": "FULL",
+      "trend": "ARRIVING",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
       ],
       "injury": null,
       "game_status": null,
-      "full_participation_final": false
+      "full_participation_final": true
     },
     {
       "player": "Upton Stout",
@@ -7767,7 +8142,8 @@
       "trend": "LIMITED_STEADY",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -7788,7 +8164,8 @@
       "trend": "ARRIVING",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -7809,7 +8186,8 @@
       "trend": "DNP_ALL_WEEK",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -7830,7 +8208,8 @@
       "trend": "FULL_ALL_WEEK",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -7851,7 +8230,8 @@
       "trend": "LIMITED_STEADY",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -7872,7 +8252,8 @@
       "trend": "ARRIVING",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -7893,7 +8274,8 @@
       "trend": "LIMITED_STEADY",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -7914,7 +8296,8 @@
       "trend": "DNP_ALL_WEEK",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -7935,7 +8318,8 @@
       "trend": "FULL_ALL_WEEK",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -7956,7 +8340,8 @@
       "trend": "FULL_ALL_WEEK",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -7977,7 +8362,8 @@
       "trend": "FULL_ALL_WEEK",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -7994,11 +8380,12 @@
       "practice_wed": null,
       "practice_thu": null,
       "practice_fri": "FULL",
-      "practice_sat": null,
-      "trend": "FULL_SINGLE",
+      "practice_sat": "FULL",
+      "trend": "FULL_ALL_WEEK",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -8019,7 +8406,8 @@
       "trend": "LIMITED_STEADY",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -8040,7 +8428,8 @@
       "trend": "ARRIVING",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -8061,7 +8450,8 @@
       "trend": "IMPROVING",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
@@ -8082,7 +8472,8 @@
       "trend": "ARRIVING",
       "days_captured": [
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday"
       ],
       "days_missing": [
         "Wednesday"
