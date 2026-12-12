@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T11:31:35+00:00",
+  "generated_at": "2026-12-12T16:06:29+00:00",
   "week": null,
   "week_of": "2026-12-09",
   "snapshots_used": [
@@ -725,7 +725,15 @@
       "why": "belongs to a different practice week than the one built"
     }
   ],
-  "snapshots_ignored_as_stale": [],
+  "snapshots_ignored_as_stale": [
+    {
+      "file": "practice-2026-12-12-1606.json",
+      "weekday": "Saturday",
+      "captured_at": "2026-12-12T16:06:29+00:00",
+      "restates": "practice-2026-12-12-1131.json",
+      "why": "identical to the previous day's filing -- the page had not been updated when this run fired"
+    }
+  ],
   "snapshots_reattributed": [
     {
       "file": "practice-2026-12-10-0958.json",
@@ -853,7 +861,7 @@
     "Thursday": "2026-12-11T11:10:52+00:00",
     "Friday": "2026-12-12T11:31:35+00:00"
   },
-  "caveat": "Participation only. FULL means the club filed Full Participation -- not that no snap limit exists. A day never captured cannot be recovered from any source. Built from the practice week beginning 2026-12-09; 102 capture(s) from other weeks were excluded rather than read into these columns, so a day listed in days_missing is missing THIS week and is not filled from the week before.",
+  "caveat": "Participation only. FULL means the club filed Full Participation -- not that no snap limit exists. A day never captured cannot be recovered from any source. 1 capture(s) restated the previous day's filing unchanged and were ignored rather than read as a new day; see snapshots_ignored_as_stale. Built from the practice week beginning 2026-12-09; 102 capture(s) from other weeks were excluded rather than read into these columns, so a day listed in days_missing is missing THIS week and is not filled from the week before.",
   "players": 329,
   "progression": [
     {
