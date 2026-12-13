@@ -3,7 +3,7 @@ A'Shawn Robinson,TB,DT,,LIMITED,FULL,,ARRIVING,,,True
 Aaron Banks,GB,G,DNP,LIMITED,LIMITED,,IMPROVING,"Elbow, Shoulder",Questionable,False
 Aaron Brewer,MIA,C,FULL,FULL,FULL,,FULL_ALL_WEEK,,,True
 Aaron Donald,LAR,DT,,,DNP,,DNP_SINGLE,,,False
-Abdul Carter,NYG,LB,LIMITED,LIMITED,LIMITED,,LIMITED_STEADY,,,False
+Abdul Carter,NYG,LB,LIMITED,LIMITED,LIMITED,LIMITED,LIMITED_STEADY,,,False
 Abraham Lucas,SEA,T,,DNP,DNP,,DNP_ALL_WEEK,Ankle,Out,False
 Adam Butler,LV,DT,,FULL,FULL,,FULL_ALL_WEEK,,,True
 Aireontae Ersery,HOU,T,,DNP,DNP,,DNP_ALL_WEEK,Groin,Out,False
@@ -14,7 +14,7 @@ Andrew Ogletree,IND,TE,FULL,LIMITED,DNP,,DECLINING,Knee,Questionable,False
 Andrew Van Ginkel,MIN,LB,DNP,DNP,DNP,,DNP_ALL_WEEK,Shoulder,Out,False
 Anez Cooper,NYJ,G,FULL,FULL,FULL,,FULL_ALL_WEEK,Shoulder,Questionable,True
 Antoine Winfield Jr.,TB,S,DNP,DNP,DNP,,DNP_ALL_WEEK,Ankle,Out,False
-Antonio Johnson,JAX,S,,LIMITED,LIMITED,,LIMITED_STEADY,,,False
+Antonio Johnson,JAX,S,,LIMITED,LIMITED,LIMITED,LIMITED_STEADY,,,False
 Antonio Williams,WAS,WR,DNP,DNP,DNP,,DNP_ALL_WEEK,Knee,Out,False
 Arden Key,IND,DE,DNP,DNP,DNP,,DNP_ALL_WEEK,Ankle,Out,False
 Arnold Ebiketie,PHI,LB,FULL,FULL,FULL,,FULL_ALL_WEEK,,,True
@@ -24,18 +24,18 @@ Ayden Garnes,TB,CB,,DNP,FULL,,ARRIVING,,,True
 B.J. Hill,CIN,DT,,LIMITED,DNP,,DECLINING,,,False
 Barion Brown,NO,WR,DNP,DNP,DNP,,DNP_ALL_WEEK,Knee,Out,False
 Beaux Collins,ATL,WR,DNP,DNP,DNP,,DNP_ALL_WEEK,Concussion,Out,False
-Bhayshul Tuten,JAX,RB,,LIMITED,LIMITED,,LIMITED_STEADY,,,False
+Bhayshul Tuten,JAX,RB,,LIMITED,LIMITED,LIMITED,LIMITED_STEADY,"Ankle, Foot",Questionable,False
 Bilhal Kone,BAL,CB,LIMITED,FULL,FULL,,ARRIVING,Quadricep,Questionable,True
 Billy Bowman Jr.,ATL,CB,DNP,DNP,DNP,,DNP_ALL_WEEK,Hamstring,Out,False
 Blake Cashman,MIN,LB,FULL,FULL,FULL,,FULL_ALL_WEEK,Back,Questionable,True
 Blake Fisher,HOU,T,,FULL,FULL,,FULL_ALL_WEEK,,,True
 Blake Freeland,NYJ,T,DNP,DNP,DNP,,DNP_ALL_WEEK,Back,Out,False
-Brandin Echols,PIT,CB,,DNP,DNP,,DNP_ALL_WEEK,,,False
-Brenton Strange,JAX,TE,,FULL,FULL,,FULL_ALL_WEEK,,,True
+Brandin Echols,PIT,CB,,DNP,DNP,DNP,DNP_ALL_WEEK,Quadricep,Out,False
+Brenton Strange,JAX,TE,,FULL,FULL,FULL,FULL_ALL_WEEK,,,True
 Brevin Jordan,HOU,TE,,FULL,FULL,,FULL_ALL_WEEK,,,True
 Britain Covey,PHI,WR,FULL,FULL,FULL,,FULL_ALL_WEEK,,,True
 Brock Bowers,LV,TE,,LIMITED,LIMITED,,LIMITED_STEADY,Ankle,Questionable,False
-Bryan Hudson,NYG,C,FULL,FULL,FULL,,FULL_ALL_WEEK,,,True
+Bryan Hudson,NYG,C,FULL,FULL,FULL,FULL,FULL_ALL_WEEK,,,True
 Bryce Young,CAR,QB,FULL,FULL,FULL,,FULL_ALL_WEEK,,,True
 Bucky Irving,TB,RB,,DNP,FULL,,ARRIVING,,,True
 Bud Dupree,LAC,DE,,DNP,FULL,,ARRIVING,,,True
@@ -44,10 +44,10 @@ Byron Young,LAR,LB,,,DNP,,DNP_SINGLE,,,False
 CJ Donaldson,NO,RB,DNP,DNP,DNP,,DNP_ALL_WEEK,Knee,Out,False
 Cade Otton,TB,TE,FULL,FULL,FULL,,FULL_ALL_WEEK,,,True
 Calais Campbell,BAL,DT,DNP,FULL,DNP,,MIXED,,,False
-Caleb Ransaw,JAX,S,,LIMITED,FULL,,ARRIVING,,,True
+Caleb Ransaw,JAX,S,,LIMITED,FULL,FULL,ARRIVING,,,True
 Calijah Kancey,TB,DT,LIMITED,FULL,FULL,,ARRIVING,,,True
-Cam Skattebo,NYG,RB,DNP,LIMITED,LIMITED,,IMPROVING,,,False
-Cameron Heyward,PIT,DT,,,DNP,,DNP_SINGLE,,,False
+Cam Skattebo,NYG,RB,DNP,LIMITED,LIMITED,LIMITED,IMPROVING,,,False
+Cameron Heyward,PIT,DT,,,DNP,FULL,ARRIVING,,,True
 Cameron Thomas,ATL,DE,,,LIMITED,,LIMITED_SINGLE,,,False
 Cameron Williams,ATL,T,,DNP,DNP,,DNP_ALL_WEEK,Illness,Questionable,False
 Carl Granderson,NO,LB,,,DNP,,DNP_SINGLE,Hip,Questionable,False
@@ -70,11 +70,11 @@ Christian Rozeboom,TB,LB,FULL,FULL,FULL,,FULL_ALL_WEEK,,,True
 Christian Watson,GB,WR,LIMITED,LIMITED,LIMITED,,LIMITED_STEADY,,,False
 Chuba Hubbard,CAR,RB,DNP,FULL,FULL,,ARRIVING,,,True
 Cody Mauch,TB,G,DNP,LIMITED,FULL,,ARRIVING,"Knee, Hamstring",Questionable,True
-Cole Van Lanen,JAX,T,,LIMITED,LIMITED,,LIMITED_STEADY,,,False
+Cole Van Lanen,JAX,T,,LIMITED,LIMITED,FULL,ARRIVING,,,True
 Coleman Shelton,LAR,C,LIMITED,FULL,FULL,,ARRIVING,,,True
 Collin Oliver,GB,LB,LIMITED,LIMITED,LIMITED,,LIMITED_STEADY,Calf,Out,False
 Colston Loveland,CHI,TE,DNP,DNP,DNP,,DNP_ALL_WEEK,Knee,Out,False
-Colton Hood,NYG,CB,DNP,LIMITED,FULL,,ARRIVING,,,True
+Colton Hood,NYG,CB,DNP,LIMITED,FULL,FULL,ARRIVING,,,True
 Cordale Flott,TEN,CB,,DNP,FULL,,ARRIVING,,,True
 D'Andre Swift,CHI,RB,LIMITED,LIMITED,LIMITED,,LIMITED_STEADY,Knee,Questionable,False
 Daiyan Henley,LAC,LB,,DNP,DNP,,DNP_ALL_WEEK,Knee,Out,False
@@ -84,7 +84,7 @@ Damien Lewis,CAR,G,LIMITED,LIMITED,FULL,,ARRIVING,,,True
 Dan Moore Jr.,TEN,T,DNP,DNP,DNP,,DNP_ALL_WEEK,Biceps,Out,False
 Danielle Hunter,HOU,DE,,LIMITED,FULL,,ARRIVING,,,True
 Dante Trader Jr.,MIA,S,LIMITED,LIMITED,LIMITED,,LIMITED_STEADY,"Groin, Quadricep",Questionable,False
-Darnell Washington,PIT,TE,,DNP,FULL,,ARRIVING,,,True
+Darnell Washington,PIT,TE,,DNP,FULL,FULL,ARRIVING,,,True
 Darrell Luter Jr.,LV,CB,,DNP,DNP,,DNP_ALL_WEEK,Hamstring,Out,False
 Darren Waller,CAR,TE,DNP,LIMITED,DNP,,MIXED,Knee,Questionable,False
 David Edwards,NO,G,LIMITED,FULL,FULL,,ARRIVING,,,True
@@ -95,9 +95,9 @@ DeVonta Smith,PHI,WR,LIMITED,LIMITED,FULL,,ARRIVING,,,True
 Deatrich Wise,WAS,DE,,,LIMITED,,LIMITED_SINGLE,,,False
 Deebo Samuel Sr.,SF,WR,DNP,LIMITED,LIMITED,,IMPROVING,Shoulder,Questionable,False
 Demetrius Knight Jr.,CIN,LB,LIMITED,FULL,FULL,,ARRIVING,,,True
-Dennis Gardeck,JAX,LB,,LIMITED,LIMITED,,LIMITED_STEADY,,,False
+Dennis Gardeck,JAX,LB,,LIMITED,LIMITED,LIMITED,LIMITED_STEADY,,,False
 Denzel Boston,CLE,WR,LIMITED,LIMITED,FULL,,ARRIVING,,,True
-Deonte Banks,NYG,CB,FULL,FULL,FULL,,FULL_ALL_WEEK,,,True
+Deonte Banks,NYG,CB,FULL,FULL,FULL,FULL,FULL_ALL_WEEK,,,True
 Derek Barnett,CLE,DE,LIMITED,LIMITED,FULL,,ARRIVING,,,True
 Derius Davis,LAC,WR,,FULL,FULL,,FULL_ALL_WEEK,,,True
 Derrick Moore,DET,DE,LIMITED,LIMITED,LIMITED,,LIMITED_STEADY,Ankle,Questionable,False
@@ -105,13 +105,13 @@ Devin Lloyd,CAR,LB,,LIMITED,LIMITED,,LIMITED_STEADY,,,False
 Dexter Lawrence,CIN,DT,,,DNP,,DNP_SINGLE,,,False
 Dion Dawkins,BUF,T,DNP,FULL,FULL,,ARRIVING,,,True
 Dominick Puni,SF,G,DNP,DNP,LIMITED,,IMPROVING,Knee,Questionable,False
-Donte Kent,PIT,CB,,LIMITED,FULL,,ARRIVING,,,True
+Donte Kent,PIT,CB,,LIMITED,FULL,FULL,ARRIVING,Knee,Out,True
 Drake Maye,NE,QB,DNP,DNP,DNP,,DNP_ALL_WEEK,Fibula,Out,False
 Dre Greenlaw,SF,LB,,FULL,FULL,,FULL_ALL_WEEK,,,True
 Drew Kendall,PHI,C,LIMITED,LIMITED,FULL,,ARRIVING,,,True
 Ed Oliver,BUF,DE,,,DNP,,DNP_SINGLE,,,False
 Elgton Jenkins,CLE,C,DNP,LIMITED,FULL,,ARRIVING,,,True
-Elijah Campbell,NYG,S,FULL,FULL,FULL,,FULL_ALL_WEEK,,,True
+Elijah Campbell,NYG,S,FULL,FULL,FULL,FULL,FULL_ALL_WEEK,,,True
 Elijah Moore,PHI,WR,DNP,FULL,FULL,,ARRIVING,,,True
 Emanuel Wilson,SEA,RB,,DNP,FULL,,ARRIVING,,,True
 Emmanuel Forbes,LAR,CB,,,FULL,,FULL_SINGLE,,,True
@@ -121,8 +121,8 @@ Esa Pole,WAS,T,DNP,DNP,DNP,,DNP_ALL_WEEK,,,False
 Ethan Onianwa,ATL,T,,,DNP,,DNP_SINGLE,,,False
 Eyioma Uwazurike,DEN,DE,,FULL,FULL,,FULL_ALL_WEEK,Shoulder,Questionable,True
 Feleipe Franks,CAR,TE,FULL,LIMITED,FULL,,MIXED,Wrist,Questionable,True
-Foyesade Oluokun,JAX,LB,,,DNP,,DNP_SINGLE,,,False
-Francis Mauigoa,NYG,T,LIMITED,FULL,FULL,,ARRIVING,,,True
+Foyesade Oluokun,JAX,LB,,,DNP,FULL,ARRIVING,,,True
+Francis Mauigoa,NYG,T,LIMITED,FULL,FULL,FULL,ARRIVING,,,True
 Frankie Luvu,WAS,LB,DNP,LIMITED,FULL,,ARRIVING,,,True
 Fred Warner,SF,LB,,FULL,FULL,,FULL_ALL_WEEK,,,True
 Gervon Dexter Sr.,ATL,DT,LIMITED,DNP,LIMITED,,MIXED,Knee,Questionable,False
@@ -134,11 +134,11 @@ Harrison Phillips,NYJ,DT,LIMITED,LIMITED,FULL,,ARRIVING,,,True
 Hayden Large,CHI,TE,FULL,FULL,FULL,,FULL_ALL_WEEK,Abdomen,Questionable,True
 Ikem Ekwonu,CAR,T,LIMITED,LIMITED,LIMITED,,LIMITED_STEADY,Knee,Questionable,False
 Irvin Charles,SEA,WR,,LIMITED,FULL,,ARRIVING,,,True
-Isaiah Likely,NYG,TE,FULL,FULL,FULL,,FULL_ALL_WEEK,,,True
+Isaiah Likely,NYG,TE,FULL,FULL,FULL,FULL,FULL_ALL_WEEK,,,True
 Isaiah Rodgers,MIN,CB,DNP,DNP,DNP,,DNP_ALL_WEEK,Thigh,Out,False
 Isiah Pacheco,DET,RB,FULL,FULL,FULL,,FULL_ALL_WEEK,Back,Questionable,True
 JJ Pegues,LV,DT,,DNP,DNP,,DNP_ALL_WEEK,Elbow,Out,False
-Jack Sawyer,PIT,LB,,LIMITED,DNP,,DECLINING,,,False
+Jack Sawyer,PIT,LB,,LIMITED,DNP,DNP,DECLINING,Knee,Out,False
 Jackson Slater,TEN,G,LIMITED,FULL,FULL,,ARRIVING,Foot,Questionable,True
 Jackson Woodard,MIA,LB,LIMITED,LIMITED,FULL,,ARRIVING,,,True
 Jacob Monk,GB,C,LIMITED,LIMITED,LIMITED,,LIMITED_STEADY,Quadricep,Questionable,False
@@ -146,11 +146,11 @@ Jahan Dotson,ATL,WR,LIMITED,LIMITED,FULL,,ARRIVING,,,True
 Jahmyr Gibbs,DET,RB,DNP,DNP,LIMITED,,IMPROVING,Ankle,Questionable,False
 Jake Hansen,HOU,LB,,DNP,DNP,,DNP_ALL_WEEK,Back,Out,False
 Jake Matthews,ATL,T,,,LIMITED,,LIMITED_SINGLE,,,False
-Jakobi Meyers,JAX,WR,,LIMITED,LIMITED,,LIMITED_STEADY,,,False
+Jakobi Meyers,JAX,WR,,LIMITED,LIMITED,FULL,ARRIVING,,,True
 Jalen Carter,PHI,DT,FULL,FULL,LIMITED,,DECLINING,,,False
-Jalen McLeod,JAX,LB,,LIMITED,FULL,,ARRIVING,,,True
+Jalen McLeod,JAX,LB,,LIMITED,FULL,FULL,ARRIVING,,,True
 Jalen McMillan,TB,WR,FULL,FULL,FULL,,FULL_ALL_WEEK,,,True
-Jalen Ramsey,PIT,CB,,LIMITED,LIMITED,,LIMITED_STEADY,,,False
+Jalen Ramsey,PIT,CB,,LIMITED,LIMITED,FULL,ARRIVING,,,True
 Jalen Travis,IND,T,FULL,FULL,FULL,,FULL_ALL_WEEK,,,True
 Jalyx Hunt,PHI,LB,LIMITED,FULL,FULL,,ARRIVING,,,True
 Jamien Sherwood,NYJ,LB,LIMITED,LIMITED,LIMITED,,LIMITED_STEADY,Toe,Questionable,False
@@ -163,11 +163,11 @@ Jaylinn Hawkins,BAL,S,LIMITED,FULL,FULL,,ARRIVING,,,True
 Jaylon Moore,KC,T,LIMITED,FULL,FULL,,ARRIVING,,,True
 Jeremiah Trotter Jr.,PHI,LB,DNP,DNP,LIMITED,,IMPROVING,"Concussion, Elbow",Out,False
 Jeremy Reaves,WAS,S,LIMITED,LIMITED,LIMITED,,LIMITED_STEADY,,,False
-Jermaine Eluemunor,NYG,T,LIMITED,LIMITED,FULL,,ARRIVING,,,True
+Jermaine Eluemunor,NYG,T,LIMITED,LIMITED,FULL,FULL,ARRIVING,,,True
 Jermod McCoy,LV,CB,,FULL,FULL,,FULL_ALL_WEEK,,,True
 Jerry Jeudy,CLE,WR,LIMITED,LIMITED,FULL,,ARRIVING,,,True
 Jerry Tillery,IND,DT,FULL,FULL,FULL,,FULL_ALL_WEEK,,,True
-Jevon Holland,NYG,S,FULL,FULL,FULL,,FULL_ALL_WEEK,,,True
+Jevon Holland,NYG,S,FULL,FULL,FULL,FULL,FULL_ALL_WEEK,,,True
 Jihaad Campbell,PHI,LB,LIMITED,LIMITED,FULL,,ARRIVING,,,True
 Joe Bachie,DET,LB,,LIMITED,DNP,,DECLINING,Knee,Out,False
 Joe Burrow,CIN,QB,LIMITED,FULL,FULL,,ARRIVING,,,True
@@ -181,7 +181,7 @@ Jonathan Jones,PHI,CB,DNP,DNP,DNP,,DNP_ALL_WEEK,Ankle,Out,False
 Jordan Addison,MIN,WR,FULL,FULL,FULL,,FULL_ALL_WEEK,,,True
 Jordan Magee,WAS,LB,LIMITED,DNP,DNP,,DECLINING,Ankle,Questionable,False
 Jordan Mailata,PHI,T,LIMITED,FULL,FULL,,ARRIVING,,,True
-Jordan Stout,NYG,P,FULL,FULL,FULL,,FULL_ALL_WEEK,,,True
+Jordan Stout,NYG,P,FULL,FULL,FULL,FULL,FULL_ALL_WEEK,,,True
 Josh Blackwell,CHI,CB,DNP,DNP,DNP,,DNP_ALL_WEEK,Ankle,Out,False
 Josh Jacobs,GB,RB,LIMITED,LIMITED,LIMITED,,LIMITED_STEADY,"Finger, Ankle",Questionable,False
 Josh Wallace,LAR,CB,,,LIMITED,,LIMITED_SINGLE,Hamstring,Doubtful,False
@@ -189,7 +189,7 @@ Joshua Ezeudu,KC,G,LIMITED,FULL,FULL,,ARRIVING,,,True
 Julius Brents,MIA,CB,LIMITED,LIMITED,LIMITED,,LIMITED_STEADY,,,False
 Justin Skule,TB,T,,LIMITED,DNP,,DECLINING,Calf,Out,False
 KC Concepcion,CLE,WR,LIMITED,LIMITED,FULL,,ARRIVING,,,True
-Kaevon Merriweather,JAX,S,,FULL,FULL,,FULL_ALL_WEEK,,,True
+Kaevon Merriweather,JAX,S,,FULL,FULL,FULL,FULL_ALL_WEEK,,,True
 Kam Curl,LAR,S,LIMITED,FULL,FULL,,ARRIVING,,,True
 Kamari Lassiter,HOU,CB,,FULL,FULL,,FULL_ALL_WEEK,,,True
 Kayden McDonald,HOU,DT,,FULL,FULL,,FULL_ALL_WEEK,,,True
@@ -202,7 +202,7 @@ Kevin Zeitler,GB,G,FULL,FULL,FULL,,FULL_ALL_WEEK,,,True
 Khalil Mack,LAC,DE,,FULL,FULL,,FULL_ALL_WEEK,,,True
 Kimani Vidal,LAC,RB,,DNP,DNP,,DNP_ALL_WEEK,Knee,Out,False
 Ko Kieft,TB,TE,FULL,FULL,FULL,,FULL_ALL_WEEK,,,True
-Korie Black,NYG,CB,FULL,FULL,FULL,,FULL_ALL_WEEK,Groin,Questionable,True
+Korie Black,NYG,CB,FULL,FULL,FULL,FULL,FULL_ALL_WEEK,Groin,Questionable,True
 Kyle Pitts,ATL,TE,LIMITED,DNP,LIMITED,,MIXED,Foot,Questionable,False
 Kyle Van Noy,MIN,LB,FULL,FULL,FULL,,FULL_ALL_WEEK,,,True
 Kyler Gordon,CHI,CB,FULL,FULL,FULL,,FULL_ALL_WEEK,,,True
@@ -218,7 +218,7 @@ Mac Jones,SF,QB,LIMITED,LIMITED,FULL,,ARRIVING,,,True
 Makai Lemon,PHI,WR,,,FULL,,FULL_SINGLE,,,True
 Malachi Corley,CLE,WR,LIMITED,LIMITED,FULL,,ARRIVING,,,True
 Malachi Moore,NYJ,S,LIMITED,LIMITED,LIMITED,,LIMITED_STEADY,Knee,Questionable,False
-Malik Nabers,NYG,WR,LIMITED,LIMITED,DNP,,DECLINING,,,False
+Malik Nabers,NYG,WR,LIMITED,LIMITED,DNP,DNP,DECLINING,,,False
 Malik Willis,MIA,QB,LIMITED,LIMITED,LIMITED,,LIMITED_STEADY,Groin,Questionable,False
 Marcelino McCrary-Ball,NYJ,LB,FULL,FULL,FULL,,FULL_ALL_WEEK,Ankle,Questionable,True
 Marcus Epps,PHI,S,LIMITED,LIMITED,LIMITED,,LIMITED_STEADY,,,False
@@ -249,7 +249,7 @@ Ollie Gordon II,MIA,RB,DNP,DNP,DNP,,DNP_ALL_WEEK,Ankle,Doubtful,False
 Omar Cooper Jr.,NYJ,WR,FULL,FULL,FULL,,FULL_ALL_WEEK,,,True
 Omar Speights,LAR,LB,DNP,DNP,DNP,,DNP_ALL_WEEK,Knee,Out,False
 Omarr Norman-Lott,KC,DT,LIMITED,LIMITED,LIMITED,,LIMITED_STEADY,Knee,Out,False
-Parker Washington,JAX,WR,,LIMITED,LIMITED,,LIMITED_STEADY,,,False
+Parker Washington,JAX,WR,,LIMITED,LIMITED,LIMITED,LIMITED_STEADY,Shoulder,Out,False
 Patrick Jones II,CAR,LB,DNP,DNP,DNP,,DNP_ALL_WEEK,Ankle,Out,False
 Patrick Mahomes,KC,QB,FULL,FULL,FULL,,FULL_ALL_WEEK,,,True
 Patrick O'Connell,SEA,LB,,LIMITED,FULL,,ARRIVING,,,True
@@ -260,17 +260,17 @@ Quenton Nelson,SEA,G,,LIMITED,DNP,,DECLINING,Knee,Questionable,False
 Quincy Riley,NO,CB,LIMITED,FULL,FULL,,ARRIVING,,,True
 Quincy Williams,CLE,LB,LIMITED,LIMITED,FULL,,ARRIVING,,,True
 Quinshon Judkins,CLE,RB,DNP,DNP,DNP,,DNP_ALL_WEEK,Concussion,Out,False
-Quintin Morris,JAX,TE,,LIMITED,LIMITED,,LIMITED_STEADY,,,False
+Quintin Morris,JAX,TE,,LIMITED,LIMITED,FULL,ARRIVING,,,True
 Quinyon Mitchell,PHI,CB,LIMITED,LIMITED,FULL,,ARRIVING,,,True
 R Mason Thomas,KC,DE,FULL,FULL,FULL,,FULL_ALL_WEEK,,,True
 Rashee Rice,KC,WR,FULL,FULL,FULL,,FULL_ALL_WEEK,,,True
 Rashod Bateman,BAL,WR,DNP,DNP,DNP,,DNP_ALL_WEEK,Illness,Doubtful,False
 Reggie Gilliam,NE,FB,FULL,FULL,FULL,,FULL_ALL_WEEK,,,True
 Rhamondre Stevenson,NE,RB,FULL,FULL,FULL,,FULL_ALL_WEEK,,,True
-Rico Dowdle,PIT,RB,,LIMITED,FULL,,ARRIVING,,,True
+Rico Dowdle,PIT,RB,,LIMITED,FULL,DNP,MIXED,"Concussion, Illness",Questionable,False
 Riq Woolen,PHI,CB,DNP,DNP,DNP,,DNP_ALL_WEEK,Quadricep,Out,False
 Robert Hunt,CAR,G,LIMITED,LIMITED,FULL,,ARRIVING,,,True
-Robert Tonyan,PIT,TE,,DNP,LIMITED,,IMPROVING,,,False
+Robert Tonyan,PIT,TE,,DNP,LIMITED,FULL,ARRIVING,,,True
 Ronnie Stanley,BAL,T,,,DNP,,DNP_SINGLE,,,False
 Sam Cosmi,WAS,G,DNP,FULL,FULL,,ARRIVING,,,True
 Samson Ebukam,ATL,DE,LIMITED,LIMITED,FULL,,ARRIVING,Hamstring,Questionable,True
@@ -284,11 +284,11 @@ Smael Mondon Jr.,PHI,LB,FULL,FULL,FULL,,FULL_ALL_WEEK,,,True
 Stefon Diggs,WAS,WR,DNP,DNP,DNP,,DNP_ALL_WEEK,,,False
 Sydney Brown,ATL,S,LIMITED,LIMITED,DNP,,DECLINING,Calf,Questionable,False
 T.J. Sanders,BUF,DE,FULL,FULL,FULL,,FULL_ALL_WEEK,,,True
-T.J. Watt,PIT,LB,,,DNP,,DNP_SINGLE,,,False
+T.J. Watt,PIT,LB,,,DNP,FULL,ARRIVING,,,True
 Tank Bigsby,PHI,RB,FULL,FULL,FULL,,FULL_ALL_WEEK,Abdomen,Questionable,True
 Tank Dell,HOU,WR,,LIMITED,FULL,,ARRIVING,Shoulder,Questionable,True
 Tanner McKee,PHI,QB,FULL,FULL,FULL,,FULL_ALL_WEEK,,,True
-Tavierre Thomas,NYG,S,LIMITED,FULL,FULL,,ARRIVING,,,True
+Tavierre Thomas,NYG,S,LIMITED,FULL,FULL,FULL,ARRIVING,,,True
 Teair Tart,LAC,DT,,LIMITED,FULL,,ARRIVING,,,True
 Tee Higgins,CIN,WR,LIMITED,FULL,FULL,,ARRIVING,,,True
 Terrel Bernard,BUF,LB,,,DNP,,DNP_SINGLE,,,False
@@ -315,15 +315,15 @@ Tutu Atwell,LAR,WR,DNP,FULL,FULL,,ARRIVING,,,True
 Tyler Higbee,LAR,TE,,,DNP,,DNP_SINGLE,,,False
 Tyler Lacy,DET,DE,DNP,DNP,DNP,,DNP_ALL_WEEK,Shoulder,Out,False
 Tyler Loop,BAL,K,LIMITED,LIMITED,LIMITED,,LIMITED_STEADY,Groin,Questionable,False
-Tyler Nubin,NYG,S,FULL,LIMITED,FULL,,MIXED,,,True
+Tyler Nubin,NYG,S,FULL,LIMITED,FULL,FULL,MIXED,,,True
 Tyler Shough,NO,QB,DNP,DNP,DNP,,DNP_ALL_WEEK,Shoulder,Out,False
-Tyrone Tracy Jr.,NYG,RB,LIMITED,LIMITED,LIMITED,,LIMITED_STEADY,Hamstring,Questionable,False
+Tyrone Tracy Jr.,NYG,RB,LIMITED,LIMITED,LIMITED,LIMITED,LIMITED_STEADY,,,False
 Tytus Howard,CLE,T,DNP,LIMITED,FULL,,ARRIVING,,,True
 Upton Stout,SF,CB,LIMITED,LIMITED,LIMITED,,LIMITED_STEADY,Shoulder,Questionable,False
-Von Miller,NYG,LB,,,DNP,,DNP_SINGLE,,,False
+Von Miller,NYG,LB,,,DNP,DNP,DNP_ALL_WEEK,,,False
 Will Mallory,IND,TE,DNP,DNP,DNP,,DNP_ALL_WEEK,Hamstring,Out,False
 Will Shipley,PHI,RB,FULL,FULL,FULL,,FULL_ALL_WEEK,,,True
-Wyatt Milum,JAX,G,,FULL,FULL,,FULL_ALL_WEEK,,,True
+Wyatt Milum,JAX,G,,FULL,FULL,FULL,FULL_ALL_WEEK,,,True
 Za'Darius Smith,ATL,DE,DNP,FULL,DNP,,MIXED,,,False
 Zach Allen,DEN,DE,,FULL,FULL,,FULL_ALL_WEEK,,,True
 Zachariah Branch,ATL,WR,LIMITED,LIMITED,FULL,,ARRIVING,,,True
