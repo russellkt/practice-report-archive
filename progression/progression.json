@@ -1,12 +1,13 @@
 {
-  "generated_at": "2026-12-19T00:54:38+00:00",
+  "generated_at": "2026-12-19T07:00:31+00:00",
   "week": null,
   "week_of": "2026-12-16",
   "snapshots_used": [
     "practice-2026-12-17-0156.json",
     "practice-2026-12-17-0748.json",
     "practice-2026-12-18-0719.json",
-    "practice-2026-12-19-0054.json"
+    "practice-2026-12-19-0054.json",
+    "practice-2026-12-19-0700.json"
   ],
   "snapshots_excluded_other_weeks": [
     {
@@ -817,6 +818,13 @@
       "stamped": "Saturday",
       "filed_for": "Friday",
       "why": "captured before 15:00 UTC, so it carries the previous day's column"
+    },
+    {
+      "file": "practice-2026-12-19-0700.json",
+      "captured_at": "2026-12-19T07:00:31+00:00",
+      "stamped": "Saturday",
+      "filed_for": "Friday",
+      "why": "captured before 15:00 UTC, so it carries the previous day's column"
     }
   ],
   "days_captured": [
@@ -931,7 +939,7 @@
   "day_captured_at": {
     "Wednesday": "2026-12-17T07:48:18+00:00",
     "Thursday": "2026-12-18T07:19:06+00:00",
-    "Friday": "2026-12-19T00:54:38+00:00"
+    "Friday": "2026-12-19T07:00:31+00:00"
   },
   "caveat": "Participation only. FULL means the club filed Full Participation -- not that no snap limit exists. A day never captured cannot be recovered from any source. 3 capture(s) restated the previous day's filing unchanged and were ignored rather than read as a new day; see snapshots_ignored_as_stale. Built from the practice week beginning 2026-12-16; 108 capture(s) from other weeks were excluded rather than read into these columns, so a day listed in days_missing is missing THIS week and is not filled from the week before.",
   "players": 353,
